@@ -60,7 +60,9 @@ for b in d['builds']:
     for g, c in ex:
         assert have.get(g, 0) + c <= EQ[g], (key, g)
     s['extra'] = [list(x) for x in ex]
-    if key in PEND_DMG or s['type'] == 'pend' or b['m'] == 'Season skill':
+    if s['type'] == 'pend' and key not in PEND_DMG and b['m'] != 'Season skill':
+        s['bless'] = ['Demon Soul Surge', 'Your first affix is a pendant-damage one, so the pendant does a real share of the damage and this multiplies it.']
+    elif key in PEND_DMG or b['m'] == 'Season skill':
         s['bless'] = ['Demon Soul Surge', 'Your pendant skill is the damage, and every jade you inlay adds to it (+292% to +400% with 12).']
     elif s['pend'] == 'POLE MONARCH Orb':
         s['bless'] = ['Demon Soul Surge', "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."]
