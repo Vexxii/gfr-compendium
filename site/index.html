@@ -86,7 +86,7 @@ a{color:var(--rare)}
 .chip{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:500}
 .chip .ico{width:36px;height:36px}
 .chip .n{width:20px;text-align:right;font-size:13px;font-weight:700;color:var(--mute);flex:none}
-.chip.core .n{color:var(--leg)}
+.chip{border:1.5px solid transparent;border-radius:8px;padding:2px 8px 2px 2px}.chip.core{border-color:var(--leg)}
 .chip.core span:not(.n){font-weight:700}
 .chip em{font-style:normal;font-size:12px;font-weight:600;color:var(--leg);margin-left:auto;padding-left:8px}
 .s8{background:var(--hi);border:1px solid var(--leg);border-radius:10px;padding:12px 14px;grid-column:1/-1}
@@ -116,6 +116,7 @@ a{color:var(--rare)}
 .fold summary small{font:500 14px Barlow,sans-serif;color:var(--mute)}
 .fold-b{padding:0 16px 16px}
 .seemore{grid-column:1/-1;justify-self:center;font:inherit;font-weight:600;padding:10px 22px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}.seemore:hover,.seemore:focus-visible{border-color:var(--leg);outline:none}
+.jade.key{border:1.5px solid var(--leg);font-weight:700}
 </style>
 
 <section class="band"><div class="wrap">
@@ -201,7 +202,7 @@ function iurl(n){const k=key(n),kk=D.icons[k]?k:(D.icons[ALIAS[k]]?ALIAS[k]:null
 const note=n=>{const m=n.match(/\(([^)]*)\)|\s(\d)$/);return m?(m[1]||('Lv '+m[2])):''};
 const clean=n=>n.replace(/\(.*?\)/g,'').replace(/\s\d$/,'').trim();
 function ico(n,big){const u=iurl(n);return u?`<img class="ico"${tip(n)} src="${esc(u)}" alt="${esc(clean(n))}" loading="lazy" referrerpolicy="no-referrer" data-l="${esc((clean(n)[0]||'?').toUpperCase())}">`:`<span class="ico" aria-hidden="true">${esc((clean(n)[0]||'?').toUpperCase())}</span>`}
-const chipList=(a,c,num)=>a.map((n,i)=>`<div class="chip${i<c?' core':''}"${tip(n)}>${num?`<span class="n">${i+1}</span>`:''}${ico(n)}<span>${esc(clean(n))}</span>${note(n)?`<em>${esc(note(n))}</em>`:''}</div>`).join('');
+const chipList=(a,c,num)=>a.map((n,i)=>`<div class="chip${i<c?' core':''}"${tip(n)}>${num?`<span class="n">${i+1}</span>`:''}${ico(n)}<span>${esc(clean(n))}</span>${note(n)&&!/^must$/i.test(note(n))?`<em>${esc(note(n))}</em>`:''}</div>`).join('');
 const chips=(a,c,num)=>`<div class="chips">${chipList(a,c,num)}</div>`;
 let D;
 const seg=(id,opts,key)=>{const el=document.getElementById(id);el.innerHTML=opts.map(o=>`<button type="button" data-v="${esc(o)}" aria-pressed="${st[key]===o}">${esc(o==='All'&&key==='m'?'Any type':o==='All'&&key==='r'?'Any rating':o==='All'&&key==='p'?'Any pendant':o)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;st[key]=b.dataset.v;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()}};
@@ -216,9 +217,9 @@ function seasonBlock(b){const s8=b.s8,s9=b.s9;
   if(st.season==='Season 9')return `<div class="s8"><h4>Season 9 plan · draft</h4>${s9?`<p><b>Why:</b> ${esc(s9.why)}</p><p>${esc(s9.pri)}</p>`:'<p class="note" style="border:0;padding:0;margin:0">Pending until launch on December 8. The base build above carries over; the Sigil Arts and Cloud Scripts to pair with it come once the real data is out.</p>'}</div>`;
   if(!s8)return '';
   const P=(D.s8.pend||[]).find(p=>p.n===s8.pend)||{},af=(s8.pick||[]).map(i=>(P.aff||[])[i]).filter(Boolean);
-  const JC=Object.fromEntries((D.s8.jadelist||[]).map(j=>[j.n,j.c])),gems=s8.gems||[],cats=[...new Set(gems.map(g=>JC[g[0]]))];
+  const JC=Object.fromEntries((D.s8.jadelist||[]).map(j=>[j.n,j.c])),key=s8.key||[],gems=s8.gems||[],keyG=gems.filter(g=>key.includes(g[0])),restG=gems.filter(g=>!key.includes(g[0])),cats=[...new Set(restG.map(g=>JC[g[0]]))],jd=(g,k)=>`<span class="jade${k?' key':''}"${tip(g[0])}>${esc(g[0])}${g[1]>1?` <b>×${g[1]}</b>`:''}</span>`;
   const affHtml=af.length?`<h4 style="margin-top:10px">Pick these 3 affixes, in order</h4><ol class="aff">${af.map(a=>`<li><span class="tag" style="--c:var(--${a.r==='Normal'?'norm':a.r==='Rare'?'rare':'leg'})">${esc(D.s8.tn[a.t])} · ${esc(a.r)}</span> ${esc(a.x)}</li>`).join('')}</ol>`:'';
-  const gemHtml=gems.length?`<h4 style="margin-top:10px">Soul Jades (12 slots)</h4>${cats.map(c=>`<div class="jrow"><span class="jc">${esc(c)}</span>${gems.filter(g=>JC[g[0]]===c).map(g=>`<span class="jade"${tip(g[0])}>${esc(g[0])}${g[1]>1?` <b>×${g[1]}</b>`:''}</span>`).join('')}</div>`).join('')}${s8.extra&&s8.extra.length?`<div class="jrow"><span class="jc">+3 with Jade Slot Expansion</span>${s8.extra.map(g=>`<span class="jade"${tip(g[0])}>${esc(g[0])}${g[1]>1?` <b>×${g[1]}</b>`:''}</span>`).join('')}</div>`:''}${s8.gnote?`<p class="note" style="border:0;padding:0;margin:6px 0 10px">${esc(s8.gnote)}</p>`:''}`:'';
+  const gemHtml=gems.length?`<h4 style="margin-top:10px">Soul Jades (12 slots)</h4>${keyG.length?`<div class="jrow"><span class="jc">Key, get first</span>${keyG.map(g=>jd(g,1)).join('')}</div>`:''}${cats.map(c=>`<div class="jrow"><span class="jc">${esc(c)}</span>${restG.filter(g=>JC[g[0]]===c).map(g=>jd(g)).join('')}</div>`).join('')}${s8.extra&&s8.extra.length?`<div class="jrow"><span class="jc">+3 with Jade Slot Expansion</span>${s8.extra.map(g=>`<span class="jade"${tip(g[0])}>${esc(g[0])}${g[1]>1?` <b>×${g[1]}</b>`:''}</span>`).join('')}</div>`:''}${s8.gnote?`<p class="note" style="border:0;padding:0;margin:6px 0 10px">${esc(s8.gnote)}</p>`:''}`:'';
   return `<div class="s8"><h4>Season 8 loadout</h4><p class="note" style="border:0;padding:0;margin:0 0 8px">Pendant, affix and jade text is from the game's files. The loadout is our analysis and untested.</p><div class="pend"><span class="tag" style="--c:var(--rare)">Pendant: ${esc(s8.pend)}</span>${s8.alt?`<span class="tag" style="--c:var(--mute)">Alt: ${esc(s8.alt)}</span>`:''}</div>${P.base?`<details><summary style="font-size:13px;cursor:pointer">Base skill · Energy cap ${P.cap}, restore ${P.restore}, cost ${P.cost}</summary><p style="font-size:14px;margin:4px 0 0">${esc(P.base)}</p></details>`:''}${affHtml}${gemHtml}<p><b>Why this pendant:</b> ${esc(s8.why)}</p><p>${esc(s8.pri)}</p>${s8.past&&s8.past.length?`<h4 style="margin-top:10px">Borrowed from past seasons</h4><ul>${s8.past.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>`}
 function render(){
   if(st.hero&&!heroOn(D.heroes.find(h=>h.id===st.hero)))st.hero=null;
@@ -234,7 +235,7 @@ function render(){
   return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span><span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.src?`<span class="tag" style="--c:var(--norm)">${esc(b.src)}</span>`:''}${b.unv&&st.season==='Season 8'?'<span class="tag" style="--c:var(--mute)">Untested</span>':''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
   <div class="strip" title="Ascensions and blessings">${pic.map(n=>ico(n)).join('')}</div>
   <div class="det">
-   <div><h4>Ascensions, in pick order</h4>${b.asc&&b.asc.length?chips(b.asc,b.core,1)+(b.ascnote?`<p class="note" style="margin-top:8px">${esc(b.ascnote)}</p>`:'')+(b.core?`<p class="note" style="margin-top:8px">Gold = core: take ${b.core>1?'these':'this'} the moment ${b.core>1?'they show':'it shows'} up. The rest are in the wiki's suggested order.</p>`:'<p class="note" style="margin-top:8px">Not ranked yet: the source gives no priority.</p>'):'<p class="note">None listed.</p>'}</div>
+   <div><h4>Ascensions, in pick order</h4>${b.asc&&b.asc.length?chips(b.asc,b.core,1)+(b.ascnote?`<p class="note" style="margin-top:8px">${esc(b.ascnote)}</p>`:'')+(b.core?`<p class="note" style="margin-top:8px">Gold outline = core: take ${b.core>1?'these':'this'} the moment ${b.core>1?'they show':'it shows'} up. The rest are in the wiki's suggested order.</p>`:'<p class="note" style="margin-top:8px">Not ranked yet: the source gives no priority.</p>'):'<p class="note">None listed.</p>'}</div>
    <div><h4>Blessings (R10)</h4>${(()=>{const all=b.bls||[],must=all.filter(n=>/\b(must|reinc)\b/i.test(note(n))),rest=all.filter(n=>!must.includes(n)),sb=st.season==='Season 8'&&s8&&s8.bless;if(!all.length&&!sb)return '<p class="note">None listed.</p>';const sbChip=sb?`<div class="chip"${tip(sb[0])}>${ico(sb[0])}<span>${esc(sb[0])}</span><em>S8</em></div>`:'';return `<div class="chips">${chipList(must,must.length)}${sbChip}${chipList(rest,0)}</div>`+(sb?`<p class="note" style="margin-top:8px">${esc(sb[1])} ${must.length?`Take ${must.length>1?'the must blessings':esc(clean(must[0]))} first; the season blessing replaces the weakest of the rest.`:'If it shows up, take it over the weakest of the others.'}</p>`:'')})()}
     <h4 style="margin-top:14px">Weapons</h4><p>${esc((b.wpn||[]).join(', ')||'Any')}</p>
     <h4 style="margin-top:14px">Scrolls</h4><p>${(b.scr||[]).length?b.scr.map(n=>dsc(n)?`<span class="tipt"${tip(n)} tabindex="0">${esc(n)}</span>`:esc(n)).join(', '):'Any'}</p></div>

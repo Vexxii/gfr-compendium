@@ -47,6 +47,14 @@ EXTRA = {
  'luck': [('Lucky Charge', 1), ('Energy Flow', 1), ('Focus Regeneration', 1)],
  'sec_jelly': [('Spirit Surge', 3)],
 }
+KEY = {  # build-defining jades, shown first with a gold outline
+ 'w_crit': ['CritX', 'Soul Weapon Critical'], 'w_rof': ['CritX', 'Rapidfire Upgrade'], 'w_golem': ['Auto Cast', 'Energy Storage'],
+ 'w_skill': ['Weapon Skill'], 'w_jelly': ['Rapidfire Upgrade'], 'prim': ['Arcane Surge', 'Mana Haste'], 'prim_summon': ['Mega Summon', 'Arcane Surge'],
+ 'sec': ['Spirit Reserve', 'Soul Flow'], 'elem_sec': ['Element Surge', 'Elemental Effect'], 'elem_wpn': ['Element Surge', 'Elemental Effect'],
+ 'elem_prim': ['Element Surge', 'Elemental Effect'], 'elem_pend': ['Element Surge', 'Power Boost'], 'pend_pole': ['Power Boost', 'Energy Storage'],
+ 'def_hp': ['Life Bloom'], 'blood': ['Blood Pact'], 'leap': ['Blood Pact'], 'shield': ['Mega Summon', 'Energy Shield'],
+ 'luck': ['Arcane Echo', 'Lucky Shot'], 'sec_jelly': ['Spirit Reserve', 'Spirit Charge'],
+}
 PEND_DMG = {'pend_pole', 'elem_pend', 'blood', 'def_hp', 'luck', 'w_golem'}
 seen = {}
 for b in d['builds']:
@@ -60,6 +68,8 @@ for b in d['builds']:
     for g, c in ex:
         assert have.get(g, 0) + c <= EQ[g], (key, g)
     s['extra'] = [list(x) for x in ex]
+    s['key'] = KEY[key]
+    assert all(k in have for k in s['key']), (key, s['key'])
     if s['type'] == 'pend' and key not in PEND_DMG and b['m'] != 'Season skill':
         s['bless'] = ['Demon Soul Surge', 'Your first affix is a pendant-damage one, so the pendant does a real share of the damage and this multiplies it.']
     elif key in PEND_DMG or b['m'] == 'Season skill':
