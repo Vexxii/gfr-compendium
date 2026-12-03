@@ -549,6 +549,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "A co-op support build; it adds little damage in deep Endless.",
    "id": "cp-support",
    "chk": "Season 8, Dec 2026"
   },
@@ -645,6 +647,8 @@
     ]
    },
    "core": 2,
+   "mode": "R10",
+   "mnote": "Crowd control, not damage; Endless enemies outscale it.",
    "id": "cp-stunlock",
    "chk": "Season 8, Dec 2026"
   },
@@ -1125,6 +1129,8 @@
     ]
    },
    "core": 2,
+   "mode": "R10",
+   "mnote": "A survival build: it clears R10 safely but lacks the damage scaling for deep Endless.",
    "id": "ab-high-health",
    "chk": "Season 8, Dec 2026"
   },
@@ -1312,6 +1318,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "A survival build: it clears R10 safely but lacks the damage scaling for deep Endless.",
    "id": "ab-strive-to-survive",
    "chk": "Season 8, Dec 2026"
   },
@@ -1401,6 +1409,8 @@
     ]
    },
    "core": 2,
+   "mode": "R10",
+   "mnote": "A survival build: it clears R10 safely but lacks the damage scaling for deep Endless.",
    "id": "qy-durable-leap",
    "chk": "Season 8, Dec 2026"
   },
@@ -1597,6 +1607,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "qy-hail-of-bullets",
    "chk": "Season 8, Dec 2026"
   },
@@ -1983,6 +1995,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "ll-rapid-sniper",
    "chk": "Season 8, Dec 2026"
   },
@@ -2267,6 +2281,8 @@
     ]
    },
    "core": 2,
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "ll-melee",
    "chk": "Season 8, Dec 2026"
   },
@@ -3050,6 +3066,8 @@
     ]
    },
    "core": 2,
+   "mode": "Endless",
+   "mnote": "Scales exponentially with cooldown reduction, so it needs a long run to come online.",
    "id": "tao-swords-out-spam",
    "chk": "Season 8, Dec 2026"
   },
@@ -3145,6 +3163,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "Percent-HP true damage is capped against elites and bosses, which is what deep Endless is made of.",
    "id": "tao-ice-blade-true-damage",
    "chk": "Season 8, Dec 2026"
   },
@@ -3439,6 +3459,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "qs-fierce-charge",
    "chk": "Season 8, Dec 2026"
   },
@@ -3915,6 +3937,8 @@
     ]
    },
    "core": 2,
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "xz-essence-chain",
    "chk": "Season 8, Dec 2026"
   },
@@ -4009,6 +4033,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "xz-weapon-boosting-qi",
    "chk": "Season 8, Dec 2026"
   },
@@ -4387,6 +4413,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "li-spiritual-flame",
    "chk": "Season 8, Dec 2026"
   },
@@ -5050,6 +5078,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "nona-strike-mode",
    "chk": "Season 8, Dec 2026"
   },
@@ -5150,6 +5180,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "nona-mecha-drop",
    "chk": "Season 8, Dec 2026"
   },
@@ -5436,6 +5468,8 @@
     ]
    },
    "core": 2,
+   "mode": "R10",
+   "mnote": "The simpler all-difficulty version; the Reset build is the one that scales.",
    "id": "lyn-frost-burial",
    "chk": "Season 8, Dec 2026"
   },
@@ -5623,6 +5657,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "A stepping stone to Endless Frozen Explosion.",
    "id": "lyn-frozen-grenade",
    "chk": "Season 8, Dec 2026"
   },
@@ -5904,6 +5940,8 @@
     ]
    },
    "core": 2,
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "momo-ink-splash",
    "chk": "Season 8, Dec 2026"
   },
@@ -6280,6 +6318,8 @@
     ]
    },
    "core": 0,
+   "mode": "Endless",
+   "mnote": "Corrosive Wither stacks permanently, so it keeps growing in a long run.",
    "id": "yoyo-corrosion-staff",
    "chk": "Season 8, Dec 2026"
   },
@@ -6377,6 +6417,8 @@
     ]
    },
    "core": 0,
+   "mode": "Endless",
+   "mnote": "Needs 250 summons before Forest Spirits fuse; slow start.",
    "id": "yoyo-forest-spirit-swarm",
    "chk": "Season 8, Dec 2026"
   },
@@ -6755,6 +6797,8 @@
     ]
    },
    "core": 2,
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "ll-drift-shard-sniper",
    "chk": "Season 8, Dec 2026"
   },
@@ -6942,6 +6986,8 @@
    "core": 1,
    "unv": true,
    "only": 8,
+   "mode": "Endless",
+   "mnote": "Luck points and scroll pulls build up over a long run.",
    "id": "zx-dragon-pendant-scroll-control",
    "chk": "Season 8, Dec 2026"
   },
@@ -7132,6 +7178,8 @@
    },
    "core": 0,
    "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in.",
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "cj-shadowbind-shotgun",
    "chk": "Season 8, Dec 2026"
   },
@@ -7231,6 +7279,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "Built for Reincarnation 10 clears.",
    "id": "tao-r10-high-rof-tao",
    "chk": "Season 8, Dec 2026"
   },
@@ -7407,6 +7457,8 @@
     ]
    },
    "core": 1,
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "lyn-purgator-weak-spot",
    "chk": "Season 8, Dec 2026"
   },
@@ -8609,6 +8661,8 @@
     ]
    },
    "ascnote": "Guessed: the sheet shows no ascensions, so these are the sword ascensions from the same creator's other Tao sheets.",
+   "mode": "Endless",
+   "mnote": "Weak in stages 1-2 and slow to start; the creator benchmarks it on the Endless bear.",
    "id": "tao-flying-sword-tao",
    "chk": "Season 8, Dec 2026"
   },
@@ -8828,6 +8882,8 @@
     ]
    },
    "ascnote": "Tiers from the sheet: Glowing Bloom and Sword Enthusiast first, then Luminous Heart and Blade of Bloom, then the rest.",
+   "mode": "Endless",
+   "mnote": "Same slow-starting orb engine as flying-sword Tao; benchmarked on the Endless bear.",
    "id": "tao-flower-sword-tao",
    "chk": "Season 8, Dec 2026"
   },
@@ -9394,6 +9450,8 @@
     ]
    },
    "ascnote": "Unclear scroll names: 合理变招 read as Reasonable Exclusive (enhanced lets you move a level between ascensions); 清醒 read as Terminal Lucidity.",
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "cj-lu-wu-gunner",
    "chk": "Season 8, Dec 2026"
   },
@@ -9500,6 +9558,8 @@
     ]
    },
    "ascnote": "Guessed: the sheet shows no ascensions, so these are from our Fire Weapon build.",
+   "mode": "R10",
+   "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "li-lu-wu-weapon",
    "chk": "Season 8, Dec 2026"
   },
@@ -9592,6 +9652,8 @@
     ]
    },
    "ascnote": "Guessed: the sheet shows no ascensions, so these are from our Tempest Momo build.",
+   "mode": "R10",
+   "mnote": "A beginner build.",
    "id": "momo-tempest-orb-starter",
    "chk": "Season 8, Dec 2026"
   },
@@ -9799,6 +9861,8 @@
     ]
    },
    "ascnote": "Guessed: the video gives the opener only, so ascensions and blessings are from our Corrosion Staff draft.",
+   "mode": "Endless",
+   "mnote": "Lucky Points and Copper pile up over the run; the longer it goes, the stronger it gets.",
    "id": "yoyo-lucky-dragon-farm",
    "chk": "Season 8, Dec 2026"
   }
@@ -11993,72 +12057,72 @@
   "Scorching Rounds",
   "Deafening Mortar",
   "Poisonous Ghost",
-  "Lightning Blast",
   "Lightning Ksana",
-  "Concealed Ammo",
-  "Frenzied Shark",
+  "Lightning Blast",
   "Double Caliber",
+  "Frenzied Shark",
   "Armillary Sash",
+  "Concealed Ammo",
   "Piercing Flame",
   "Flowing Light",
   "Star Devourer",
-  "Thunder Storm",
   "Aura of Venom",
   "Dragon Breath",
-  "Angelic Aura",
-  "Bloody Drill",
-  "Phoenix Roar",
+  "Thunder Storm",
   "Rainbow Arch",
-  "Dragonchaser",
-  "Cloud Weaver",
-  "Storm Chaser",
+  "Bloody Drill",
   "Laser Gloves",
+  "Storm Chaser",
+  "Cloud Weaver",
+  "Phoenix Roar",
+  "Dragonchaser",
+  "Angelic Aura",
   "Tiger Cannon",
-  "Drift Shard",
-  "Crane Chant",
   "Viper Sight",
-  "Jet Octopus",
-  "Fire Dragon",
   "Strike Wing",
+  "Drift Shard",
+  "Fire Dragon",
+  "Jet Octopus",
   "Bone Dragon",
+  "Crane Chant",
   "Woodpecker",
-  "Golden Bow",
-  "Fire Tower",
   "Glimmering",
+  "Fire Tower",
   "Cloud Edge",
-  "Wild Hunt",
-  "Demonlore",
+  "Golden Bow",
   "Clawspray",
-  "Icy Spear",
   "Arc Light",
   "Star Ring",
+  "Porcupine",
+  "Demonlore",
+  "Icy Spear",
   "Dual Fang",
+  "Wild Hunt",
+  "Wolf Gaze",
   "Wheel Saw",
   "Big Hippo",
-  "Porcupine",
-  "Wolf Gaze",
+  "Illusion",
   "Shrieker",
   "Purgator",
-  "Illusion",
   "Revealer",
   "Talisman",
-  "Justice",
-  "Scalpel",
-  "Cavalry",
-  "Tracker",
-  "Rainbow",
   "Jackpot",
   "Foundry",
-  "Goshawk",
-  "Tempest",
+  "Justice",
+  "Tracker",
   "Hexagon",
+  "Goshawk",
   "Starfly",
+  "Scalpel",
+  "Tempest",
+  "Cavalry",
+  "Rainbow",
   "Sunder",
-  "Sting",
   "Brick",
+  "Sting",
+  "Prism",
   "Pupil",
   "Argus",
-  "Prism",
   "Hell"
  ],
  "talents": {

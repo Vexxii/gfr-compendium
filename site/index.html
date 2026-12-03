@@ -153,6 +153,7 @@ a{color:var(--rare)}
   <div class="seg" id="fs" role="group" aria-label="Season"></div>
   <div class="seg" id="fm" role="group" aria-label="Build type"></div>
   <div class="seg" id="fr" role="group" aria-label="Rating"></div>
+  <div class="seg" id="fe" role="group" aria-label="Game mode" title="R10: falls off deep in Endless. Endless: needs a long run to scale. Unmarked builds suit both."></div>
   <input type="search" id="q" placeholder="Search weapon, scroll, ascension" aria-label="Search builds">
   <span class="count" id="count"></span>
 </div></div>
@@ -204,7 +205,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const RC={broken:'var(--leg)',strong:'var(--rare)',ok:'var(--norm)',draft:'var(--draft)'};
 const RL={broken:'Broken',strong:'Strong',ok:'Solid',draft:'Draft'};
 const ORD={broken:0,strong:1,ok:2,draft:3};const PWO={S:0,'S/A':1,A:2,'B+':3,B:4,C:5},pwo=b=>b.pw?PWO[b.pw[0]]??6:7;
-const st={hero:null,m:'All',r:'All',q:'',season:'Season 8'};
+const st={hero:null,m:'All',r:'All',e:'Any mode',q:'',season:'Season 8'};
 const inS=b=>!b.only||('Season '+b.only)===st.season;
 const heroOn=h=>h.dlc!=='Lunar Melody'||st.season==='Season 9';
 const open=new Set();
@@ -223,8 +224,8 @@ const wtip=w=>{let out=esc(w);for(const n of (D.wnames||[])){const i=w.indexOf(n
 const REPO='https://github.com/Vexxii/gfr-compendium';
 const issueUrl=b=>`${REPO}/issues/new?template=build-feedback.yml&title=${encodeURIComponent('[Build] '+b.n)}&build=${encodeURIComponent(b.n+' ('+b.id+')')}&season=${encodeURIComponent(st.season)}`;
 const SEAS={'Season 9':'9','Season 8':'8'};
-function writeHash(){const p=new URLSearchParams();p.set('s',SEAS[st.season]);if(st.hero)p.set('h',st.hero);if(st.m!=='All')p.set('m',st.m);if(st.r!=='All')p.set('r',st.r);if(st.q)p.set('q',st.q);if(st.b)p.set('b',st.b);const h='#'+p.toString();if(location.hash!==h)history.replaceState(null,'',h)}
-function readHash(){const p=new URLSearchParams(location.hash.slice(1));if(!p.toString())return false;if(p.get('s'))st.season='Season '+p.get('s');if(p.get('h'))st.hero=p.get('h');if(p.get('m'))st.m=p.get('m');if(p.get('r'))st.r=p.get('r');if(p.get('q'))st.q=p.get('q');const bid=p.get('b');if(bid){const i=D.builds.findIndex(x=>x.id===bid);if(i>=0){const b=D.builds[i];if(b.only)st.season='Season '+b.only;open.add(i);st.b=bid;st.jump=i}}return true}
+function writeHash(){const p=new URLSearchParams();p.set('s',SEAS[st.season]);if(st.hero)p.set('h',st.hero);if(st.m!=='All')p.set('m',st.m);if(st.r!=='All')p.set('r',st.r);if(st.e!=='Any mode')p.set('e',st.e);if(st.q)p.set('q',st.q);if(st.b)p.set('b',st.b);const h='#'+p.toString();if(location.hash!==h)history.replaceState(null,'',h)}
+function readHash(){const p=new URLSearchParams(location.hash.slice(1));if(!p.toString())return false;if(p.get('s'))st.season='Season '+p.get('s');if(p.get('h'))st.hero=p.get('h');if(p.get('m'))st.m=p.get('m');if(p.get('r'))st.r=p.get('r');if(p.get('e'))st.e=p.get('e');if(p.get('q'))st.q=p.get('q');const bid=p.get('b');if(bid){const i=D.builds.findIndex(x=>x.id===bid);if(i>=0){const b=D.builds[i];if(b.only)st.season='Season '+b.only;open.add(i);st.b=bid;st.jump=i}}return true}
 
 let D;
 const seg=(id,opts,key)=>{const el=document.getElementById(id);el.innerHTML=opts.map(o=>`<button type="button" data-v="${esc(o)}" aria-pressed="${st[key]===o}">${esc(o==='All'&&key==='m'?'Any type':o==='All'&&key==='r'?'Any rating':o==='All'&&key==='p'?'Any pendant':o)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;st[key]=b.dataset.v;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()}};
@@ -248,20 +249,21 @@ function render(){
   roster();
   const H=Object.fromEntries(D.heroes.map(h=>[h.id,h]));
   const q=st.q.toLowerCase();
-  const list=D.builds.filter(b=>inS(b)&&(!st.hero||b.h===st.hero)&&(st.m==='All'||b.m===st.m)&&(st.r==='All'||RL[b.r]===st.r)&&(!q||JSON.stringify(b).toLowerCase().includes(q)||H[b.h].name.toLowerCase().includes(q))).sort((a,b)=>ORD[a.r]-ORD[b.r]||pwo(a)-pwo(b));
+  const list=D.builds.filter(b=>inS(b)&&(!st.hero||b.h===st.hero)&&(st.m==='All'||b.m===st.m)&&(st.r==='All'||RL[b.r]===st.r)&&(st.e==='Any mode'||!b.mode||b.mode===st.e)&&(!q||JSON.stringify(b).toLowerCase().includes(q)||H[b.h].name.toLowerCase().includes(q))).sort((a,b)=>ORD[a.r]-ORD[b.r]||pwo(a)-pwo(b));
   document.getElementById('count').textContent=`${list.length} of ${D.builds.filter(inS).length} ${st.season} builds`+(st.hero?` · ${H[st.hero].name}`:'');
   const g=document.getElementById('grid');
-  const fk=[st.hero,st.m,st.r,st.q,st.season].join('|');if(fk!==st.fk){st.fk=fk;st.all=false}
+  const fk=[st.hero,st.m,st.r,st.e,st.q,st.season].join('|');if(fk!==st.fk){st.fk=fk;st.all=false}
   if(st.jump!=null&&list.indexOf(D.builds[st.jump])>=9)st.all=true;
   const shown=st.all?list:list.slice(0,9),moreBtn=list.length>9?`<button type="button" class="seemore" id="seemore">${st.all?'Show fewer ▴':`See all ${list.length} builds ▾`}</button>`:'';
   g.innerHTML=list.length?shown.map(b=>{const id=D.builds.indexOf(b),o=open.has(id),s8=b.s8,pic=[...(b.asc||[]),...(b.bls||[])].filter(iurl);
-  return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span><span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.pw?`<span class="tag" style="--c:var(--rare)" title="Estimated from the creator's claim: ${esc(b.pw[1])}">Power ${esc(b.pw[0])}</span>`:''}${b.src?`<span class="tag" style="--c:var(--norm)">${esc(b.src)}</span>`:''}${b.unv&&st.season==='Season 8'?'<span class="tag" style="--c:var(--mute)">Untested</span>':''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
+  return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span><span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.mode?`<span class="tag" style="--c:${b.mode==='Endless'?'var(--leg)':'var(--norm)'}" title="${esc(b.mnote)}">${b.mode==='Endless'?'Endless':'R10'} only</span>`:''}${b.pw?`<span class="tag" style="--c:var(--rare)" title="Estimated from the creator's claim: ${esc(b.pw[1])}">Power ${esc(b.pw[0])}</span>`:''}${b.src?`<span class="tag" style="--c:var(--norm)">${esc(b.src)}</span>`:''}${b.unv&&st.season==='Season 8'?'<span class="tag" style="--c:var(--mute)">Untested</span>':''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
   <div class="strip" title="Ascensions and blessings">${pic.map(n=>ico(n)).join('')}</div>
   <div class="det">
    <div><h4>Ascensions, in pick order</h4>${b.asc&&b.asc.length?chips(b.asc,b.core,1)+(b.ascnote?`<p class="note" style="margin-top:8px">${esc(b.ascnote)}</p>`:'')+(b.core?`<p class="note" style="margin-top:8px">Gold outline = core: take ${b.core>1?'these':'this'} the moment ${b.core>1?'they show':'it shows'} up. The rest are in the wiki's suggested order.</p>`:'<p class="note" style="margin-top:8px">Not ranked yet: the source gives no priority.</p>'):'<p class="note">None listed.</p>'}</div>
    <div><h4>Blessings (R10)</h4>${(()=>{const all=b.bls||[],must=all.filter(n=>/\b(must|reinc)\b/i.test(note(n))),rest=all.filter(n=>!must.includes(n)),sb=st.season==='Season 8'&&s8&&s8.bless;if(!all.length&&!sb)return '<p class="note">None listed.</p>';const sbChip=sb?`<div class="chip"${tip(sb[0])}>${ico(sb[0])}<span>${esc(sb[0])}</span><em>S8</em></div>`:'';return `<div class="chips">${chipList(must,must.length)}${sbChip}${chipList(rest,0)}</div>`+(sb?`<p class="note" style="margin-top:8px">${esc(sb[1])} ${must.length?`Take ${must.length>1?'the must blessings':esc(clean(must[0]))} first; the season blessing replaces the weakest of the rest.`:'If it shows up, take it over the weakest of the others.'}</p>`:'')})()}
     <h4 style="margin-top:14px">Weapons</h4><p>${(b.wpn||[]).length?b.wpn.map(wtip).join(', '):'Any'}</p>
     <h4 style="margin-top:14px">Scrolls</h4><p>${(b.scr||[]).length?b.scr.map(n=>dsc(n)?`<span class="tipt"${tip(n)} tabindex="0">${esc(n)}</span>`:esc(n)).join(', '):'Any'}</p></div>
+   ${b.mode?`<div class="tal"><h4>Game mode: ${esc(b.mode)} only</h4><p>${esc(b.mnote)} Our estimate.</p></div>`:''}
    ${b.vid?`<div class="tal"><h4>Source</h4><p><a href="https://www.bilibili.com/video/${esc(b.vid)}" target="_blank" rel="noopener">Bilibili build sheet (${esc(b.vid)})</a>. Creator's claim: ${esc(b.pw[1])}. Power ${esc(b.pw[0])} is our estimate from that claim; untested.</p></div>`:''}
    ${seasonBlock(b)}
    ${(D.talents&&D.talents[b.h])?`<div class="tal"><h4>Hero talents (talent tree)</h4><p>${D.talents[b.h].map(x=>`<span class="tipt" data-tip="${esc(x[1])}" data-tn="${esc(x[0])}" tabindex="0">${esc(x[0])}</span>`).join(', ')}</p></div>`:''}
@@ -298,9 +300,9 @@ document.addEventListener('scroll',()=>{TP.style.display='none'},{passive:true})
 document.addEventListener('error',e=>{const t=e.target;if(t.tagName!=='IMG')return;if(t.classList.contains('ico')){const x=document.createElement('span');x.className='ico';x.textContent=t.dataset.l||'?';if(t.dataset.tip){x.dataset.tip=t.dataset.tip;x.dataset.tn=t.dataset.tn}t.replaceWith(x)}else t.remove()},true);
 seg('fs',['Season 9','Season 8'],'season');
 seg('fm',['All','Weapon','Primary skill','Secondary skill','Season skill','Other'],'m');
-seg('fr',['All','Broken','Strong','Solid','Draft'],'r');
+seg('fr',['All','Broken','Strong','Solid','Draft'],'r');seg('fe',['Any mode','R10','Endless'],'e');
 
 document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value;render()});
-fetch('builds.json').then(r=>r.json()).then(d=>{D=d;if(!readHash()&&D.season&&D.season.date&&new Date()>=new Date(D.season.date+'T00:00:00'))st.season='Season 9';seg('fs',['Season 9','Season 8'],'season');seg('fm',['All','Weapon','Primary skill','Secondary skill','Season skill','Other'],'m');seg('fr',['All','Broken','Strong','Solid','Draft'],'r');document.getElementById('q').value=st.q;roster();render();season();if(st.jump!=null){const n=G.querySelector(`[data-i="${st.jump}"]`);st.jump=null;if(n){n.style.scrollMarginTop=(document.querySelector('.bar').offsetHeight+16)+'px';n.scrollIntoView({block:'start'})}}}).catch(()=>{document.getElementById('grid').innerHTML='<p class="empty">Could not load builds.json.</p>'});
+fetch('builds.json').then(r=>r.json()).then(d=>{D=d;if(!readHash()&&D.season&&D.season.date&&new Date()>=new Date(D.season.date+'T00:00:00'))st.season='Season 9';seg('fs',['Season 9','Season 8'],'season');seg('fm',['All','Weapon','Primary skill','Secondary skill','Season skill','Other'],'m');seg('fr',['All','Broken','Strong','Solid','Draft'],'r');seg('fe',['Any mode','R10','Endless'],'e');document.getElementById('q').value=st.q;roster();render();season();if(st.jump!=null){const n=G.querySelector(`[data-i="${st.jump}"]`);st.jump=null;if(n){n.style.scrollMarginTop=(document.querySelector('.bar').offsetHeight+16)+'px';n.scrollIntoView({block:'start'})}}}).catch(()=>{document.getElementById('grid').innerHTML='<p class="empty">Could not load builds.json.</p>'});
 }
 </script>
