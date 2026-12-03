@@ -22,7 +22,7 @@
    COLOUR ink-violet ground, scroll-orange lead, rare purple, normal cyan, cursed red for drafts
    TYPE Barlow Condensed 700 + Barlow
    LAYOUT laptop: title row with search, roster wall full width, filters, build grid; phone: title, roster 2-col, filters, cards */
-:root{color-scheme:light dark;--bg:light-dark(#f5f2ec,#15121b);--panel:light-dark(#fffdf9,#1e1a27);--ink:light-dark(#1d1a22,#ece8f2);--mute:light-dark(#5d5866,#a49fb0);--line:light-dark(#ddd6cb,#332d40);--leg:light-dark(#c2560a,#ff9a3c);--rare:light-dark(#7a3fc2,#b98af0);--norm:light-dark(#0f7d8a,#55d0dc);--draft:light-dark(#b0303a,#f0656e);--hi:light-dark(#fff0e0,#2c2016)}
+:root{color-scheme:light dark;--bg:light-dark(#f5f2ec,#15121b);--panel:light-dark(#fffdf9,#1e1a27);--ink:light-dark(#1d1a22,#ece8f2);--mute:light-dark(#5d5866,#a49fb0);--line:light-dark(#ddd6cb,#332d40);--leg:light-dark(#c2560a,#ff9a3c);--rare:light-dark(#7a3fc2,#b98af0);--norm:light-dark(#0f7d8a,#55d0dc);--draft:light-dark(#b0303a,#f0656e);--unt:light-dark(#8a6400,#e6c25a);--hi:light-dark(#fff0e0,#2c2016)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip;margin:0}
@@ -143,7 +143,8 @@ a{color:var(--rare)}
       <span><i class="pip" style="--c:var(--leg)"></i>Broken</span>
       <span><i class="pip" style="--c:var(--rare)"></i>Strong</span>
       <span><i class="pip" style="--c:var(--norm)"></i>Solid</span>
-      <span><i class="pip" style="--c:var(--draft)"></i>Untested draft</span>
+      <span title="Community builds (Discord, Reddit, Bilibili and others) we have not tested ourselves"><i class="pip" style="--c:var(--unt)"></i>Untested</span>
+      <span title="Our own theorized builds, not tested"><i class="pip" style="--c:var(--draft)"></i>Draft</span>
     </div>
   </div>
   <div class="roster" id="roster"></div>
@@ -202,9 +203,9 @@ a{color:var(--rare)}
 const JCOL={'Weapon':'#ff6a3d','Primary skill':'#e35ae3','Secondary skill':'#3fd6e8','General':'#7ddf4a','Soul Pendant DMG':'#f2cf1d'};
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const RC={broken:'var(--leg)',strong:'var(--rare)',ok:'var(--norm)',draft:'var(--draft)'};
-const RL={broken:'Broken',strong:'Strong',ok:'Solid',draft:'Draft'};
-const ORD={broken:0,strong:1,ok:2,draft:3};const PWO={S:0,'S/A':1,A:2,'B+':3,B:4,C:5},pwo=b=>b.pw?PWO[b.pw[0]]??6:7;
+const RC={broken:'var(--leg)',strong:'var(--rare)',ok:'var(--norm)',untested:'var(--unt)',draft:'var(--draft)'};
+const RL={broken:'Broken',strong:'Strong',ok:'Solid',untested:'Untested',draft:'Draft'};
+const ORD={broken:0,strong:1,ok:2,untested:3,draft:4};const PWO={S:0,'S/A':1,A:2,'B+':3,B:4,C:5},pwo=b=>b.pw?PWO[b.pw[0]]??6:7;
 const st={hero:null,m:'All',r:'All',e:'Any mode',q:'',season:'Season 8'};
 const inS=b=>!b.only||('Season '+b.only)===st.season;
 const heroOn=h=>h.dlc!=='Lunar Melody'||st.season==='Season 9';
@@ -256,7 +257,7 @@ function render(){
   if(st.jump!=null&&list.indexOf(D.builds[st.jump])>=9)st.all=true;
   const shown=st.all?list:list.slice(0,9),moreBtn=list.length>9?`<button type="button" class="seemore" id="seemore">${st.all?'Show fewer ▴':`See all ${list.length} builds ▾`}</button>`:'';
   g.innerHTML=list.length?shown.map(b=>{const id=D.builds.indexOf(b),o=open.has(id),s8=b.s8,pic=[...(b.asc||[]),...(b.bls||[])].filter(iurl);
-  return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span><span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.mode?`<span class="tag" style="--c:${b.mode==='Endless'?'var(--leg)':'var(--norm)'}" title="${esc(b.mnote)}">${b.mode==='Endless'?'Endless':'R10'} only</span>`:''}${b.pw?`<span class="tag" style="--c:var(--rare)" title="Estimated from the creator's claim: ${esc(b.pw[1])}">Power ${esc(b.pw[0])}</span>`:''}${b.src?`<span class="tag" style="--c:var(--norm)">${esc(b.src)}</span>`:''}${b.unv&&st.season==='Season 8'?'<span class="tag" style="--c:var(--mute)">Untested</span>':''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
+  return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span><span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.mode?`<span class="tag" style="--c:${b.mode==='Endless'?'var(--leg)':'var(--norm)'}" title="${esc(b.mnote)}">${b.mode==='Endless'?'Endless':'R10'} only</span>`:''}${b.pw?`<span class="tag" style="--c:var(--rare)" title="Estimated from the creator's claim: ${esc(b.pw[1])}">Power ${esc(b.pw[0])}</span>`:''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
   <div class="strip" title="Ascensions and blessings">${pic.map(n=>ico(n)).join('')}</div>
   <div class="det">
    <div><h4>Ascensions, in pick order</h4>${b.asc&&b.asc.length?chips(b.asc,b.core,1)+(b.ascnote?`<p class="note" style="margin-top:8px">${esc(b.ascnote)}</p>`:'')+(b.core?`<p class="note" style="margin-top:8px">Gold outline = core: take ${b.core>1?'these':'this'} the moment ${b.core>1?'they show':'it shows'} up. The rest are in the wiki's suggested order.</p>`:'<p class="note" style="margin-top:8px">Not ranked yet: the source gives no priority.</p>'):'<p class="note">None listed.</p>'}</div>
@@ -300,9 +301,9 @@ document.addEventListener('scroll',()=>{TP.style.display='none'},{passive:true})
 document.addEventListener('error',e=>{const t=e.target;if(t.tagName!=='IMG')return;if(t.classList.contains('ico')){const x=document.createElement('span');x.className='ico';x.textContent=t.dataset.l||'?';if(t.dataset.tip){x.dataset.tip=t.dataset.tip;x.dataset.tn=t.dataset.tn}t.replaceWith(x)}else t.remove()},true);
 seg('fs',['Season 9','Season 8'],'season');
 seg('fm',['All','Weapon','Primary skill','Secondary skill','Season skill','Other'],'m');
-seg('fr',['All','Broken','Strong','Solid','Draft'],'r');seg('fe',['Any mode','R10','Endless'],'e');
+seg('fr',['All','Broken','Strong','Solid','Untested','Draft'],'r');seg('fe',['Any mode','R10','Endless'],'e');
 
 document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value;render()});
-fetch('builds.json').then(r=>r.json()).then(d=>{D=d;if(!readHash()&&D.season&&D.season.date&&new Date()>=new Date(D.season.date+'T00:00:00'))st.season='Season 9';seg('fs',['Season 9','Season 8'],'season');seg('fm',['All','Weapon','Primary skill','Secondary skill','Season skill','Other'],'m');seg('fr',['All','Broken','Strong','Solid','Draft'],'r');seg('fe',['Any mode','R10','Endless'],'e');document.getElementById('q').value=st.q;roster();render();season();if(st.jump!=null){const n=G.querySelector(`[data-i="${st.jump}"]`);st.jump=null;if(n){n.style.scrollMarginTop=(document.querySelector('.bar').offsetHeight+16)+'px';n.scrollIntoView({block:'start'})}}}).catch(()=>{document.getElementById('grid').innerHTML='<p class="empty">Could not load builds.json.</p>'});
+fetch('builds.json').then(r=>r.json()).then(d=>{D=d;if(!readHash()&&D.season&&D.season.date&&new Date()>=new Date(D.season.date+'T00:00:00'))st.season='Season 9';seg('fs',['Season 9','Season 8'],'season');seg('fm',['All','Weapon','Primary skill','Secondary skill','Season skill','Other'],'m');seg('fr',['All','Broken','Strong','Solid','Untested','Draft'],'r');seg('fe',['Any mode','R10','Endless'],'e');document.getElementById('q').value=st.q;roster();render();season();if(st.jump!=null){const n=G.querySelector(`[data-i="${st.jump}"]`);st.jump=null;if(n){n.style.scrollMarginTop=(document.querySelector('.bar').offsetHeight+16)+'px';n.scrollIntoView({block:'start'})}}}).catch(()=>{document.getElementById('grid').innerHTML='<p class="empty">Could not load builds.json.</p>'});
 }
 </script>

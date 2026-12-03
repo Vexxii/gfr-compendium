@@ -32,6 +32,12 @@ MODE = {
  'Hail of Bullets': ('R10', FLAT), 'Weapon Boosting (Qi)': ('R10', FLAT),
 }
 have = {b['n'] for b in d['builds']}
+# Rating scheme (user, 2026-12-03): 'untested' = community builds (Discord, Reddit, Bilibili...) we have not tested;
+# 'draft' = our own theorized builds; wiki builds keep their rating. The community's own claim stays in b['claim'].
+for b in d['builds']:
+    if b.get('src') and b['r'] != 'untested':
+        if b['r'] != 'draft': b['claim'] = b['r']
+        b['r'] = 'untested'
 # Ratings set by the user (2026-12-03), replacing the draft rating.
 RATE = {'Wind God Pendant Secondary Spam': 'strong', 'Tornado Slam': 'broken'}
 assert set(RATE) <= have, set(RATE) - have
