@@ -1,0 +1,11 @@
+# Local only
+.claude/
+notes/_builds.backup*.json
+notes/_need.json
+# Game text export (the game's own files) and Discord notes stay local
+notes/gametext.json
+notes/gametext_report.md
+notes/s8_gametext.txt
+notes/s8_abilities.txt
+notes/discord-build-discussions.md
+__pycache__/

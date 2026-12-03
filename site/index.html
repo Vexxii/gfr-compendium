@@ -1,0 +1,274 @@
+<meta charset="utf-8">
+<title>GFR Build Compendium</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday (hobby reference, used mid-run)
+   IDEA the game's own occult-scroll rarity borders: Legendary orange = broken, Rare purple = strong, Normal cyan = solid
+   PICTURE the 14-hero roster as a wall of tiles, each carrying its builds as rarity pips; clicking filters everything
+   COLOUR ink-violet ground, scroll-orange lead, rare purple, normal cyan, cursed red for drafts
+   TYPE Barlow Condensed 700 + Barlow
+   LAYOUT laptop: title row with search, roster wall full width, filters, build grid; phone: title, roster 2-col, filters, cards */
+:root{color-scheme:light dark;--bg:light-dark(#f5f2ec,#15121b);--panel:light-dark(#fffdf9,#1e1a27);--ink:light-dark(#1d1a22,#ece8f2);--mute:light-dark(#5d5866,#a49fb0);--line:light-dark(#ddd6cb,#332d40);--leg:light-dark(#c2560a,#ff9a3c);--rare:light-dark(#7a3fc2,#b98af0);--norm:light-dark(#0f7d8a,#55d0dc);--draft:light-dark(#b0303a,#f0656e);--hi:light-dark(#fff0e0,#2c2016)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:12px}
+.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
+.lede{color:var(--mute);margin:8px 0 0;max-width:60ch}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.pip{display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--c)}
+.roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px;margin-top:22px}
+.hero{all:unset;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 12px 10px;display:grid;gap:6px;position:relative;transition:border-color .15s,transform .15s}
+.hero:hover{border-color:var(--mute)}
+.hero:focus-visible{outline:2px solid var(--leg);outline-offset:2px}
+.hero[aria-pressed=true]{border-color:var(--leg);background:var(--hi)}
+.hero b{font-family:"Barlow Condensed";font-size:22px;line-height:1}
+.hero small{color:var(--mute);font-size:13px;line-height:1.25}
+.pips{display:flex;flex-wrap:wrap;gap:3px;min-height:12px}
+.pips i{width:12px;height:12px;border-radius:2px;background:var(--c)}
+.pips i.leg{box-shadow:0 0 0 1px var(--c),0 0 6px var(--c)}
+.stat{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-block:1px solid var(--line);padding-block:10px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}
+.seg button{all:unset;cursor:pointer;padding:8px 12px;font-size:14px;font-weight:600;min-height:20px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible{outline:2px solid var(--leg);outline-offset:-2px}
+input[type=search]{font:16px Barlow,sans-serif;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);width:min(100%,260px)}
+.count{margin-left:auto;font-size:14px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px;margin-top:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:10px;padding:14px 16px;display:grid;gap:8px;align-content:start}
+.card.broken{background:linear-gradient(var(--hi),var(--panel) 70%)}
+.ch{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.ch h3{font-size:24px}
+.who{font-size:14px;color:var(--mute)}
+.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;border:1px solid var(--c);color:var(--c);white-space:nowrap}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.card p{margin:0;font-size:15px}
+dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:4px 10px;font-size:14px}
+dt{color:var(--mute);font-weight:600}
+dd{margin:0}
+.empty{padding:40px 0;color:var(--mute);text-align:center;grid-column:1/-1}
+.scrolls{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+.scrolls div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.scrolls h3{font-size:20px;margin-bottom:6px}
+.scrolls ul,.season ul{margin:0;padding-left:18px;font-size:14px}
+.scrolls li{margin-bottom:3px}
+.season{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.clock{background:var(--panel);border:1px solid var(--leg);border-radius:12px;padding:18px 20px}
+.clock .big{font-family:"Barlow Condensed";font-size:clamp(44px,7vw,72px);line-height:1;color:var(--leg);font-variant-numeric:tabular-nums}
+.season li{margin-bottom:8px;font-size:15px}
+.note{font-size:13px;color:var(--mute)}
+a{color:var(--rare)}
+.ico{width:28px;height:28px;border-radius:6px;background:var(--line);object-fit:cover;flex:none;display:inline-grid;place-items:center;font:700 12px "Barlow Condensed";color:var(--mute)}
+.strip{display:flex;flex-wrap:wrap;gap:4px}
+#tip{position:fixed;z-index:50;max-width:min(360px,calc(100vw - 24px));padding:10px 12px;border-radius:8px;background:var(--panel);color:var(--ink);border:1px solid var(--line);box-shadow:0 6px 24px rgb(0 0 0/.25);font-size:14px;line-height:1.45;pointer-events:none;display:none}
+#tip b{display:block;font-size:15px;margin-bottom:2px}
+.tipt{text-decoration:underline dotted;text-underline-offset:3px;cursor:help}
+.strip .ico{width:30px;height:30px}
+.card{cursor:pointer;transition:border-color .15s}
+.card:hover{border-color:var(--mute);border-left-color:var(--c)}
+.card:focus-visible{outline:2px solid var(--leg);outline-offset:2px}
+.card.open{grid-column:1/-1;cursor:default}
+.more{font-size:13px;color:var(--mute);display:flex;justify-content:space-between;align-items:center}
+.det{display:none;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));border-top:1px solid var(--line);padding-top:14px;margin-top:4px}
+.card.open .det{display:grid}
+.card.open .strip{display:none}
+.det h4{font:700 16px "Barlow Condensed";margin:0 0 8px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.chips{display:grid;gap:6px}
+.chip{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:500}
+.chip .ico{width:36px;height:36px}
+.chip .n{width:20px;text-align:right;font-size:13px;font-weight:700;color:var(--mute);flex:none}
+.chip.core .n{color:var(--leg)}
+.chip.core span:not(.n){font-weight:700}
+.chip em{font-style:normal;font-size:12px;font-weight:600;color:var(--leg);margin-left:auto;padding-left:8px}
+.s8{background:var(--hi);border:1px solid var(--leg);border-radius:10px;padding:12px 14px;grid-column:1/-1}
+.s8 h4{color:var(--leg)}
+.s8 p{font-size:15px;margin:0 0 8px}
+.s8 ul{margin:0;padding-left:18px;font-size:14px}
+.pend{display:inline-flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.aff{margin:4px 0 0 18px;font-size:14px}.aff li{margin-bottom:6px}.aff .tag{font-size:11px;margin-right:4px}
+.jrow{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:4px 0}.jc{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);min-width:120px}.jade{font-size:13px;border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:2px 7px;cursor:help}.jade b{color:var(--leg)}
+.hero .hp{display:flex;gap:10px;align-items:center}
+.hero .hp img{width:40px;height:40px;border-radius:8px;object-fit:cover;background:var(--line)}
+.ptier{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.ptier div{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:10px;padding:12px 14px;font-size:14px}
+.ptier b{font:700 20px "Barlow Condensed";display:block;margin-bottom:4px}
+.past{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.past div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.past h3{font-size:20px}.past .note{margin:2px 0 8px}
+.past ul{margin:0 0 8px;padding-left:18px;font-size:14px}
+.past p{margin:0;font-size:14px;border-top:1px solid var(--line);padding-top:8px}
+@media(max-width:720px){.season{grid-template-columns:1fr}.roster{grid-template-columns:repeat(2,minmax(0,1fr))}.count{margin-left:0;width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.fold{border:1px solid var(--line);border-radius:10px;background:var(--panel);margin-top:10px}
+.fold summary{cursor:pointer;padding:14px 16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font:700 20px "Barlow Condensed",sans-serif;list-style:none}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary::before{content:"▸";color:var(--mute);transition:transform .15s}
+.fold[open] summary::before{transform:rotate(90deg)}
+.fold summary small{font:500 14px Barlow,sans-serif;color:var(--mute)}
+.fold-b{padding:0 16px 16px}
+</style>
+
+<section class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Gunfire Reborn build compendium</h1>
+      <p class="lede">Wiki and Discord builds for every hero, rated in the game's own scroll colours, with a season plan for each. Use the Season 8 / Season 9 switch in the filter bar: shared builds show that season's plan, and season-only builds (like the pendant builds) appear only in their season. Click a hero to jump to their builds; click a build to open its ascensions, blessings and season focus. Season details are at the bottom.</p>
+    </div>
+    <div class="legend">
+      <span><i class="pip" style="--c:var(--leg)"></i>Broken</span>
+      <span><i class="pip" style="--c:var(--rare)"></i>Strong</span>
+      <span><i class="pip" style="--c:var(--norm)"></i>Solid</span>
+      <span><i class="pip" style="--c:var(--draft)"></i>Untested draft</span>
+    </div>
+  </div>
+  <div class="roster" id="roster"></div>
+</div></section>
+
+<div class="bar band" style="padding-block:10px"><div class="wrap filters">
+  <div class="seg" id="fs" role="group" aria-label="Season"></div>
+  <div class="seg" id="fm" role="group" aria-label="Build type"></div>
+  <div class="seg" id="fr" role="group" aria-label="Rating"></div>
+  <input type="search" id="q" placeholder="Search weapon, scroll, ascension" aria-label="Search builds">
+  <span class="count" id="count"></span>
+</div></div>
+
+<section class="band"><div class="wrap">
+  <div class="grid" id="grid"><p class="empty">Loading builds…</p></div>
+</div></section>
+
+<section class="band" id="ref"><div class="wrap">
+  <h2>Season and reference</h2>
+  <details class="fold"><summary><span id="s8-name">Season 8</span><small>Soul Pendants, Soul Seals, Soul Jades</small></summary><div class="fold-b">
+  
+  <p class="lede" id="s8-how" style="margin:-4px 0 14px"></p>
+  <div class="ptier" id="s8-pend"></div>
+  <div class="ptier" id="s8-extra" style="margin-top:12px"></div>
+  <p class="note" id="s8-gap" style="margin-top:10px"></p>
+</div></details>
+  <details class="fold"><summary><span id="s-name">Season 9</span><small id="s9-sum">Countdown and what to test</small></summary><div class="fold-b">
+  
+  <div class="season">
+    <div>
+      <div class="clock"><div class="big" id="cd">–</div><div id="cd-l" class="note"></div></div>
+      <h3 style="font-size:20px;margin:18px 0 8px">What to test first</h3>
+      <ul id="s-watch"></ul>
+    </div>
+    <div><h3 style="font-size:20px;margin-bottom:8px">Known so far</h3><ul id="s-facts"></ul></div>
+  </div>
+  <h3 style="font-size:20px;margin:18px 0 8px">Season 9 approach</h3>
+  <p class="note" style="border:0;padding:0">Switch the filter bar to Season 9 to see the launch-day draft cards for Lang Yao, Loong and the new weapons. Nothing there is tested.</p>
+  <ul id="s-drafts"></ul>
+</div></details>
+  <details class="fold"><summary><span>Past seasons, applied to Season 8</span><small>Broken pieces from Seasons 1-6</small></summary><div class="fold-b">
+  
+  <p class="lede" style="margin:-4px 0 14px">Each season is the same idea with a different system. These were the broken pieces from each one, and where they show up now.</p>
+  <div class="past" id="past"></div>
+</div></details>
+  <details class="fold"><summary><span>Universal occult scrolls by role</span><small>Good picks for any hero</small></summary><div class="fold-b">
+  
+  <div class="scrolls" id="scrolls"></div>
+  </div></details>
+  <p class="note" style="margin-top:18px">Sources: the <a href="https://gunfirereborn.fandom.com/wiki/Heroes">Gunfire Reborn Fandom wiki</a> Build Strategies sections and its <a href="https://gunfirereborn.fandom.com/wiki/Occult_Scrolls">Occult Scrolls</a> list, its Season 1-6 pages, community notes from the official Discord #build-discussions, and Season 9 news from KeenGamer, Rogueliker and Gamemeca. Icons are from the wiki. Builds marked "draft" are Claude's untested ideas for heroes the wiki hasn't covered yet. Ratings follow the wiki's own wording ("extremely powerful", "functionally infinite"); nothing here was tested in game. Everything assumes Reincarnation 10. Ascension order puts the wiki's or Discord's flagged "priority" picks first (gold). <span id="upd"></span></p>
+
+</div></section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const RC={broken:'var(--leg)',strong:'var(--rare)',ok:'var(--norm)',draft:'var(--draft)'};
+const RL={broken:'Broken',strong:'Strong',ok:'Solid',draft:'Draft'};
+const ORD={broken:0,strong:1,ok:2,draft:3};
+const st={hero:null,m:'All',r:'All',q:'',season:'Season 8'};
+const inS=b=>!b.only||('Season '+b.only)===st.season;
+const heroOn=h=>h.dlc!=='Lunar Melody'||st.season==='Season 9';
+const open=new Set();
+const IB='https://static.wikia.nocookie.net/gunfire_reborn/images/';
+const key=x=>x.replace(/\(.*?\)/g,'').trim().replace(/\s\d+$/,'').toLowerCase().replace(/[^a-z]/g,'');
+const ALIAS={pyroelectroacidominance:'pyrodominance',lightninggovernoronly:'lightninggovernor',fieldproficiencyoroverconsumption:'fieldproficiency'};
+const dsc=n=>{const k=key(n);return D.desc[k]||D.desc[ALIAS[k]]||''};
+const tip=n=>{const t=dsc(n);return t?` data-tip="${esc(t)}" data-tn="${esc(clean(n))}"`:''};
+function iurl(n){const k=key(n),kk=D.icons[k]?k:(D.icons[ALIAS[k]]?ALIAS[k]:null);return kk?'icons/'+kk+'.webp':null}
+const note=n=>{const m=n.match(/\(([^)]*)\)|\s(\d)$/);return m?(m[1]||('Lv '+m[2])):''};
+const clean=n=>n.replace(/\(.*?\)/g,'').replace(/\s\d$/,'').trim();
+function ico(n,big){const u=iurl(n);return u?`<img class="ico"${tip(n)} src="${esc(u)}" alt="${esc(clean(n))}" loading="lazy" referrerpolicy="no-referrer" data-l="${esc((clean(n)[0]||'?').toUpperCase())}">`:`<span class="ico" aria-hidden="true">${esc((clean(n)[0]||'?').toUpperCase())}</span>`}
+const chips=(a,c,num)=>`<div class="chips">${a.map((n,i)=>`<div class="chip${i<c?' core':''}"${tip(n)}>${num?`<span class="n">${i+1}</span>`:''}${ico(n)}<span>${esc(clean(n))}</span>${note(n)?`<em>${esc(note(n))}</em>`:''}</div>`).join('')}</div>`;
+let D;
+const seg=(id,opts,key)=>{const el=document.getElementById(id);el.innerHTML=opts.map(o=>`<button type="button" data-v="${esc(o)}" aria-pressed="${st[key]===o}">${esc(o==='All'&&key==='m'?'Any type':o==='All'&&key==='r'?'Any rating':o==='All'&&key==='p'?'Any pendant':o)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;st[key]=b.dataset.v;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()}};
+function roster(){
+  const el=document.getElementById('roster');
+  el.innerHTML=D.heroes.filter(heroOn).map(h=>{const bs=D.builds.filter(b=>b.h===h.id&&inS(b)).sort((a,b)=>ORD[a.r]-ORD[b.r]);
+    return `<button class="hero" type="button" data-h="${h.id}" aria-pressed="${st.hero===h.id}"><span class="hp"><img src="icons/hero_${esc(h.id)}.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><b>${esc(h.name)}</b></span><small>${esc(h.p)} · ${esc(h.s)}</small><span class="stat">HP ${esc(h.hp)} · ${esc(h.def)} · Speed ${h.spd}</span><span class="pips">${bs.map(b=>`<i class="${b.r==='broken'?'leg':''}" style="--c:${RC[b.r]}" title="${esc(b.n)}"></i>`).join('')}</span><small>${esc(h.dlc==='Base'?'Base game':h.dlc+' DLC')}</small></button>`}).join('');
+  el.onclick=e=>{const b=e.target.closest('.hero');if(!b)return;st.hero=st.hero===b.dataset.h?null:b.dataset.h;el.querySelectorAll('.hero').forEach(x=>x.setAttribute('aria-pressed',x.dataset.h===st.hero));render();if(st.hero){const g=document.getElementById('grid');g.style.scrollMarginTop=(document.querySelector('.bar').offsetHeight+16)+'px';g.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}};
+}
+const row=(k,a)=>a&&a.length?`<dt>${k}</dt><dd>${a.map(esc).join(', ')}</dd>`:'';
+function seasonBlock(b){const s8=b.s8,s9=b.s9;
+  if(st.season==='Season 9')return `<div class="s8"><h4>Season 9 plan · draft</h4>${s9?`<p><b>Why:</b> ${esc(s9.why)}</p><p>${esc(s9.pri)}</p>`:'<p class="note" style="border:0;padding:0;margin:0">Pending until launch on December 8. The base build above carries over; the Sigil Arts and Cloud Scripts to pair with it come once the real data is out.</p>'}</div>`;
+  if(!s8)return '';
+  const P=(D.s8.pend||[]).find(p=>p.n===s8.pend)||{},af=(s8.pick||[]).map(i=>(P.aff||[])[i]).filter(Boolean);
+  const JC=Object.fromEntries((D.s8.jadelist||[]).map(j=>[j.n,j.c])),gems=s8.gems||[],cats=[...new Set(gems.map(g=>JC[g[0]]))];
+  const affHtml=af.length?`<h4 style="margin-top:10px">Pick these 3 affixes, in order</h4><ol class="aff">${af.map(a=>`<li><span class="tag" style="--c:var(--${a.r==='Normal'?'norm':a.r==='Rare'?'rare':'leg'})">${esc(D.s8.tn[a.t])} · ${esc(a.r)}</span> ${esc(a.x)}</li>`).join('')}</ol>`:'';
+  const gemHtml=gems.length?`<h4 style="margin-top:10px">Soul Jades (12 slots)</h4>${cats.map(c=>`<div class="jrow"><span class="jc">${esc(c)}</span>${gems.filter(g=>JC[g[0]]===c).map(g=>`<span class="jade"${tip(g[0])}>${esc(g[0])}${g[1]>1?` <b>×${g[1]}</b>`:''}</span>`).join('')}</div>`).join('')}${s8.extra&&s8.extra.length?`<div class="jrow"><span class="jc">+3 with Jade Slot Expansion</span>${s8.extra.map(g=>`<span class="jade"${tip(g[0])}>${esc(g[0])}${g[1]>1?` <b>×${g[1]}</b>`:''}</span>`).join('')}</div>`:''}${s8.gnote?`<p class="note" style="border:0;padding:0;margin:6px 0 10px">${esc(s8.gnote)}</p>`:''}`:'';
+  const blsHtml=s8.bless?`<p><b>Season blessing:</b> <span class="jade"${tip(s8.bless[0])}>${esc(s8.bless[0])}</span> ${esc(s8.bless[1])}</p>`:'';
+  return `<div class="s8"><h4>Season 8 loadout</h4><p class="note" style="border:0;padding:0;margin:0 0 8px">Pendant, affix and jade text is from the game's files. The loadout is our analysis and untested.</p><div class="pend"><span class="tag" style="--c:var(--rare)">Pendant: ${esc(s8.pend)}</span>${s8.alt?`<span class="tag" style="--c:var(--mute)">Alt: ${esc(s8.alt)}</span>`:''}</div>${P.base?`<details><summary style="font-size:13px;cursor:pointer">Base skill · Energy cap ${P.cap}, restore ${P.restore}, cost ${P.cost}</summary><p style="font-size:14px;margin:4px 0 0">${esc(P.base)}</p></details>`:''}${affHtml}${gemHtml}${blsHtml}<p><b>Why this pendant:</b> ${esc(s8.why)}</p><p>${esc(s8.pri)}</p>${s8.past&&s8.past.length?`<h4 style="margin-top:10px">Borrowed from past seasons</h4><ul>${s8.past.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>`}
+function render(){
+  if(st.hero&&!heroOn(D.heroes.find(h=>h.id===st.hero)))st.hero=null;
+  roster();
+  const H=Object.fromEntries(D.heroes.map(h=>[h.id,h]));
+  const q=st.q.toLowerCase();
+  const list=D.builds.filter(b=>inS(b)&&(!st.hero||b.h===st.hero)&&(st.m==='All'||b.m===st.m)&&(st.r==='All'||RL[b.r]===st.r)&&(!q||JSON.stringify(b).toLowerCase().includes(q)||H[b.h].name.toLowerCase().includes(q))).sort((a,b)=>ORD[a.r]-ORD[b.r]);
+  document.getElementById('count').textContent=`${list.length} of ${D.builds.filter(inS).length} ${st.season} builds`+(st.hero?` · ${H[st.hero].name}`:'');
+  const g=document.getElementById('grid');
+  g.innerHTML=list.length?list.map(b=>{const id=D.builds.indexOf(b),o=open.has(id),s8=b.s8,pic=[...(b.asc||[]),...(b.bls||[])].filter(iurl);
+  return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span><span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.src?`<span class="tag" style="--c:var(--norm)">${esc(b.src)}</span>`:''}${b.unv&&st.season==='Season 8'?'<span class="tag" style="--c:var(--mute)">Untested</span>':''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
+  <div class="strip" title="Ascensions and blessings">${pic.map(n=>ico(n)).join('')}</div>
+  <div class="det">
+   <div><h4>Ascensions, in pick order</h4>${b.asc&&b.asc.length?chips(b.asc,b.core,1)+(b.ascnote?`<p class="note" style="margin-top:8px">${esc(b.ascnote)}</p>`:'')+(b.core?`<p class="note" style="margin-top:8px">Gold = core: take ${b.core>1?'these':'this'} the moment ${b.core>1?'they show':'it shows'} up. The rest are in the wiki's suggested order.</p>`:'<p class="note" style="margin-top:8px">Not ranked yet: the source gives no priority.</p>'):'<p class="note">None listed.</p>'}</div>
+   <div><h4>Blessings (R10)</h4>${b.bls&&b.bls.length?chips(b.bls,0):'<p class="note">None listed.</p>'}
+    <h4 style="margin-top:14px">Weapons</h4><p>${esc((b.wpn||[]).join(', ')||'Any')}</p>
+    <h4 style="margin-top:14px">Scrolls</h4><p>${(b.scr||[]).length?b.scr.map(n=>dsc(n)?`<span class="tipt"${tip(n)} tabindex="0">${esc(n)}</span>`:esc(n)).join(', '):'Any'}</p></div>
+   ${seasonBlock(b)}
+  </div>
+  <div class="more"><span>${esc(b.m)}</span><span>${o?'Close ▴':'Open build ▾'}</span></div></article>`}).join(''):'<p class="empty">No builds match these filters. Try clearing the search or picking another hero.</p>';
+}
+function season(){
+  const s=D.season;document.getElementById('s-name').textContent=s.name;
+  document.getElementById('s-facts').innerHTML=s.facts.map(f=>`<li>${esc(f)}</li>`).join('');
+  document.getElementById('s-watch').innerHTML=s.watch.map(f=>`<li>${esc(f)}</li>`).join('');
+  document.getElementById('s-drafts').innerHTML=(s.drafts||[]).map(f=>`<li><b>${esc(f.n)}</b> (${esc(f.h)}): ${esc(f.t)}</li>`).join('');
+  const t=new Date(s.date+'T00:00:00'),now=new Date(),days=Math.ceil((t-now)/864e5);
+  document.getElementById('cd').textContent=days>0?`${days} day${days===1?'':'s'}`:'Live';
+  document.getElementById('s9-sum').textContent=days>0?`Launches in ${days} day${days===1?'':'s'}, plus what to test first`:'Live now';
+  document.getElementById('cd-l').textContent=days>0?`until launch on ${t.toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'})}. Steam lists December 7 (time-zone difference).`:'Season 9 is out. Broken-build drafts will be added here.';
+  document.getElementById('scrolls').innerHTML=D.scrolls.map(g=>`<div><h3>${esc(g.g)}</h3><ul>${g.x.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+  document.getElementById('upd').textContent=`Updated ${D.updated}.`;
+  const e=D.s8;document.getElementById('s8-name').textContent=e.name;document.getElementById('s8-how').textContent=e.how;document.getElementById('s8-gap').textContent=e.gap;
+  document.getElementById('s8-pend').innerHTML=e.pend.map(p=>`<div style="--c:var(--rare)"><b>${esc(p.n)}</b><small class="note" style="border:0;padding:0">${esc(p.when||'')} · Energy cap ${p.cap}, restore ${p.restore}, cost ${p.cost}</small><div class="pend" style="margin-top:6px">${(p.tags||[]).map(x=>`<span class="tag" style="--c:var(--mute)">${esc(x)}</span>`).join('')}</div><p style="margin:6px 0 0">${esc(p.base||'')}</p>${(p.aff||[]).length?`<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:600">Affixes (${p.aff.length})</summary><ul style="margin:6px 0 0;padding-left:18px">${p.aff.map(a=>`<li><b>${esc(e.tn[a.t]||a.t)}</b> <span class="note" style="border:0;padding:0">(${esc(a.r||'')})</span>: ${esc(a.x)}</li>`).join('')}</ul></details>`:''}${p.t?`<p class="note" style="border:0;padding:0;margin-top:8px">${esc(p.t)}</p>`:''}</div>`).join('');
+  document.getElementById('s8-extra').innerHTML=(e.bless?`<div style="--c:var(--leg)"><b>Spiritual Blessings (Season 8)</b><p class="note" style="border:0;padding:0;margin:4px 0 0">${esc(e.blessnote||'')}</p><ul style="margin:6px 0 0;padding-left:18px">${e.bless.map(x=>`<li><b>${esc(x[0])}:</b> ${esc(x[1])} <span class="note" style="border:0;padding:0">(${esc(x[2])})</span></li>`).join('')}</ul></div>`:'')+(e.seals?`<div style="--c:var(--norm)"><b>Soul Seals</b><ul style="margin:6px 0 0;padding-left:18px">${e.seals.map(x=>`<li><b>${esc(x[0])}:</b> ${esc(x[1])}</li>`).join('')}</ul></div>`:'')+(e.jadelist?`<div style="--c:var(--norm)"><b>Soul Jades (${e.jadelist.length})</b><p class="note" style="border:0;padding:0;margin:4px 0 0">Hover for max-level text. The number is how many copies you can equip (∞ = no limit).</p>${[...new Set(e.jadelist.map(j=>j.c))].map(c=>`<h4 style="margin-top:10px">${esc(c)}</h4><p style="margin:4px 0 0">${e.jadelist.filter(j=>j.c===c).map(j=>`<span class="tipt" data-tip="${esc(j.x+(j.tags.length?' Tags: '+j.tags.join(', ')+'.':''))}" data-tn="${esc(j.n)}" tabindex="0">${esc(j.n)} ×${j.eq===99?'∞':j.eq}</span>`).join(', ')}</p>`).join('')}</div>`:'')+(e.rarity?`<div style="--c:var(--mute)"><b>How a loadout works</b><p style="margin:6px 0 0">${esc(e.loadout||'')}</p><p style="margin:6px 0 0">${esc(e.rarity)} ${esc(e.custom||'')}</p></div>`:'');
+  document.getElementById('past').innerHTML=D.seasons.map(x=>`<div><h3>${esc(x.n)}</h3><p class="note" style="border:0;padding:0">${esc(x.mech)}</p><ul>${x.top.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><p>${esc(x.now)}</p></div>`).join('');
+}
+const G=document.getElementById('grid');const tog=e=>{const c=e.target.closest('.card');if(!c||e.target.closest('a'))return;if(c.classList.contains('open')&&e.target.closest('.det'))return;const i=+c.dataset.i;open.has(i)?open.delete(i):open.add(i);render();const n=G.querySelector(`[data-i="${i}"]`);n&&n.focus({preventScroll:true})};G.addEventListener('click',tog);G.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('card')){e.preventDefault();tog(e)}});
+const TP=document.createElement('div');TP.id='tip';TP.setAttribute('role','tooltip');document.body.appendChild(TP);
+const showTip=(el,x,y)=>{TP.innerHTML=`<b>${esc(el.dataset.tn)}</b>${esc(el.dataset.tip)}`;TP.style.display='block';const r=TP.getBoundingClientRect();let L=Math.min(x+14,innerWidth-r.width-12),T=y+18;if(T+r.height>innerHeight-8)T=y-r.height-12;TP.style.left=Math.max(12,L)+'px';TP.style.top=Math.max(8,T)+'px'};
+document.addEventListener('mouseover',e=>{const el=e.target.closest('[data-tip]');if(el)showTip(el,e.clientX,e.clientY);else TP.style.display='none'});
+document.addEventListener('mousemove',e=>{if(TP.style.display==='block'&&e.target.closest('[data-tip]'))showTip(e.target.closest('[data-tip]'),e.clientX,e.clientY)});
+document.addEventListener('focusin',e=>{const el=e.target.closest('[data-tip]');if(el){const r=el.getBoundingClientRect();showTip(el,r.left,r.bottom-10)}});
+document.addEventListener('focusout',()=>{TP.style.display='none'});
+document.addEventListener('scroll',()=>{TP.style.display='none'},{passive:true});
+document.addEventListener('error',e=>{const t=e.target;if(t.tagName!=='IMG')return;if(t.classList.contains('ico')){const x=document.createElement('span');x.className='ico';x.textContent=t.dataset.l||'?';if(t.dataset.tip){x.dataset.tip=t.dataset.tip;x.dataset.tn=t.dataset.tn}t.replaceWith(x)}else t.remove()},true);
+seg('fs',['Season 8','Season 9'],'season');
+seg('fm',['All','Weapon','Primary skill','Secondary skill','Season skill','Other'],'m');
+seg('fr',['All','Broken','Strong','Solid','Draft'],'r');
+
+document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value;render()});
+fetch('builds.json').then(r=>r.json()).then(d=>{D=d;roster();render();season()}).catch(()=>{document.getElementById('grid').innerHTML='<p class="empty">Could not load builds.json.</p>'});
+}
+</script>
