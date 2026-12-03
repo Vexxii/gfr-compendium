@@ -202,7 +202,8 @@
    ],
    "bls": [
     "Splinter Orb",
-    "Field Proficiency"
+    "Field Proficiency",
+    "Overconsumption"
    ],
    "t": "Cast Energy Orb, then land one huge shot. Icy Spear and Justice keep the buff on every shot until one hits.",
    "s8": {
@@ -384,7 +385,8 @@
    ],
    "bls": [
     "Smogbound Zone",
-    "Skill Freak"
+    "Skill Freak",
+    "Endless Assault"
    ],
    "t": "Keep smoke on the field at all times. At Acidominance 3, weapon crits throw free grenades.",
    "s8": {
@@ -469,7 +471,8 @@
    "scr": [],
    "bls": [
     "Splinter Orb",
-    "Smogbound Zone"
+    "Smogbound Zone",
+    "Elemental Maestro"
    ],
    "t": "Co-op build. Hex Smoke cuts enemy damage by up to 60%.",
    "s8": {
@@ -656,7 +659,8 @@
    ],
    "bls": [
     "Painkiller (must)",
-    "Smogbound Zone"
+    "Smogbound Zone",
+    "Elemental Maestro"
    ],
    "t": "Any elemental effect applies all three. Smoke spam leaves every normal enemy Manipulated and Miasma-melted.",
    "s8": {
@@ -751,7 +755,8 @@
    ],
    "bls": [
     "Weapon Genius",
-    "Life Power"
+    "Life Power",
+    "Overconsumption"
    ],
    "t": "Pick two guns that don't rely on their weapon skill, since it's disabled while dual-wielding. Fix ammo first.",
    "s8": {
@@ -940,7 +945,11 @@
     "Spirit Bible",
     "Enduring Caster"
    ],
-   "bls": [],
+   "bls": [
+    "Combat Elite",
+    "Weapon Genius",
+    "Overconsumption"
+   ],
    "t": "Skill-damage scrolls also boost explosive weapons. Skip Grenade Master and Double Explosions.",
    "s8": {
     "pend": "GOLEM Laser",
@@ -1032,7 +1041,8 @@
    ],
    "bls": [
     "Battle Scarred",
-    "Life Power"
+    "Life Power",
+    "Fake Death"
    ],
    "t": "Very hard to kill. Avoid Deadly Curse and Paranormality.",
    "s8": {
@@ -1208,7 +1218,8 @@
    ],
    "bls": [
     "Life Power",
-    "Weapon Genius"
+    "Weapon Genius",
+    "Battle Scarred"
    ],
    "t": "A weapon link build. Needs at least 2 of the 4 scrolls listed.",
    "s8": {
@@ -1298,7 +1309,11 @@
     "Reinforced Eggshell",
     "Heavy Shield"
    ],
-   "bls": [],
+   "bls": [
+    "Overconsumption",
+    "Field Proficiency",
+    "Fake Death"
+   ],
    "t": "Almost unkillable. Once you're tanky enough, switch to taking damage picks.",
    "s8": {
     "pend": "GLUTTONY'S Devour",
@@ -1385,7 +1400,9 @@
     "Merciless Combo"
    ],
    "bls": [
-    "Double Tap (Reinc)"
+    "Double Tap (Reinc)",
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "Double Tap turns one pellet hit into a full extra shot (base damage x projectiles, crit and lucky included). Best on inaccurate shotguns.",
    "s8": {
@@ -1478,7 +1495,11 @@
    "scr": [
     "Preemptive Strike"
    ],
-   "bls": [],
+   "bls": [
+    "Double Tap",
+    "Overconsumption",
+    "Field Proficiency"
+   ],
    "t": "For few-shot Special-ammo guns. Avoid auto-refill weapons and Advanced Depot.",
    "s8": {
     "pend": "POLE MONARCH Orb",
@@ -1563,7 +1584,9 @@
    "wpn": [],
    "scr": [],
    "bls": [
-    "Bladed Cleave"
+    "Bladed Cleave",
+    "Skill Freak",
+    "Endless Assault"
    ],
    "t": "Easy Kill stacks permanently on Cleave kills. Weak in co-op.",
    "s8": {
@@ -1649,7 +1672,8 @@
    ],
    "bls": [
     "All or Nothing (must)",
-    "Overconsumption"
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "With over 120 Armor, Leap resets its own cooldown, and Regen Hit 2 refills Armor on hit, so you chain Leaps with no cooldown. Fight for Immortality doubles Armor, and the bonus with it.",
    "s8": {
@@ -1850,7 +1874,9 @@
     "Hawkeye Sight"
    ],
    "bls": [
-    "Lightning Messenger"
+    "Lightning Messenger",
+    "Gradual Improvement",
+    "Overconsumption"
    ],
    "t": "Take the Gifted Man talent where crits restart shield recharge.",
    "s8": {
@@ -1943,7 +1969,9 @@
     "Elemental Power"
    ],
    "bls": [
-    "Thunder & Glory (must)"
+    "Thunder & Glory (must)",
+    "Skill Freak",
+    "Endless Assault"
    ],
    "t": "Thunder & Glory stacks to +1200% base damage and multiplies with Fulminous Zap. Voltaic Aegis unlocks the Thunder Dominator link.",
    "s8": {
@@ -2032,7 +2060,8 @@
    ],
    "bls": [
     "High-Powered Arc (must)",
-    "Skill Freak"
+    "Skill Freak",
+    "Endless Assault"
    ],
    "t": "With High-Powered Arc, prioritize Tesla Coil over Hyper Current (up to +1350% base).",
    "s8": {
@@ -2123,7 +2152,9 @@
     "Stone Skin"
    ],
    "bls": [
-    "Overconsumption"
+    "Overconsumption",
+    "Lightning Messenger",
+    "Field Proficiency"
    ],
    "t": "Risky on a fragile hero. Wait For Good lets melee weapons crit.",
    "s8": {
@@ -2314,7 +2345,8 @@
    ],
    "bls": [
     "Gradual Improvement (must)",
-    "Counterviolence"
+    "Counterviolence",
+    "Overconsumption"
    ],
    "t": "Gradual Improvement adds up to +9x CritX on accurate, multi-hit guns.",
    "s8": {
@@ -2407,7 +2439,9 @@
     "Fish or Bear Paw"
    ],
    "bls": [
-    "Lightning Messenger (must)"
+    "Lightning Messenger (must)",
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "Crits apply Shock and the Corrosion weapon applies Decay, so Miasma melts the room. Armored enemies resist it.",
    "s8": {
@@ -2499,7 +2533,9 @@
     "Merciless Combo"
    ],
    "bls": [
-    "Sword Mastery"
+    "Sword Mastery",
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "The wiki calls Rainbow or Radioactive Gauntlet with g4 and a shotgun offhand 'extremely powerful and easy'. Never stop firing for more than 3s.",
    "s8": {
@@ -2597,7 +2633,8 @@
    ],
    "bls": [
     "Blossom Enthusiast",
-    "Thorny Bloom"
+    "Thorny Bloom",
+    "Endless Assault"
    ],
    "t": "Shoot marked targets for Bloom procs. Taking both Reincarnation blessings is 'incredibly devastating'.",
    "s8": {
@@ -2691,7 +2728,8 @@
    ],
    "bls": [
     "Sword Mastery",
-    "Ice Blade"
+    "Ice Blade",
+    "Overconsumption"
    ],
    "t": "The sword ascensions multiply with each other. Energy Storage lets Blade Heart stack while the skill is on cooldown.",
    "s8": {
@@ -2786,7 +2824,8 @@
    ],
    "bls": [
     "Endless Assault",
-    "Ice Blade"
+    "Ice Blade",
+    "Blossom Enthusiast"
    ],
    "t": "Fatal Bloom spawns flying swords.",
    "s8": {
@@ -2876,7 +2915,9 @@
     "Flowing Time"
    ],
    "bls": [
-    "Field Proficiency or Overconsumption (must)"
+    "Overconsumption (must)",
+    "Field Proficiency",
+    "Sword Mastery"
    ],
    "t": "Stack cooldown reduction until dozens of swords fly per cast. Scales exponentially.",
    "s8": {
@@ -2968,7 +3009,8 @@
    ],
    "bls": [
     "Ice Blade (must)",
-    "Sword Mastery"
+    "Sword Mastery",
+    "Overconsumption"
    ],
    "t": "Each sword deals 10% of current HP as true damage, deleting normal enemies. Capped against elites and bosses.",
    "s8": {
@@ -3069,7 +3111,8 @@
    ],
    "bls": [
     "Tsunami Punch (must)",
-    "Overconsumption"
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "Talent Swelling Tide is key. Tsunami Punch adds +300% slam damage, multiplicative.",
    "s8": {
@@ -3165,7 +3208,9 @@
     "Energy Sandals"
    ],
    "bls": [
-    "Power of the Ocean (must)"
+    "Power of the Ocean (must)",
+    "Libra Warrior",
+    "Skill Freak"
    ],
    "t": "Movement speed builds Fist Sensation stacks.",
    "s8": {
@@ -3251,7 +3296,9 @@
     "Gold Medal"
    ],
    "bls": [
-    "Overwhelming Abyss (must)"
+    "Overwhelming Abyss (must)",
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "Crash into enemies with dashes.",
    "s8": {
@@ -3538,7 +3585,8 @@
    ],
    "bls": [
     "Want Them All (must)",
-    "Counterviolence"
+    "Counterviolence",
+    "Overconsumption"
    ],
    "t": "Combines launcher AoE, Shrieker base damage and sniper CritX. The wiki says it can easily crit for millions.",
    "s8": {
@@ -3631,7 +3679,8 @@
    ],
    "bls": [
     "Dimensional Strike",
-    "Counterviolence"
+    "Counterviolence",
+    "Overconsumption"
    ],
    "t": "Dragon Breath has the highest base damage of any launcher.",
    "s8": {
@@ -3721,7 +3770,9 @@
     "Untold Effort"
    ],
    "bls": [
-    "Essence Drainer"
+    "Essence Drainer",
+    "Skill Freak",
+    "Endless Assault"
    ],
    "t": "With a pistol, Soul Strike also deals Essence Chain damage.",
    "s8": {
@@ -3807,7 +3858,9 @@
     "weapon dmg / lucky"
    ],
    "bls": [
-    "Primordial Unity"
+    "Primordial Unity",
+    "Want Them All",
+    "Overconsumption"
    ],
    "t": "Concentrated Essence 3 keeps Qi stacked from kills.",
    "s8": {
@@ -3902,7 +3955,8 @@
    ],
    "bls": [
     "Energy Draining (must)",
-    "Flame Dance"
+    "Flame Dance",
+    "Overconsumption"
    ],
    "t": "Burning refills energy, which keeps Energy Draining running, worth up to +1050% weapon damage, +70% rate of fire and +70% move speed.",
    "s8": {
@@ -3997,7 +4051,9 @@
     "Fire Enthusiast + Flesh and Bones"
    ],
    "bls": [
-    "Flame Dance"
+    "Flame Dance",
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "Talent Flame Arsenal makes more Fire weapons drop.",
    "s8": {
@@ -4084,7 +4140,8 @@
    ],
    "bls": [
     "Cataclysm",
-    "Skill Freak"
+    "Skill Freak",
+    "Endless Assault"
    ],
    "t": "Cataclysm makes each meteor hit every enemy within 8m.",
    "s8": {
@@ -4171,7 +4228,9 @@
     "Gold Medal"
    ],
    "bls": [
-    "Raging Inferno"
+    "Raging Inferno",
+    "Flame Dance",
+    "Overconsumption"
    ],
    "t": "Spiritual Flame has no cooldown, so skip cooldown-reduction scrolls.",
    "s8": {
@@ -4263,7 +4322,9 @@
     "Good and Evil"
    ],
    "bls": [
-    "Star Compass (must)"
+    "Star Compass (must)",
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "Cursed scrolls raise the Wild Astroaspect chance, and Evil-Banishing Talisman cancels their downsides. Set Scroll Divination to Rare Most early, then Legendary Most.",
    "s8": {
@@ -4445,7 +4506,8 @@
    "scr": [],
    "bls": [
     "Functional Deck",
-    "Variable Scrolls"
+    "Variable Scrolls",
+    "Field Proficiency"
    ],
    "t": "Argus's spirit inscription deals true damage equal to all projectiles combined.",
    "s8": {
@@ -4534,7 +4596,8 @@
    ],
    "bls": [
     "Variable Scrolls (must)",
-    "Occult Booster"
+    "Occult Booster",
+    "Steady Profit"
    ],
    "t": "About 75% of your scrolls end up enhanced. Pairs with any build.",
    "s8": {
@@ -4723,7 +4786,9 @@
     "Magic Watch"
    ],
    "bls": [
-    "Fire Coverage (must)"
+    "Fire Coverage (must)",
+    "Skill Freak",
+    "Endless Assault"
    ],
    "t": "Fire Coverage adds up to +800% missile damage.",
    "s8": {
@@ -4808,7 +4873,9 @@
     "movement speed scrolls"
    ],
    "bls": [
-    "Overconsumption"
+    "Overconsumption",
+    "Same Boat",
+    "Field Proficiency"
    ],
    "t": "Iron Wing tanks and brawls.",
    "s8": {
@@ -4904,7 +4971,9 @@
     "Energy Storage"
    ],
    "bls": [
-    "Mecha Crash (must)"
+    "Mecha Crash (must)",
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "AoE nukes.",
    "s8": {
@@ -4998,7 +5067,8 @@
    ],
    "bls": [
     "Cold Afterwind (must)",
-    "Ultimate Gambler"
+    "Ultimate Gambler",
+    "Shiver in Bone"
    ],
    "t": "A grenade shatters a Weak Spot, a new spot spawns, Freezing Time 3 makes it explode, and the loop repeats. The wiki calls the damage 'functionally infinite'.",
    "s8": {
@@ -5181,7 +5251,9 @@
     "Flowing Time"
    ],
    "bls": [
-    "Ultimate Execution"
+    "Ultimate Execution",
+    "Shiver in Bone",
+    "Overconsumption"
    ],
    "t": "The simpler, all-difficulty version of the reset build.",
    "s8": {
@@ -5279,7 +5351,9 @@
     "Penetration Bullet"
    ],
    "bls": [
-    "Full of Flaws (must)"
+    "Full of Flaws (must)",
+    "Crippling Torment",
+    "Overconsumption"
    ],
    "t": "Weak Spots guarantee crits.",
    "s8": {
@@ -5369,7 +5443,8 @@
    ],
    "bls": [
     "Cold Afterwind",
-    "Skill Freak"
+    "Skill Freak",
+    "Endless Assault"
    ],
    "t": "The stepping stone to the Endless Frozen Explosion build.",
    "s8": {
@@ -5457,7 +5532,8 @@
    ],
    "bls": [
     "Soul Sublimation (must)",
-    "Overflowing Ink"
+    "Overflowing Ink",
+    "Overconsumption"
    ],
    "t": "Soul Sublimation gives +900% final damage, raised another 25% per 30% move speed, so stack speed.",
    "s8": {
@@ -5553,7 +5629,8 @@
    "scr": [],
    "bls": [
     "Inkwash Fusion (must)",
-    "Skilled Trick"
+    "Skilled Trick",
+    "Overconsumption"
    ],
    "t": "Phoenix Roar and Starfly can use their weapon skills during Ink Form.",
    "s8": {
@@ -5633,7 +5710,8 @@
    ],
    "bls": [
     "Rebirth from Brush",
-    "Overconsumption"
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "Burst damage from inside Ink Form.",
    "s8": {
@@ -5726,7 +5804,9 @@
     "Capacity Overdraft"
    ],
    "bls": [
-    "Overflowing Ink (must)"
+    "Overflowing Ink (must)",
+    "Skill Freak",
+    "Endless Assault"
    ],
    "t": "Overflowing Ink casts Drawing Come True automatically.",
    "s8": {
@@ -5811,9 +5891,10 @@
    ],
    "bls": [
     "Vigour Immolation",
-    "Vigour Surge"
+    "Vigour Surge",
+    "Overconsumption"
    ],
-   "t": "Claude's draft, untested. With Shadow Break, cast the Enhanced Seal at max Vigour, then unload weapon damage into the Shadowbound target (x3 bonus). Vigour Surge gives a bigger pool to spend.",
+   "t": "With Shadow Break, cast the Enhanced Seal at max Vigour, then unload weapon damage into the Shadowbound target (x3 bonus). Vigour Surge gives a bigger pool to spend.",
    "s8": {
     "pend": "POLE MONARCH Orb",
     "pri": "Push crit rate, CritX and Lucky Shot until most hits crit. Each crit also gives 2 Energy, the orb's only energy source (it has no natural restore).",
@@ -5899,9 +5980,10 @@
    ],
    "bls": [
     "Shadow Merge",
-    "Unrivaled Swiftness"
+    "Unrivaled Swiftness",
+    "Overconsumption"
    ],
-   "t": "Claude's draft, untested. The wiki notes Shadow Merge auto-spreads Shadowbind and is very strong during Rage Morph.",
+   "t": "The wiki notes Shadow Merge auto-spreads Shadowbind and is very strong during Rage Morph.",
    "s8": {
     "pend": "YORUHIME-MARU Jellyfish",
     "pri": "Build primary-skill damage and cooldown first. Fight inside the jellyfish zone so enemies take a detonation before your skill lands.",
@@ -6000,9 +6082,10 @@
    ],
    "bls": [
     "Corrosive Wither",
-    "Spiritual Domain"
+    "Spiritual Domain",
+    "Painkiller"
    ],
-   "t": "Claude's draft from the wiki's basic recipe, untested. Corrosive Wither stacks up to +200% Corrosion damage and permanent +80% final damage.",
+   "t": "Corrosive Wither stacks up to +200% Corrosion damage and permanent +80% final damage.",
    "s8": {
     "pend": "ICHTHYOSAURUS Corrosion Orb",
     "pri": "Corrosion Orb has no primary-skill affix, so this takes the pendant-damage line: the ring deals 600% pendant damage while your skill spreads elements. If skill damage matters more, switch to the Jellyfish and its primary-skill affix.",
@@ -6094,9 +6177,10 @@
    ],
    "bls": [
     "Forest Infusion",
-    "Leaf Essence"
+    "Leaf Essence",
+    "Field Proficiency"
    ],
-   "t": "Claude's draft, untested. After 250 summons, Spirit Summon fuses spirits into Forest Spirits (250% attack power, AoE). Spam summons with cooldown reduction.",
+   "t": "After 250 summons, Spirit Summon fuses spirits into Forest Spirits (250% attack power, AoE). Spam summons with cooldown reduction.",
    "s8": {
     "pend": "ICHTHYOSAURUS Corrosion Orb",
     "pri": "Corrosion Orb has no primary-skill affix, so this takes the pendant-damage line: the ring deals 600% pendant damage while your skill spreads elements. If skill damage matters more, switch to the Jellyfish and its primary-skill affix.",
@@ -6187,7 +6271,8 @@
    ],
    "bls": [
     "Primordial Unity",
-    "Dimensional Strike"
+    "Dimensional Strike",
+    "Overconsumption"
    ],
    "t": "Called 'the most broken build right now' (Nov 25). Xing Zhe hits the damage cap fast, the pendant stores that damage, and it fires as true damage that blows past the cap: 2B to 10B per orb cast.",
    "s8": {
@@ -6274,7 +6359,9 @@
     "reload-bonus scrolls"
    ],
    "bls": [
-    "Primordial Unity (must)"
+    "Primordial Unity (must)",
+    "Want Them All",
+    "Overconsumption"
    ],
    "t": "Every shot spends one Qi stack, so slow guns win. Use the 1-mag Gemini (each reload raises lucky shot chance); Hell has the slowest full reload. Late game, max Qi gives about +70 weapon levels, enough to reach the damage cap.",
    "s8": {
@@ -6367,7 +6454,9 @@
     "Capacity Overdraft"
    ],
    "bls": [
-    "Thunder & Glory (must)"
+    "Thunder & Glory (must)",
+    "Skill Freak",
+    "Endless Assault"
    ],
    "t": "Spam Chain Lightning to fire the Wind God pendant. One player did 933M pendant damage in a single run (Nov 23).",
    "s8": {
@@ -6550,7 +6639,8 @@
    "scr": [],
    "bls": [
     "Smogbound Zone",
-    "Skill Freak"
+    "Skill Freak",
+    "Painkiller"
    ],
    "t": "Called 'quite busted' on elemental heroes. It's effectively a second Smoke Grenade, so Decay and fusions stay up everywhere.",
    "s8": {
@@ -6639,7 +6729,8 @@
    ],
    "bls": [
     "Variable Scrolls (must)",
-    "Occult Booster"
+    "Occult Booster",
+    "Steady Profit"
    ],
    "t": "Spend luck points to pull lots of scrolls, or keep stacking damage when the grand prize misses. With Zi Xiao 'you control the scroll game'. The +weapon-level roll also feeds Xing Zhe's Qi build.",
    "s8": {
@@ -6728,7 +6819,8 @@
    ],
    "bls": [
     "Unrivaled Swiftness",
-    "Vigour Surge"
+    "Vigour Surge",
+    "Overconsumption"
    ],
    "t": "The community's easiest and most reliable Cang Jue build: stay transformed forever and punch through everything.",
    "s8": {
@@ -6822,7 +6914,9 @@
     "Merciless Combo"
    ],
    "bls": [
-    "Vigour Immolation"
+    "Vigour Immolation",
+    "Vigour Surge",
+    "Overconsumption"
    ],
    "t": "Shadowbind makes every shotgun pellet land. Pairs with the Shadow Break talent (+50% weapon damage against Shadowbound enemies).",
    "s8": {
@@ -6918,7 +7012,9 @@
     "Bloody Ammo (risky)"
    ],
    "bls": [
-    "Sword Mastery"
+    "Sword Mastery",
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "Community advice for Reincarnation 10: high-RoF injectors and gauntlets. Warlike Blade and Ammo Extractor plus the 'return ammo to magazine on miss' inscription make ammo nearly infinite. Hard early, easy late.",
    "s8": {
@@ -7007,7 +7103,8 @@
    "scr": [],
    "bls": [
     "Inkwash Fusion (must)",
-    "Skilled Trick"
+    "Skilled Trick",
+    "Overconsumption"
    ],
    "t": "Tempest (explosive gauntlet) is 'OP in itself, but really gets broken' with Momo's Weapon Skill ascensions.",
    "s8": {
@@ -7087,7 +7184,9 @@
     "CritX scrolls"
    ],
    "bls": [
-    "Full of Flaws (must)"
+    "Full of Flaws (must)",
+    "Crippling Torment",
+    "Overconsumption"
    ],
    "t": "Community pick: Purgator fits Lyn's crit-multiplier Weak Spot build.",
    "s8": {
@@ -7177,7 +7276,8 @@
    ],
    "bls": [
     "All or Nothing (must)",
-    "Overconsumption"
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "A Discord regular's top Season 8 pick (Oct 29): Qing Yan's Leap build plus the Gluttony pendant and Blood Pact, called 'super OP'. Gluttony works up close, which suits Leap.",
    "s8": {
@@ -7261,7 +7361,8 @@
    "scr": [],
    "bls": [
     "Forest Infusion",
-    "Leaf Essence"
+    "Leaf Essence",
+    "Field Proficiency"
    ],
    "t": "Discord recipe for Yoyo: take every Leaf Spirit ascension, especially range and HP. Use Lu Wu's pendant with the 'more skill damage the more Shield you have' affix plus the Crystal Shield affix, stack Shield, and put skill-damage jades on the pendant. Add Element Share via a Gemini inscription.",
    "s8": {
@@ -7346,7 +7447,8 @@
    ],
    "bls": [
     "Smogbound Zone",
-    "Skill Freak"
+    "Skill Freak",
+    "Painkiller"
    ],
    "t": "A Reddit post (Jul 31) called the Jellyfish pendant 'completely busted' and said it melts R10 runs on elemental Crown Prince; the jellyfish deal Corrosion damage. Discord players agree it fits almost any build. Another Discord player: 'Crown Prince + jellyfish + Armillary Sash easy win.'",
    "s8": {
@@ -7438,7 +7540,8 @@
    ],
    "bls": [
     "High-Powered Arc (must)",
-    "Skill Freak"
+    "Skill Freak",
+    "Endless Assault"
    ],
    "t": "The same Reddit post says Lei Luo's secondary 'now deals absurd damage' with the Jellyfish pendant.",
    "s8": {
@@ -7523,7 +7626,8 @@
    ],
    "bls": [
     "Rebirth from Brush",
-    "Overconsumption"
+    "Overconsumption",
+    "Field Proficiency"
    ],
    "t": "A Discord player (Sep 11) found the Ichthyosaurus Corrosion Orb 'basically Prince's ultimate' and 'very broken with Momo', stronger than the Serpent pendant.",
    "s8": {
@@ -7612,7 +7716,9 @@
     "Penetration Bullet"
    ],
    "bls": [
-    "Full of Flaws (must)"
+    "Full of Flaws (must)",
+    "Crippling Torment",
+    "Overconsumption"
    ],
    "t": "A Discord regular's planned build (Nov): Lyn's Weak Spot weapon build plus the GOLEM Laser pendant. Players say Golem breaks the damage cap on Lyn, Xing Zhe and Lei Luo, and that the laser 'can make every weapon one-shot bosses'.",
    "s8": {
@@ -7700,7 +7806,9 @@
     "movement speed scrolls"
    ],
    "bls": [
-    "Overconsumption"
+    "Overconsumption",
+    "Mecha Crash",
+    "Field Proficiency"
    ],
    "t": "A Discord regular's planned build (Nov): Nona's primary (Iron Wing) build plus the YORUHIME-MARU Jellyfish pendant. Players call Jellyfish 'almost as busted as Monarch Orb'; the jellyfish taunt enemies, which keeps them off Nona.",
    "s8": {
@@ -7800,7 +7908,8 @@
    ],
    "bls": [
     "Forest Infusion",
-    "Leaf Essence"
+    "Leaf Essence",
+    "Field Proficiency"
    ],
    "t": "Wolfbrush summons the General of the Azure Wolf, which buffs all summons. Yoyo's Leaf Spirits are summons, so stack every Leaf Spirit ascension and let the General multiply them.",
    "core": 0,
@@ -7861,7 +7970,11 @@
     "Spirit Bible",
     "Enduring Caster"
    ],
-   "bls": [],
+   "bls": [
+    "Combat Elite",
+    "Weapon Genius",
+    "Overconsumption"
+   ],
    "t": "Reload throws a paint pot that bursts into colour projectiles. Dual-Wield reloads two guns, so two pots, and explosion ascensions may boost them.",
    "core": 1,
    "s9": {
@@ -7878,7 +7991,11 @@
     "Golden Bow"
    ],
    "scr": [],
-   "bls": [],
+   "bls": [
+    "Overconsumption",
+    "Field Proficiency",
+    "Fake Death"
+   ],
    "h": "ly",
    "n": "Firefly Charged Melody",
    "m": "Weapon",
@@ -7898,7 +8015,11 @@
     "Any elemental weapon"
    ],
    "scr": [],
-   "bls": [],
+   "bls": [
+    "Skill Freak",
+    "Endless Assault",
+    "Overconsumption"
+   ],
    "h": "loong",
    "n": "Meteor Caster",
    "m": "Secondary skill",
@@ -7934,9 +8055,10 @@
    ],
    "bls": [
     "Energy Draining (must)",
-    "Flame Dance"
+    "Flame Dance",
+    "Overconsumption"
    ],
-   "t": "Claude's theorycraft, untested. The game text confirms the Jellyfish pendant refunds 2 Energy per 20 damage instances of any kind, but only once every 2s, so Li's burn ticks can't spam it. What still works: the jellyfish taunt and slow enemies around fragile Li, and their detonations add steady pendant damage while she burns everything.",
+   "t": "The game text confirms the Jellyfish pendant refunds 2 Energy per 20 damage instances of any kind, but only once every 2s, so Li's burn ticks can't spam it. What still works: the jellyfish taunt and slow enemies around fragile Li, and their detonations add steady pendant damage while she burns everything.",
    "s8": {
     "pend": "YORUHIME-MARU Jellyfish",
     "alt": null,
@@ -8001,15 +8123,13 @@
    },
    "core": 1,
    "unv": true,
-   "only": 8,
-   "src": "Claude"
+   "only": 8
   },
   {
    "h": "ab",
    "n": "Blood Pact Devourer",
    "m": "Season skill",
    "r": "draft",
-   "src": "Claude",
    "unv": true,
    "only": 8,
    "core": 3,
@@ -8033,10 +8153,11 @@
    ],
    "bls": [
     "Battle Scarred",
-    "Weapon Genius"
+    "Weapon Genius",
+    "Fake Death"
    ],
    "ascnote": "Avoid the Life Power blessing: it removes 2% Weapon DMG per HP lost, so every Blood Pact drain wipes it.",
-   "t": "Claude's theorycraft, untested. Blood Pact drains 50% of your HP every 30 Energy restored and gives +4.5% Final DMG per 100 HP drained, so it scales with max HP, and Ao Bai has the biggest HP pool. GLUTTONY'S Devour closes the loop: its pendant-damage affix fires a projectile for every 20 HP you heal during the skill, each +4% damage per 50 max HP. Blood Pact empties the bar, and Sanguine Relic, Survival Instinct and the pendant's own lifesteal refill it as a stream of projectiles.",
+   "t": "Blood Pact drains 50% of your HP every 30 Energy restored and gives +4.5% Final DMG per 100 HP drained, so it scales with max HP, and Ao Bai has the biggest HP pool. GLUTTONY'S Devour closes the loop: its pendant-damage affix fires a projectile for every 20 HP you heal during the skill, each +4% damage per 50 max HP. Blood Pact empties the bar, and Sanguine Relic, Survival Instinct and the pendant's own lifesteal refill it as a stream of projectiles.",
    "s8": {
     "pend": "GLUTTONY'S Devour",
     "alt": null,
@@ -8107,7 +8228,6 @@
    "n": "Oppressor Blood Pact Leap",
    "m": "Primary skill",
    "r": "draft",
-   "src": "Claude",
    "unv": true,
    "only": 8,
    "core": 2,
@@ -8128,10 +8248,11 @@
    ],
    "bls": [
     "Oppressor (must)",
-    "All or Nothing"
+    "All or Nothing",
+    "Field Proficiency"
    ],
    "ascnote": "Avoid the Life Power blessing (every Blood Pact drain wipes it) and Flesh and Bones (it turns your Armor into HP).",
-   "t": "Claude's theorycraft, untested. Oppressor turns every HP change in the last 10s into extra Max Armor, and every Armor change into the same % of weapon and skill damage. Blood Pact drains 50% HP every 30 Energy restored, GLUTTONY'S Devour heals it back, Regen Hit refills Armor on each Leap and All or Nothing empties it, so both bars swing constantly. Blood Pact's own bonus is small on Qing Yan's HP; here it is mainly an Oppressor trigger.",
+   "t": "Oppressor turns every HP change in the last 10s into extra Max Armor, and every Armor change into the same % of weapon and skill damage. Blood Pact drains 50% HP every 30 Energy restored, GLUTTONY'S Devour heals it back, Regen Hit refills Armor on each Leap and All or Nothing empties it, so both bars swing constantly. Blood Pact's own bonus is small on Qing Yan's HP; here it is mainly an Oppressor trigger.",
    "s8": {
     "pend": "GLUTTONY'S Devour",
     "alt": null,
@@ -10208,6 +10329,10 @@
   "laststand": "When your Armor breaks, +100% weapon and Skill DMG, +50% RoF, +20% DMG Resistance and grants immunity to Slows for 10s. (Max level.)",
   "demonsoulsurge": "+100% Final DMG for Soul Pendant skills. +16%/24%/32% Final DMG per Normal/Rare/Legendary Soul Jade Inlaid (Max +300%) (Season 8 Spiritual Blessing.)",
   "jadeslotexpansion": "Obtain 1 Soul Jade slot immediately upon first obtaining this Spiritual Blessing. +3 max Soul Jade slots, double the chance to unlock a new slot when inlaying a Soul Jade (Season 8 Spiritual Blessing.)",
-  "jadeinlaymaster": "+1 lockable Soul Jade, +1 selectable slot when Inlaying. Gain 10 Soul Jade Selection Pack Charge per Soul Jade Inlaid (includes Inlays before obtaining Spiritual Blessing) (Season 8 Spiritual Blessing.)"
+  "jadeinlaymaster": "+1 lockable Soul Jade, +1 selectable slot when Inlaying. Gain 10 Soul Jade Selection Pack Charge per Soul Jade Inlaid (includes Inlays before obtaining Spiritual Blessing) (Season 8 Spiritual Blessing.)",
+  "fakedeath": "You will not be killed when your HP is reduced to 0. Instead, you will enter a 10-second Fake Death state. Killing any enemy within this duration will end the state and make you Invulnerable for 3 seconds. (CD: 45s)",
+  "variablescrolls": "Every occult scroll can be reset one more time. Obtain 1 extra time to reset scrolls when acquiring 1 ascension. There is a 50% chance to upgrade scrolls to enhanced scrolls when resetting.",
+  "steadyprofit": "You can purchase 2 Enhanced Occult Scrolls from Phantom Peddler. Merch in Phantom Peddler can be refreshed once.",
+  "cripplingtorment": "+1 Enemy's \"\"Weak Spots\"\" capacity, -50% \"\"Weak Spots\"\" generation interval, -60% Unbalanced chance. Hitting a “Weak Spot” causes other “Weak Spots” to take 50% DMG"
  }
 }

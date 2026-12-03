@@ -91,3 +91,62 @@ json.dump(d, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 import collections
 print(seen)
 print(collections.Counter(b['s8']['bless'][0] for b in d['builds'] if b.get('s8')))
+
+# ---- Every build gets 3 blessings: hero-specific where one fits, otherwise a general one
+# (Overconsumption / Field Proficiency for weapon & primary, Skill Freak / Endless Assault for secondary,
+# Painkiller for elemental). Overconsumption shrinks per Occult Scroll held, so scroll-heavy builds skip it.
+d = json.load(open(P, encoding='utf-8'))
+OC, FP, SF, EA, PK = 'Overconsumption', 'Field Proficiency', 'Skill Freak', 'Endless Assault', 'Painkiller'
+FILL = {
+ 'Energy Blade': [OC], 'Smoke Grenade': [EA], 'Support': ['Elemental Maestro'], 'Painkiller': ['Elemental Maestro'],
+ 'Dual-Wield': [OC], 'Explosive Weapon': ['Combat Elite', 'Weapon Genius', OC], 'High Health': ['Fake Death'], 'Strive to Survive': ['Battle Scarred'],
+ 'Durable Leap': [OC, FP, 'Fake Death'], 'Shotgun + Double Tap': [OC, FP], 'Hail of Bullets': ['Double Tap', OC, FP], 'Cleave': [SF, EA],
+ 'All or Nothing Leap Chain': [FP], 'Rapid Sniper': ['Gradual Improvement', OC], 'Thunderbolt': [SF, EA], 'Chain Lightning': [EA],
+ 'Melee': ['Lightning Messenger', FP], 'Low-CritX Gradual Improvement': [OC], 'Miasma Spam': [OC, FP],
+ 'Warlike Blade': [OC, FP], 'Fatal Bloom': [EA], 'Swords Out': [OC], 'Blade of Bloom': ['Blossom Enthusiast'], 'Ice Blade True Damage': [OC],
+ 'Aspis Slam': [FP], 'Striking Punch': ['Libra Warrior', SF], 'Fierce Charge': [OC, FP],
+ 'Want Them All Shrieker': [OC], 'Launcher Soul Strike': [OC], 'Essence Chain': [SF, EA], 'Weapon Boosting (Qi)': ['Want Them All', OC],
+ 'Energy Draining': [OC], 'Fire Weapon': [OC, FP], 'Blazing Meteor': [EA], 'Spiritual Flame': ['Flame Dance', OC],
+ 'Falling Star (Curse Stack)': [OC, FP], 'One-Shot (Last Star)': [FP], 'Enhanced Scroll': ['Steady Profit'],
+ 'Hardwood Missile': [SF, EA], 'Strike Mode': ['Same Boat', FP], 'Mecha Drop': [OC, FP],
+ 'Endless Frozen Explosion': ['Shiver in Bone'], 'Frost Burial': ['Shiver in Bone', OC], 'Weapon Weak Spot': ['Crippling Torment', OC], 'Frozen Grenade': [EA],
+ 'Ink Domain + Speed': [OC], 'Weapon Skill': [OC], 'Ink Splash': [FP], 'Drawing Come True': [SF, EA],
+ 'Vigour Immolation Gunner (draft)': [OC], 'Shadow Merge Rage (draft)': [OC], 'Corrosion Staff (draft)': [PK], 'Forest Spirit Swarm (draft)': [FP],
+ 'POLE MONARCH Orb Pendant': [OC], 'Qi Shotgun (1-mag)': ['Want Them All', OC], 'Wind God Pendant Secondary Spam': [SF, EA],
+ 'Corrosion Orb Pendant': [PK], 'Dragon Pendant Scroll Control': ['Steady Profit'], 'Rage Morph Punch': [OC], 'Shadowbind Shotgun': ['Vigour Surge', OC],
+ 'R10 High-RoF Tao': [OC, FP], 'Tempest Momo': [OC], 'Purgator Weak Spot': ['Crippling Torment', OC], 'Gluttony Leap': [FP],
+ 'Lu Wu Shield Leaf Spirits': [FP], 'Jellyfish Elemental Prince': [PK], 'Jellyfish Chain Lightning': [EA], 'Corrosion Orb Momo': [FP],
+ 'Golem Laser Weak Spot': ['Crippling Torment', OC], 'Jellyfish Iron Wing': ['Mecha Crash', FP], 'Wolfbrush Summon Army': [FP],
+ 'Meltpaint Reload Bombs': ['Combat Elite', 'Weapon Genius', OC], 'Firefly Charged Melody': [OC, FP, 'Fake Death'], 'Swords Out Spam': ['Sword Mastery'], 'Meteor Caster': [SF, EA, OC],
+ 'Ember Tide': [OC], 'Blood Pact Devourer': ['Fake Death'], 'Oppressor Blood Pact Leap': [FP],
+}
+base = lambda n: re.sub(r'\s*\(.*?\)', '', n).strip().lower()
+for b in d['builds']:
+    bl = [x for x in b.get('bls', []) if not x.startswith('Field Proficiency or Overconsumption')]
+    if len(bl) != len(b.get('bls', [])):
+        bl = ['Overconsumption (must)', 'Field Proficiency'] + bl
+    for n in FILL.get(b['n'], []):
+        if base(n) not in {base(x) for x in bl}:
+            bl.append(n)
+    b['bls'] = bl[:3] if len(bl) > 3 and b['n'] in FILL else bl
+# Official hover text for any blessing still missing one.
+bn = {}
+for k, v in t.items():
+    for part in k.split('|'):
+        m = re.match(r'benediction_name_(\d+)$', part)
+        if m: bn.setdefault(v.strip().lower(), m.group(1))
+for b in d['builds']:
+    for n in b.get('bls', []):
+        key = re.sub(r'[^a-z]', '', base(n))
+        if key not in d['desc'] and base(n) in bn:
+            d['desc'][key] = txt(f'benediction_desc_{bn[base(n)]}')
+# Drafts are marked by their tag; no authorship text.
+for b in d['builds']:
+    if b.get('src') == 'Claude':
+        b.pop('src')
+    b['t'] = re.sub(r"^Claude's (theorycraft|draft)( from the wiki's basic recipe)?, untested\.\s*", '', b['t'])
+d = _strip(d)
+json.dump(d, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+import collections as _c
+print('blessing counts:', _c.Counter(len(b.get('bls', [])) for b in d['builds']))
+print('missing desc:', sorted({n for b in d['builds'] for n in b.get('bls', []) if re.sub(r'[^a-z]', '', base(n)) not in d['desc']}))

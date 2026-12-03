@@ -199,13 +199,13 @@ print('text fixes done')
 d = json.load(open(P, encoding='utf-8'))
 d['builds'] = [b for b in d['builds'] if b['n'] != 'Blood Pact Devourer']
 d['builds'].append({
- 'h': 'ab', 'n': 'Blood Pact Devourer', 'm': 'Season skill', 'r': 'draft', 'src': 'Claude', 'unv': True, 'only': 8, 'core': 3,
+ 'h': 'ab', 'n': 'Blood Pact Devourer', 'm': 'Season skill', 'r': 'draft', 'unv': True, 'only': 8, 'core': 3,
  'asc': ['Survival Instinct', 'Battle-Tested', 'Close Call', 'Ammo Expert', 'Twin Gunner (with ammo sustain)', 'Golden Comeback'],
  'wpn': ['Big Hippo', 'Cavalry'],
  'scr': ['Sanguine Relic', 'Spirit Feline', 'Arms Dealer', 'Merciless Combo'],
  'bls': ['Battle Scarred', 'Weapon Genius'],
  'ascnote': 'Avoid the Life Power blessing: it removes 2% Weapon DMG per HP lost, so every Blood Pact drain wipes it.',
- 't': ("Claude's theorycraft, untested. Blood Pact drains 50% of your HP every 30 Energy restored and gives +4.5% Final DMG per 100 HP drained, "
+ 't': ("Blood Pact drains 50% of your HP every 30 Energy restored and gives +4.5% Final DMG per 100 HP drained, "
        "so it scales with max HP, and Ao Bai has the biggest HP pool. GLUTTONY'S Devour closes the loop: its pendant-damage affix fires a projectile "
        "for every 20 HP you heal during the skill, each +4% damage per 50 max HP. Blood Pact empties the bar, and Sanguine Relic, Survival Instinct "
        "and the pendant's own lifesteal refill it as a stream of projectiles."),
@@ -230,13 +230,13 @@ print('added Blood Pact Devourer')
 d = json.load(open(P, encoding='utf-8'))
 d['builds'] = [b for b in d['builds'] if b['n'] != 'Oppressor Blood Pact Leap']
 d['builds'].append({
- 'h': 'qy', 'n': 'Oppressor Blood Pact Leap', 'm': 'Primary skill', 'r': 'draft', 'src': 'Claude', 'unv': True, 'only': 8, 'core': 2,
+ 'h': 'qy', 'n': 'Oppressor Blood Pact Leap', 'm': 'Primary skill', 'r': 'draft', 'unv': True, 'only': 8, 'core': 2,
  'asc': ['Regen Hit 2', 'Iron Scud', 'Last Stand', 'Steel Armor', 'Nova Shockwave', 'Gigantic Explosion'],
  'wpn': ['Any shotgun or multi-hit weapon (Sunder, Crimson Firescale)'],
  'scr': ['Fight for Immortality (enhanced)', 'Sanguine Relic'],
  'bls': ['Oppressor (must)', 'All or Nothing'],
  'ascnote': 'Avoid the Life Power blessing (every Blood Pact drain wipes it) and Flesh and Bones (it turns your Armor into HP).',
- 't': ("Claude's theorycraft, untested. Oppressor turns every HP change in the last 10s into extra Max Armor, and every Armor change into the same % of weapon and skill damage. "
+ 't': ("Oppressor turns every HP change in the last 10s into extra Max Armor, and every Armor change into the same % of weapon and skill damage. "
        "Blood Pact drains 50% HP every 30 Energy restored, GLUTTONY'S Devour heals it back, Regen Hit refills Armor on each Leap and All or Nothing empties it, "
        "so both bars swing constantly. Blood Pact's own bonus is small on Qing Yan's HP; here it is mainly an Oppressor trigger."),
  's8': {
