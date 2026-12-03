@@ -8586,7 +8586,7 @@
      },
      {
       "t": "luck",
-      "x": "After casting the Soul Pendant skill, dealing any DMG to enemies drops 8 Copper (0.4s CD) for 6s. Every 100 Copper picked up, Dragon Qian stores 1 [Copper Bomb] (up to 5), and throws All [Copper Bomb] if enemies are nearby. At the end of the level, spend 50 [Lucky Point] and 5% Copper (up to 1000) to draw at Dragon Qian: <link=\"\"1\"\"><u>[Small Prize]</u> (80%)</link>; <link=\"\"2\"\"><u>[Grand Prize]</u> (10%)</link>; <link=\"\"3\"\"><u>[Jackpot]</u> (10%)</link>. Per 100 Copper spent, [Small Prize]/[Grand Prize]/[Jackpot] obtain chance -3/+2/+1%",
+      "x": "After casting the Soul Pendant skill, dealing any DMG to enemies drops 8 Copper (0.4s CD) for 6s. Every 100 Copper picked up, Dragon Qian stores 1 [Copper Bomb] (up to 5), and throws All [Copper Bomb] if enemies are nearby. At the end of the level, spend 50 [Lucky Point] and 5% Copper (up to 1000) to draw at Dragon Qian: [Small Prize] (80%); [Grand Prize] (10%); [Jackpot] (10%). Per 100 Copper spent, [Small Prize]/[Grand Prize]/[Jackpot] obtain chance -3/+2/+1%",
       "r": "Normal"
      },
      {
@@ -8633,7 +8633,7 @@
    ],
    [
     "Artisan",
-    "Soul Jades sold by the Soul Pendant Merchant have lower quality. Except in Act Ready rooms, you can cost Soul Sand at the Soul Pendant Merchant to forge Soul Jades that haven't reached max quality, raising their quality by 1 Level. Normal Soul Jades cost 15 , Rare Soul Jades cost 40"
+    "Soul Jades sold by the Soul Pendant Merchant have lower quality. Except in Act Ready rooms, you can cost Soul Sand at the Soul Pendant Merchant to forge Soul Jades that haven't reached max quality, raising their quality by 1 Level. Normal Soul Jades cost 15, Rare Soul Jades cost 40"
    ],
    [
     "Fortune",
@@ -9652,7 +9652,7 @@
   "goodandevil": "+15% Lucky shot chance if you don't own any cursed scroll; +15 max shield/armor for each cursed scroll you own Enhanced: +30% Lucky Shot Chance and -30% Dash/Primary Skill cooldown if you don't own any cursed scrolls; +15 max HP and max Shield/Armor for each cursed scroll you own.",
   "enduringcaster": "+1% skill DMG for every 5 total max HP you currently have. Enhanced: +2% Total Skill DMG for every 5 total HP you currently have.",
   "rdtimeunlucky": "+50% Weapon DMG. Obtain 1 Cursed Scroll for every 3 Mysterious Chests you opened. (Cannot be discarded) Enhanced: +50% Weapon DMG. Obtain 1 Occult Scroll for every 3 Peculiar Chests you opened. (Cannot be discarded)",
-  "reasonableexclusive": "It will be destroyed once being discarded. -1 ascension with the lowest degree, +1 ascension with the highest degree randomly (ascensions with a level cap of 1 are not considered). Enhanced ( ): It will be destroyed once being discarded. Choose one ascension to decrease by 1 level, then choose another ascension to increase by 1 level.",
+  "reasonableexclusive": "It will be destroyed once being discarded. -1 ascension with the lowest degree, +1 ascension with the highest degree randomly (ascensions with a level cap of 1 are not considered). Enhanced (): It will be destroyed once being discarded. Choose one ascension to decrease by 1 level, then choose another ascension to increase by 1 level.",
   "paranormality": "Max HP is fixed at 1, but Max Shield/Armor is doubled. Enhanced: Max Shield/Armor gets doubled.",
   "fleshandbones": "Convert Shield/Armor to HP and +4% Max HP/s. Enhanced: Convert all Shield/Armor to HP and +4% max HP/s. Increases HP recovery from this scroll by 4% for every 1% HP lost.",
   "bloodyammo": "The weapon cannot reload automatically. When the magazine is empty, you can continue to fire, but each extra shot deals DMG to yourself equal to 1% of your total HP. Enhanced: The weapon cannot reload automatically. When the magazine is empty, you can continue to fire, but each extra shot deals DMG to yourself equal to 1% of your total HP, gaining +10% Weapon DMG per shot for 5s (up to +100%).",

@@ -11,6 +11,7 @@ def clean(s):
     s = re.sub(r'<link=""\d""><u>(.*?)</u></link>', r'\1', s)
     s = re.sub(r'<sprite name=icon_energy_S6>\s*', '', s)
     s = re.sub(r'<sprite name=[^>]+>', '', s)
+    s = re.sub(r'</?(link|u|b|i|color|size)[^>]*>', '', s)
     return re.sub(r'\s+', ' ', s).strip()
 
 
