@@ -32,6 +32,11 @@ MODE = {
  'Hail of Bullets': ('R10', FLAT), 'Weapon Boosting (Qi)': ('R10', FLAT),
 }
 have = {b['n'] for b in d['builds']}
+# Ratings set by the user (2026-12-03), replacing the draft rating.
+RATE = {'Wind God Pendant Secondary Spam': 'strong', 'Tornado Slam': 'broken'}
+assert set(RATE) <= have, set(RATE) - have
+for b in d['builds']:
+    if b['n'] in RATE: b['r'] = RATE[b['n']]
 assert set(MODE) <= have, set(MODE) - have
 for b in d['builds']:
     b.pop('mode', None); b.pop('mnote', None)
