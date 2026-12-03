@@ -115,6 +115,7 @@ a{color:var(--rare)}
 .fold[open] summary::before{transform:rotate(90deg)}
 .fold summary small{font:500 14px Barlow,sans-serif;color:var(--mute)}
 .fold-b{padding:0 16px 16px}
+.seemore{grid-column:1/-1;justify-self:center;font:inherit;font-weight:600;padding:10px 22px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}.seemore:hover,.seemore:focus-visible{border-color:var(--leg);outline:none}
 </style>
 
 <section class="band"><div class="wrap">
@@ -227,7 +228,9 @@ function render(){
   const list=D.builds.filter(b=>inS(b)&&(!st.hero||b.h===st.hero)&&(st.m==='All'||b.m===st.m)&&(st.r==='All'||RL[b.r]===st.r)&&(!q||JSON.stringify(b).toLowerCase().includes(q)||H[b.h].name.toLowerCase().includes(q))).sort((a,b)=>ORD[a.r]-ORD[b.r]);
   document.getElementById('count').textContent=`${list.length} of ${D.builds.filter(inS).length} ${st.season} builds`+(st.hero?` · ${H[st.hero].name}`:'');
   const g=document.getElementById('grid');
-  g.innerHTML=list.length?list.map(b=>{const id=D.builds.indexOf(b),o=open.has(id),s8=b.s8,pic=[...(b.asc||[]),...(b.bls||[])].filter(iurl);
+  const fk=[st.hero,st.m,st.r,st.q,st.season].join('|');if(fk!==st.fk){st.fk=fk;st.all=false}
+  const shown=st.all?list:list.slice(0,9),moreBtn=list.length>9?`<button type="button" class="seemore" id="seemore">${st.all?'Show fewer ▴':`See all ${list.length} builds ▾`}</button>`:'';
+  g.innerHTML=list.length?shown.map(b=>{const id=D.builds.indexOf(b),o=open.has(id),s8=b.s8,pic=[...(b.asc||[]),...(b.bls||[])].filter(iurl);
   return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span><span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.src?`<span class="tag" style="--c:var(--norm)">${esc(b.src)}</span>`:''}${b.unv&&st.season==='Season 8'?'<span class="tag" style="--c:var(--mute)">Untested</span>':''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
   <div class="strip" title="Ascensions and blessings">${pic.map(n=>ico(n)).join('')}</div>
   <div class="det">
@@ -237,7 +240,7 @@ function render(){
     <h4 style="margin-top:14px">Scrolls</h4><p>${(b.scr||[]).length?b.scr.map(n=>dsc(n)?`<span class="tipt"${tip(n)} tabindex="0">${esc(n)}</span>`:esc(n)).join(', '):'Any'}</p></div>
    ${seasonBlock(b)}
   </div>
-  <div class="more"><span>${esc(b.m)}</span><span>${o?'Close ▴':'Open build ▾'}</span></div></article>`}).join(''):'<p class="empty">No builds match these filters. Try clearing the search or picking another hero.</p>';
+  <div class="more"><span>${esc(b.m)}</span><span>${o?'Close ▴':'Open build ▾'}</span></div></article>`}).join('')+moreBtn:'<p class="empty">No builds match these filters. Try clearing the search or picking another hero.</p>';
 }
 function season(){
   const s=D.season;document.getElementById('s-name').textContent=s.name;
@@ -255,7 +258,7 @@ function season(){
   document.getElementById('s8-extra').innerHTML=(e.bless?`<div style="--c:var(--leg)"><b>Spiritual Blessings (Season 8)</b><p class="note" style="border:0;padding:0;margin:4px 0 0">${esc(e.blessnote||'')}</p><ul style="margin:6px 0 0;padding-left:18px">${e.bless.map(x=>`<li><b>${esc(x[0])}:</b> ${esc(x[1])} <span class="note" style="border:0;padding:0">(${esc(x[2])})</span></li>`).join('')}</ul></div>`:'')+(e.seals?`<div style="--c:var(--norm)"><b>Soul Seals</b><ul style="margin:6px 0 0;padding-left:18px">${e.seals.map(x=>`<li><b>${esc(x[0])}:</b> ${esc(x[1])}</li>`).join('')}</ul></div>`:'')+(e.jadelist?`<div style="--c:var(--norm)"><b>Soul Jades (${e.jadelist.length})</b><p class="note" style="border:0;padding:0;margin:4px 0 0">Hover for max-level text. The number is how many copies you can equip (∞ = no limit).</p>${[...new Set(e.jadelist.map(j=>j.c))].map(c=>`<h4 style="margin-top:10px">${esc(c)}</h4><p style="margin:4px 0 0">${e.jadelist.filter(j=>j.c===c).map(j=>`<span class="tipt" data-tip="${esc(j.x+(j.tags.length?' Tags: '+j.tags.join(', ')+'.':''))}" data-tn="${esc(j.n)}" tabindex="0">${esc(j.n)} ×${j.eq===99?'∞':j.eq}</span>`).join(', ')}</p>`).join('')}</div>`:'')+(e.rarity?`<div style="--c:var(--mute)"><b>How a loadout works</b><p style="margin:6px 0 0">${esc(e.loadout||'')}</p><p style="margin:6px 0 0">${esc(e.rarity)} ${esc(e.custom||'')}</p></div>`:'');
   document.getElementById('past').innerHTML=D.seasons.map(x=>`<div><h3>${esc(x.n)}</h3><p class="note" style="border:0;padding:0">${esc(x.mech)}</p><ul>${x.top.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><p>${esc(x.now)}</p></div>`).join('');
 }
-const G=document.getElementById('grid');const tog=e=>{const c=e.target.closest('.card');if(!c||e.target.closest('a'))return;if(c.classList.contains('open')&&e.target.closest('.det'))return;const i=+c.dataset.i;open.has(i)?open.delete(i):open.add(i);render();const n=G.querySelector(`[data-i="${i}"]`);n&&n.focus({preventScroll:true})};G.addEventListener('click',tog);G.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('card')){e.preventDefault();tog(e)}});
+const G=document.getElementById('grid');const tog=e=>{const c=e.target.closest('.card');if(!c||e.target.closest('a'))return;if(c.classList.contains('open')&&e.target.closest('.det'))return;const i=+c.dataset.i;open.has(i)?open.delete(i):open.add(i);render();const n=G.querySelector(`[data-i="${i}"]`);n&&n.focus({preventScroll:true})};G.addEventListener('click',e=>{if(e.target.closest('#seemore')){st.all=!st.all;render();if(!st.all)G.scrollIntoView({block:'start'});else G.querySelector('#seemore')?.focus({preventScroll:true});return}tog(e)});G.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('card')){e.preventDefault();tog(e)}});
 const TP=document.createElement('div');TP.id='tip';TP.setAttribute('role','tooltip');document.body.appendChild(TP);
 const showTip=(el,x,y)=>{TP.innerHTML=`<b>${esc(el.dataset.tn)}</b>${esc(el.dataset.tip)}`;TP.style.display='block';const r=TP.getBoundingClientRect();let L=Math.min(x+14,innerWidth-r.width-12),T=y+18;if(T+r.height>innerHeight-8)T=y-r.height-12;TP.style.left=Math.max(12,L)+'px';TP.style.top=Math.max(8,T)+'px'};
 document.addEventListener('mouseover',e=>{const el=e.target.closest('[data-tip]');if(el)showTip(el,e.clientX,e.clientY);else TP.style.display='none'});
