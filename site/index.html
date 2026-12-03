@@ -149,13 +149,6 @@ a{color:var(--rare)}
 
 <section class="band" id="ref"><div class="wrap">
   <h2>Season and reference</h2>
-  <details class="fold"><summary><span id="s8-name">Season 8</span><small>Soul Pendants, Soul Seals, Soul Jades</small></summary><div class="fold-b">
-  
-  <p class="lede" id="s8-how" style="margin:-4px 0 14px"></p>
-  <div class="ptier" id="s8-pend"></div>
-  <div class="ptier" id="s8-extra" style="margin-top:12px"></div>
-  <p class="note" id="s8-gap" style="margin-top:10px"></p>
-</div></details>
   <details class="fold"><summary><span id="s-name">Season 9</span><small id="s9-sum">Countdown and what to test</small></summary><div class="fold-b">
   
   <div class="season">
@@ -170,7 +163,14 @@ a{color:var(--rare)}
   <p class="note" style="border:0;padding:0">Switch the filter bar to Season 9 to see the launch-day draft cards for Lang Yao, Loong and the new weapons. Nothing there is tested.</p>
   <ul id="s-drafts"></ul>
 </div></details>
-  <details class="fold"><summary><span>Past seasons, applied to Season 8</span><small>Broken pieces from Seasons 1-6</small></summary><div class="fold-b">
+  <details class="fold"><summary><span id="s8-name">Season 8</span><small>Soul Pendants, Soul Seals, Soul Jades</small></summary><div class="fold-b">
+  
+  <p class="lede" id="s8-how" style="margin:-4px 0 14px"></p>
+  <div class="ptier" id="s8-pend"></div>
+  <div class="ptier" id="s8-extra" style="margin-top:12px"></div>
+  <p class="note" id="s8-gap" style="margin-top:10px"></p>
+</div></details>
+  <details class="fold"><summary><span>Past seasons, applied to Season 8</span><small>Broken pieces from Seasons 6 to 1</small></summary><div class="fold-b">
   
   <p class="lede" style="margin:-4px 0 14px">Each season is the same idea with a different system. These were the broken pieces from each one, and where they show up now.</p>
   <div class="past" id="past"></div>
@@ -268,11 +268,11 @@ document.addEventListener('focusin',e=>{const el=e.target.closest('[data-tip]');
 document.addEventListener('focusout',()=>{TP.style.display='none'});
 document.addEventListener('scroll',()=>{TP.style.display='none'},{passive:true});
 document.addEventListener('error',e=>{const t=e.target;if(t.tagName!=='IMG')return;if(t.classList.contains('ico')){const x=document.createElement('span');x.className='ico';x.textContent=t.dataset.l||'?';if(t.dataset.tip){x.dataset.tip=t.dataset.tip;x.dataset.tn=t.dataset.tn}t.replaceWith(x)}else t.remove()},true);
-seg('fs',['Season 8','Season 9'],'season');
+seg('fs',['Season 9','Season 8'],'season');
 seg('fm',['All','Weapon','Primary skill','Secondary skill','Season skill','Other'],'m');
 seg('fr',['All','Broken','Strong','Solid','Draft'],'r');
 
 document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value;render()});
-fetch('builds.json').then(r=>r.json()).then(d=>{D=d;roster();render();season()}).catch(()=>{document.getElementById('grid').innerHTML='<p class="empty">Could not load builds.json.</p>'});
+fetch('builds.json').then(r=>r.json()).then(d=>{D=d;if(D.season&&D.season.date&&new Date()>=new Date(D.season.date+'T00:00:00')){st.season='Season 9';seg('fs',['Season 9','Season 8'],'season')}roster();render();season()}).catch(()=>{document.getElementById('grid').innerHTML='<p class="empty">Could not load builds.json.</p>'});
 }
 </script>
