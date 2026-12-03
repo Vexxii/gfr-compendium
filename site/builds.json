@@ -273,7 +273,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "cp-energy-blade",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "cp",
@@ -361,7 +363,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "cp-pyrodominance",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "cp",
@@ -452,7 +456,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "cp-smoke-grenade",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "cp",
@@ -542,7 +548,9 @@
      "Your pendant skill is the damage, and every jade you inlay adds to it (+292% to +400% with 12)."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "cp-support",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "cp",
@@ -636,7 +644,9 @@
      "Your first affix is a pendant-damage one, so the pendant does a real share of the damage and this multiplies it."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "cp-stunlock",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "cp",
@@ -726,7 +736,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "cp-painkiller",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ab",
@@ -826,7 +838,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "ab-dual-wield",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ab",
@@ -919,7 +933,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 3
+   "core": 3,
+   "id": "ab-unkillable-infinite-dual-wield",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ab",
@@ -1017,7 +1033,9 @@
      "Your pendant skill is the damage, and every jade you inlay adds to it (+292% to +400% with 12)."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "ab-explosive-weapon",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ab",
@@ -1106,7 +1124,9 @@
      "Your pendant skill is the damage, and every jade you inlay adds to it (+292% to +400% with 12)."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "ab-high-health",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ab",
@@ -1196,7 +1216,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "ab-atomic-bomb",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ab",
@@ -1289,7 +1311,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "ab-strive-to-survive",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "qy",
@@ -1376,7 +1400,9 @@
      "Your pendant skill is the damage, and every jade you inlay adds to it (+292% to +400% with 12)."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "qy-durable-leap",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "qy",
@@ -1472,7 +1498,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "qy-shotgun-double-tap",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "qy",
@@ -1568,7 +1596,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "qy-hail-of-bullets",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "qy",
@@ -1652,7 +1682,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "qy-cleave",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "qy",
@@ -1747,7 +1779,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "qy-all-or-nothing-leap-chain",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ll",
@@ -1850,7 +1884,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "ll-powerful-weapon-sniper",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ll",
@@ -1946,7 +1982,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "ll-rapid-sniper",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ll",
@@ -2037,7 +2075,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 3
+   "core": 3,
+   "id": "ll-thunderbolt",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ll",
@@ -2127,7 +2167,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "ll-chain-lightning",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ll",
@@ -2224,7 +2266,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "ll-melee",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ll",
@@ -2318,7 +2362,9 @@
     ]
    },
    "core": 2,
-   "ascnote": "The wiki's Counterviolence build lists no ascensions. These come from Lei Luo's Powerful Weapon build, since forced crits make Fatal Current and crit scaling apply to launchers."
+   "ascnote": "The wiki's Counterviolence build lists no ascensions. These come from Lei Luo's Powerful Weapon build, since forced crits make Fatal Current and crit scaling apply to launchers.",
+   "id": "ll-counterviolence-explosive",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ll",
@@ -2417,7 +2463,9 @@
     ]
    },
    "core": 1,
-   "ascnote": "The wiki names only Eye of the Storm for this build; the rest come from Lei Luo's Rapid Sniper build."
+   "ascnote": "The wiki names only Eye of the Storm for this build; the rest come from Lei Luo's Rapid Sniper build.",
+   "id": "ll-low-critx-gradual-improvement",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ll",
@@ -2508,7 +2556,9 @@
     ]
    },
    "core": 1,
-   "ascnote": "The wiki lists no ascensions here. Voltaic Aegis is Lei Luo's always-take defensive pick; the rest come from his weapon builds."
+   "ascnote": "The wiki lists no ascensions here. Voltaic Aegis is Lei Luo's always-take defensive pick; the rest come from his weapon builds.",
+   "id": "ll-miasma-spam",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "tao",
@@ -2605,7 +2655,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "tao-warlike-blade",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "tao",
@@ -2700,7 +2752,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "tao-fatal-bloom",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "tao",
@@ -2803,7 +2857,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "tao-swords-out",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "tao",
@@ -2891,7 +2947,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "tao-blade-of-bloom",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "tao",
@@ -2991,7 +3049,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "tao-swords-out-spam",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "tao",
@@ -3084,7 +3144,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "tao-ice-blade-true-damage",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "qs",
@@ -3186,7 +3248,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "qs-aspis-slam",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "qs",
@@ -3276,7 +3340,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 3
+   "core": 3,
+   "id": "qs-striking-punch",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "qs",
@@ -3372,7 +3438,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "qs-fierce-charge",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "qs",
@@ -3467,7 +3535,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "qs-libra-warrior",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "xz",
@@ -3563,7 +3633,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "xz-sniper-soul-strike",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "xz",
@@ -3655,7 +3727,9 @@
      "Your pendant skill is the damage, and every jade you inlay adds to it (+292% to +400% with 12)."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "xz-want-them-all-shrieker",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "xz",
@@ -3749,7 +3823,9 @@
      "Your pendant skill is the damage, and every jade you inlay adds to it (+292% to +400% with 12)."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "xz-launcher-soul-strike",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "xz",
@@ -3838,7 +3914,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "xz-essence-chain",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "xz",
@@ -3930,7 +4008,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "xz-weapon-boosting-qi",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "li",
@@ -4026,7 +4106,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "li-energy-draining",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "li",
@@ -4119,7 +4201,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "li-fire-weapon",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "li",
@@ -4207,7 +4291,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "li-blazing-meteor",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "li",
@@ -4300,7 +4386,9 @@
      "Your first affix is a pendant-damage one, so the pendant does a real share of the damage and this multiplies it."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "li-spiritual-flame",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "zx",
@@ -4398,7 +4486,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "zx-falling-star-curse-stack",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "zx",
@@ -4486,7 +4576,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "zx-twisted-fate-cards",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "zx",
@@ -4577,7 +4669,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "zx-one-shot-last-star",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "zx",
@@ -4666,7 +4760,9 @@
      "Your pendant skill is the damage, and every jade you inlay adds to it (+292% to +400% with 12)."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "zx-enhanced-scroll",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "nona",
@@ -4766,7 +4862,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "nona-pistol-crit",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "nona",
@@ -4854,7 +4952,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "nona-hardwood-missile",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "nona",
@@ -4949,7 +5049,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "nona-strike-mode",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "nona",
@@ -5047,7 +5149,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "nona-mecha-drop",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "lyn",
@@ -5134,7 +5238,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "lyn-endless-frozen-explosion",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "lyn",
@@ -5229,7 +5335,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 3
+   "core": 3,
+   "id": "lyn-frost-burial-reset",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "lyn",
@@ -5327,7 +5435,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "lyn-frost-burial",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "lyn",
@@ -5423,7 +5533,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "lyn-weapon-weak-spot",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "lyn",
@@ -5510,7 +5622,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "lyn-frozen-grenade",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "momo",
@@ -5607,7 +5721,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "momo-ink-domain-speed",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "momo",
@@ -5690,7 +5806,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "momo-weapon-skill",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "momo",
@@ -5785,7 +5903,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "momo-ink-splash",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "momo",
@@ -5872,7 +5992,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "momo-drawing-come-true",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "cj",
@@ -5963,7 +6085,9 @@
     ]
    },
    "core": 0,
-   "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in."
+   "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in.",
+   "id": "cj-vigour-immolation-gunner",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "cj",
@@ -6056,7 +6180,9 @@
     ]
    },
    "core": 0,
-   "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in."
+   "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in.",
+   "id": "cj-shadow-merge-rage",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "yoyo",
@@ -6153,7 +6279,9 @@
      "Your first affix is a pendant-damage one, so the pendant does a real share of the damage and this multiplies it."
     ]
    },
-   "core": 0
+   "core": 0,
+   "id": "yoyo-corrosion-staff",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "yoyo",
@@ -6248,7 +6376,9 @@
      "Your first affix is a pendant-damage one, so the pendant does a real share of the damage and this multiplies it."
     ]
    },
-   "core": 0
+   "core": 0,
+   "id": "yoyo-forest-spirit-swarm",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "xz",
@@ -6336,7 +6466,9 @@
    },
    "core": 2,
    "unv": true,
-   "only": 8
+   "only": 8,
+   "id": "xz-pole-monarch-orb-pendant",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "xz",
@@ -6431,7 +6563,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "xz-qi-shotgun-1-mag",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ll",
@@ -6524,7 +6658,9 @@
    },
    "core": 3,
    "unv": true,
-   "only": 8
+   "only": 8,
+   "id": "ll-wind-god-pendant-secondary-spam",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ll",
@@ -6618,7 +6754,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 2
+   "core": 2,
+   "id": "ll-drift-shard-sniper",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "cp",
@@ -6712,7 +6850,9 @@
    },
    "core": 1,
    "unv": true,
-   "only": 8
+   "only": 8,
+   "id": "cp-corrosion-orb-pendant",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "zx",
@@ -6801,7 +6941,9 @@
    },
    "core": 1,
    "unv": true,
-   "only": 8
+   "only": 8,
+   "id": "zx-dragon-pendant-scroll-control",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "cj",
@@ -6895,7 +7037,9 @@
     ]
    },
    "core": 0,
-   "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in."
+   "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in.",
+   "id": "cj-rage-morph-punch",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "cj",
@@ -6987,7 +7131,9 @@
     ]
    },
    "core": 0,
-   "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in."
+   "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in.",
+   "id": "cj-shadowbind-shotgun",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "tao",
@@ -7084,7 +7230,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "tao-r10-high-rof-tao",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "momo",
@@ -7164,7 +7312,9 @@
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "momo-tempest-momo",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "lyn",
@@ -7256,7 +7406,9 @@
      "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
-   "core": 1
+   "core": 1,
+   "id": "lyn-purgator-weak-spot",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "qy",
@@ -7341,7 +7493,9 @@
    "core": 2,
    "src": "Discord",
    "unv": true,
-   "only": 8
+   "only": 8,
+   "id": "qy-gluttony-leap",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "yoyo",
@@ -7423,7 +7577,9 @@
    "core": 0,
    "src": "Discord",
    "unv": true,
-   "only": 8
+   "only": 8,
+   "id": "yoyo-lu-wu-shield-leaf-spirits",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "cp",
@@ -7517,7 +7673,9 @@
    "core": 1,
    "src": "Reddit",
    "unv": true,
-   "only": 8
+   "only": 8,
+   "id": "cp-jellyfish-elemental-prince",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ll",
@@ -7606,7 +7764,9 @@
    "core": 1,
    "src": "Reddit",
    "unv": true,
-   "only": 8
+   "only": 8,
+   "id": "ll-jellyfish-chain-lightning",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "momo",
@@ -7692,7 +7852,9 @@
    "core": 2,
    "src": "Discord",
    "unv": true,
-   "only": 8
+   "only": 8,
+   "id": "momo-corrosion-orb-momo",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "lyn",
@@ -7787,7 +7949,9 @@
    "core": 1,
    "unv": true,
    "src": "Discord",
-   "only": 8
+   "only": 8,
+   "id": "lyn-golem-laser-weak-spot",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "nona",
@@ -7881,7 +8045,9 @@
    "core": 1,
    "unv": true,
    "src": "Discord",
-   "only": 8
+   "only": 8,
+   "id": "nona-jellyfish-iron-wing",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "yoyo",
@@ -7917,7 +8083,9 @@
     "why": "Official preview: the General buffs all summons.",
     "pri": "Test first whether the buff covers Leaf Spirits. If not, try it on Nona's Iron Wing."
    },
-   "only": 9
+   "only": 9,
+   "id": "yoyo-wolfbrush-summon-army",
+   "chk": "Season 9 preview, Dec 2026"
   },
   {
    "h": "xz",
@@ -7948,7 +8116,9 @@
     "why": "Soul Strike copies base damage, and the giant cannon should have a big base hit.",
     "pri": "Check whether Soul Strike copies the cannon or only the sniper shot."
    },
-   "only": 9
+   "only": 9,
+   "id": "xz-red-prime-soul-strike",
+   "chk": "Season 9 preview, Dec 2026"
   },
   {
    "h": "ab",
@@ -7981,7 +8151,9 @@
     "why": "Reload-triggered damage worked in Season 4 explosive-magazine builds.",
     "pri": "Test whether the paint burst counts as an explosion for Ao Bai's ascensions."
    },
-   "only": 9
+   "only": 9,
+   "id": "ab-meltpaint-reload-bombs",
+   "chk": "Season 9 preview, Dec 2026"
   },
   {
    "asc": [],
@@ -8006,7 +8178,9 @@
     "pri": "Test whether the firefly net counts as a summon for Wolfbrush buffs."
    },
    "r": "draft",
-   "only": 9
+   "only": 9,
+   "id": "ly-firefly-charged-melody",
+   "chk": "Season 9 preview, Dec 2026"
   },
   {
    "asc": [],
@@ -8030,7 +8204,9 @@
     "pri": "Look for Sigil Arts or Cloud Scripts that refund energy."
    },
    "r": "draft",
-   "only": 9
+   "only": 9,
+   "id": "loong-meteor-caster",
+   "chk": "Season 9 preview, Dec 2026"
   },
   {
    "h": "li",
@@ -8123,7 +8299,9 @@
    },
    "core": 1,
    "unv": true,
-   "only": 8
+   "only": 8,
+   "id": "li-ember-tide",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "ab",
@@ -8221,7 +8399,9 @@
      "Demon Soul Surge",
      "Your pendant skill is the damage, and every jade you inlay adds to it (+292% to +400% with 12)."
     ]
-   }
+   },
+   "id": "ab-blood-pact-devourer",
+   "chk": "Season 8, Dec 2026"
   },
   {
    "h": "qy",
@@ -8316,7 +8496,9 @@
      "Jade Slot Expansion",
      "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
     ]
-   }
+   },
+   "id": "qy-oppressor-blood-pact-leap",
+   "chk": "Season 8, Dec 2026"
   }
  ],
  "scrolls": [
@@ -8690,7 +8872,11 @@
   "spiritualdomain": "7/7a/SpiritualDomain.png",
   "corrosivewither": "1/1a/CorrosiveWither.png",
   "primordialunity": "5/55/Weapon_Mastery.png",
-  "combatelite": "a/ab/OneDogArmy.png"
+  "combatelite": "a/ab/OneDogArmy.png",
+  "oppressor": "3/32/Oppressor.png",
+  "laststand": "4/41/Last_Stand.png",
+  "fakedeath": "6/61/FakeDeath.png",
+  "steadyprofit": "b/b9/SteadyProfit.png"
  },
  "s8": {
   "name": "Season 8: Myriad Souls",
@@ -10333,6 +10519,533 @@
   "fakedeath": "You will not be killed when your HP is reduced to 0. Instead, you will enter a 10-second Fake Death state. Killing any enemy within this duration will end the state and make you Invulnerable for 3 seconds. (CD: 45s)",
   "variablescrolls": "Every occult scroll can be reset one more time. Obtain 1 extra time to reset scrolls when acquiring 1 ascension. There is a 50% chance to upgrade scrolls to enhanced scrolls when resetting.",
   "steadyprofit": "You can purchase 2 Enhanced Occult Scrolls from Phantom Peddler. Merch in Phantom Peddler can be refreshed once.",
-  "cripplingtorment": "+1 Enemy's \"\"Weak Spots\"\" capacity, -50% \"\"Weak Spots\"\" generation interval, -60% Unbalanced chance. Hitting a “Weak Spot” causes other “Weak Spots” to take 50% DMG"
- }
+  "cripplingtorment": "+1 Enemy's \"\"Weak Spots\"\" capacity, -50% \"\"Weak Spots\"\" generation interval, -60% Unbalanced chance. Hitting a “Weak Spot” causes other “Weak Spots” to take 50% DMG",
+  "cavalry": "3-round burst. Third shot auto-crits on hit.",
+  "rainbowarch": "Charge Shot. The longer you charge the weapon, the higher DMG the shot will be.",
+  "dragonchaser": "Launch a mark and shots home in on the mark.",
+  "lightningblast": "Launches a forcefield sphere. Any projectile going through the sphere grants 50% lucky shot chance, +100% Effective Range of the firing weapon. Bullets speed increased significantly",
+  "bighippo": "The longer the weapon is fired, the higher the RoF will be.",
+  "stardevourer": "Replenishes magazine automatically when you stop firing. (The shorter the reload time, the quicker the speed of replenishment.)",
+  "angelicaura": "Full-auto submachine gun with high RoF",
+  "demonlore": "Increases weapon DMG on every crit hit. (Resets on reload or weapon switch)",
+  "scalpel": "Increases accuracy gradually when firing. The firing mode can be switched between single-shot and double-shot.",
+  "concealedammo": "Throw the weapon to create an explosion and consume all the Ammo in the magazine. The more Ammo remains in the magazine when thrown, the higher the DMG is.",
+  "sunder": "Projectiles will horizontally split for 2 times.",
+  "foundry": "Basic weapon with unlimited ammo. Level is adjusted to lowest level of all equipped weapons.",
+  "scorchingrounds": "Bullets can cause small-area explosions upon hitting enemies",
+  "auraofvenom": "Rapid-fire all remaining ammo in the magazine.",
+  "thunderstorm": "Launch an electric orb that emits lightning arcs upon impact with the surroundings",
+  "talisman": "Fires multiple talismans consecutively.\\nFire DMG|Corrosion DMG|Lightning DMG",
+  "illusion": "Holding down fire increases ROF and projectiles.",
+  "argus": "Bullets spread horizontally, and knock close enemies back on hit. If enemies hit any barrier on their way back, they will receive additional DMG.",
+  "pupil": "Charging a shot increases accuracy; when fully charged, +50% DMG",
+  "wildhunt": "Shoots when pressing and releasing the Fire Button. After defeating an enemy or having 2 bullets from the same Magazine hit an enemy, the next reload's Reload Time is reduced by 50%",
+  "porcupine": "Projectiles scatter widely.",
+  "tigercannon": "Fire shells that cause large-area explosions.",
+  "lasergloves": "Shoot a laser that deals increasing DMG on the same target.",
+  "frenziedshark": "Fires bouncing grenades. Causes a small-area explosion on hitting enemies/cover and continues to bounce. DMG of next bounce will be reduced after hitting enemies",
+  "shrieker": "Guarantees Critical explosion DMG after hitting a weakness. Hitting a weakness or barrier causes a massive explosion.",
+  "bonedragon": "Shoots a gravity orb that pulls in nearby enemies and triggers multiple explosions on hit",
+  "justice": "Shoots a fire grenade that generates a burning ground on impact damaging enemies over time.",
+  "thunderclapgloves": "Shoot a Lightning ray that spreads out from one target to another on hit.",
+  "rainbow": "Fire a ray that auto-locks onto a nearby enemy\\nLaunch a mark. The ray will lock onto the mark.",
+  "firedragon": "Project flames to burn enemies.",
+  "piercingflame": "Bullets can pierce enemies.",
+  "doublecaliber": "Each shot consumes 2 ammo. If both shots cause Crit Hit, return 2 ammo to the magazine.",
+  "goshawk": "After charging, fires a powerful bolt. CritX increases with charge duration.",
+  "woodpecker": "+5% final weapon DMG (up to 50%) in each hit while aiming, the DMG bonus will decays over time. When not aiming, the DMG bonus will not decay, but will not take effect.",
+  "goldenbow": "Weapon DMG and CritX increase with charge level. Reveal enemies' weak points at certain charge",
+  "sting": "Single shots will break the armor of all enemies within the explosion.",
+  "prism": "Fires darts that pierce enemies and ricochet off obstacles, obtaining resources and applying a tracking Ping on hit. Darts will track Pinged enemies after flying for a period of time.\\nResource limit: $num. Select 1 enemy, summon 3 darts and make all darts on the field deal damage to it simultaneously",
+  "crimsonfirescale": "Recharges a firescale bomb on a crit hit. \\nResource Cap:$num. Costs 5 firescale bombs to project multiple explosive fireballs.",
+  "hell": "Piercing +2; Reload the ammo one by one and can shoot at any time when there is a bullet in the magazine",
+  "bloodydrill": "Bullets pierce enemies. Shooting deals damage applies Bleed to the enemy, dealing True DMG over time. Critical hit applies Bleed to other enemies within 8m. If the primary target is already Bleeding, immediately deals 3 ticks of Bleed DMG",
+  "strikewing": "After hitting an enemy, 3 additional arrows will be launched at other enemies behind the initial target.",
+  "firetower": "Unleash a fire wheel forward.",
+  "flowinglight": "Can be charged up to 3 times, each charge performs 5 forward thrusts",
+  "poisonousghost": "+1 Blade Wave for every 6 hit on enemies\\nResource Cap:$num. Releases a blade wave that penetrates enemies. The higher the enemy's current total HP, the greater the DMG dealt.",
+  "dualfang": "After a brief charge up, fires full-auto and alternates shots between corrosion and fire.",
+  "glimmering": "Fires explosive darts, obtaining resources on hit and exploding after a delay. \\nResource limit: $num. Cost all resources to fire multiple instant-explosion darts simultaneously. Hold to charge and increase Accuracy",
+  "deafeningmortar": "Fire a series of explosive barrages at close range.\\nFire three mortar shells after a brief charge.",
+  "icyspear": "Hurl ice thorns that cause continuous AoE DMG.\\nRetrieve all ice thorns. Returning thorns deal guaranteed crit DMG after piercing an enemy.",
+  "cloudweaver": "Launches 5 controllable spiritual spikes. DMG of the next attack increases with flight distance.",
+  "radioactivegauntlet": "Fires a corrosive laser that auto-locks onto a nearby enemy. Activate it at the right timing will fire an Enhanced Laser. Enemies hit by the Enhanced Laser will refract the Laser to 3 additional enemies near the main target within 6m",
+  "arclight": "Inflict lightning that automatically attacks nearby enemies. Every 4 hits with lightning or daggers grants 1 use of Dagger Fan\\nResource Cap:$num. Cast a fan of daggers, marking hit enemies. Inflict 2 extra lightnings when a dagger or lighting hits the marked enemy.",
+  "lightningksana": "After hitting a teammate, grant them a damage reduction Shield. When the Shield is applied or hit, it triggers 1 Lightning Chain\\nMax resources: $num. Charge when applying a Shield or scoring a Critical hit without aiming. Aiming and shooting consumes energy to Enhance the next shot with higher CritX. Upon hit, grant yourself a Shield and extend the duration of the ally with the shortest Shield duration. If an enemy is hit, all Shields trigger 1 Lightning Chain against them",
+  "hexagon": "Consume resources to deploy a shield\\nResource limit: $num. Creates a shield that blocks attacks and can be closed early by activating it again. Enter the enhance state for 10s after blocking: +50% Total Weapon DMG, +20% RoF",
+  "revealer": "Slightly decrease the RoF when tapping ADS and hitting the enemy multiple times will cause it to enter the state of \"Weakspot\": any received weapon DMG will trigger a critical hit",
+  "wheelsaw": "Gain 1 stack of enhancement on hit, enhancing the next Weapon Skill, increasing DMG and Area effect\\nFire a saw blade that deals continuous DMG and complete reload",
+  "wolfgaze": "Hitting on enemies applies a stack of \"Voracity\". At 6 stacks, trigger higher damage and apply a stack of \"Howl\".\\nHitting on enemies applies a stack of \"Howl\". At 3 stacks, trigger to scatter projectiles in surrounding area which can apply stacks of \"Voracity\".",
+  "starring": "Star Ring expands, dealing DMG to enemies along its path.\\nStar Ring contracts, dealing high DMG to the enemies it hits.",
+  "jetoctopus": "Absorb energy from enemies within a cone-shaped area in the front.\\nResource Cap:$num. Consume energy to shoot water column.",
+  "brick": "After a Critical, drops 1 Starlight. Pick up to gain 1 stack of Starlight Enhancement: Attacks are guaranteed to be Critical with higher CritX, dealing Critical DMG to enemies within a certain range upon hit. Higher Starlight Enhancement stacks increase RoF",
+  "stormchaser": "Enter the state of \"Accelerate\" when moving forward: increasing movement speed, weapon DMG and DMG Resistance. Immune to all monster-caused slow effects. In this state, attacks can knock back normal enemies. If not, Weapon DMG will further increase. Deal true DMG equal to 25% Total Max Hp to normal enemies after a certain number of consecutive hits",
+  "tracker": "Resource Cap:$num. Hold to auto-target marked enemies. Fire rate +50% during this time, and every 5 shots fire an extra projectile that causes slow effect",
+  "starfly": "Auto-lock target area and fire randomly distributed barrage\\nResource Cap:$num. Skill DMG can charge weapon. When fully charged, enter enhanced mode, consuming energy to increase projectile count and RoF",
+  "phoenixroar": "Attacks mark enemies. Targets take AoE DMG when hit by Phoenix Roar or skill DMG\\nResource Cap:$num. Skill DMG can charge the weapon. When fully charged, expand a domain that auto-marks enemies within",
+  "tempest": "Hit cause a small explosion and restore weapon ressources Resource Cap:$num. Hold to mark enemies, mark duration affected by attack speed. Release to deal massive DMG to the locked target",
+  "cranechant": "Fires plum blossoms that slightly track enemies. Gains weapon resources when shooting or using Hero Skills\\n Resource cap: $num. Releases a shadow crane causing AoE damage",
+  "clawspray": "Shoot water jets. Hitting enemies will attach a bubble to them. Continuous hits will cause the bubble to expand until it explodes.",
+  "driftshard": "Resource Cap: $num. Gain energy when hitting. When energy is full, fire tracking arrows",
+  "purgator": "Store 50% of the current shot's DMG when shooting. After 10 shots, the next shot becomes a Power Shot: consume stored DMG to deal an equal amount of True DMG. If the Power Shot crits, the shot's damage is split equally among enemies within 10m of the target.",
+  "jackpot": "After every 8 shots, obtain random effect bonus",
+  "vipersight": "After triggering 3 Critical Hits, next Critical Hit fires a spread shot, dealing Critical DMG to the 3 nearest enemies within 8m of the target\\nWhile aiming, reveals weak points of enemies in sight",
+  "armillarysash": "Shots chain to up to 3 enemies. On hit: enemy Obtain 1 Ping stack; on Elemental Effect: enemy Obtain 2 Ping stacks (max 8 stacks)\\nDetonate Ping. More Ping stacks = higher DMG, more hits\\nFire DMG|Corrosion DMG|Lightning DMG",
+  "dragonbreath": "Charge to fire a laser that explodes upon hitting enemies. Weapon enters a charging state after firing\\nActivating at the right time will fire a sky laser at enemies hit by this shot",
+  "cloudedge": "Quickly cleave enemies, hitting enemies restores Weapon Skill resource. Also restores Weapon Skill resource while moving.\\nResource capacity: $num. After energy is fully charged, enter Enhanced Status to enhance attacks",
+  "optimizedorb": "Energy Orb cooldown -2s (Hero talent.)",
+  "mysticguard": "Max Shield +20 (Hero talent.)",
+  "widespreadsmoke": "Smoke Grenade Radius +40% (Hero talent.)",
+  "energycharge": "Recover 5% shield for each enemy hit by Energy Orb (Hero talent.)",
+  "contingencyplan": "For each 10% Shield lost, +5% Shield recovery speed and -5% recovery interval (Hero talent.)",
+  "enduringgunner": "Ammo capacity +15%. (Hero talent.)",
+  "extrareserves": "Max HP +30. (Hero talent.)",
+  "destructiveblast": "Explosive Grenade +200 DMG (Hero talent.)",
+  "dualbattlesoul": "+2% HP/s while dual-wielding. (Hero talent.)",
+  "advanceddualwielding": "All damage increases by 50% while dual-wielding. (Hero talent.)",
+  "continuousstrike": "If Leap does not hit any enemies, the cooldown is reduced by 50% (Hero talent.)",
+  "steelfeathers": "HP +20, Armor +20 (Hero talent.)",
+  "rechargeshot": "Restore 1 point of Armor whenever your shot hits an enemy (up to 12 Armor/s) (Hero talent.)",
+  "blackbelt": "Leap and cleave base DMG +300 (Hero talent.)",
+  "emergencydefense": "When your armor breaks, become immune to normal DMG for 2s (This effect can activate again once your armor has reached its current maximum) (Hero talent.)",
+  "sniper": "Elite monsters/bosses will drop an extra sniper rifle (Hero talent.)",
+  "giftedman": "You can choose a random extra talent after starting the adventure (Hero talent.)",
+  "thunderborn": "[Fatal Current] lasts for 1 more second, and -2 seconds cooldown time (Hero talent.)",
+  "reenergized": "When your shield is broken, restore 50% of your [Chain Lightning] uses (Hero talent.)",
+  "surgingcrit": "When using a sniper rifle but not causing a crit hit, there is a 50% chance of triggering a Crit Hit with 70% weapon CritX. (Hero talent.)",
+  "bladeinheart": "+5% [Swords Out] DMG for every [Blade Heart] stack you have (Hero talent.)",
+  "gallopingspeed": "For each enemy you kill, +10% movement speed for 8s (up to 5 stacks) (Hero talent.)",
+  "longlastingbloom": "Restore 1 use for every 5 enemies marked by [Fatal Bloom] (Hero talent.)",
+  "superiormagazine": "+30% Magazine Capacity and -30% Reload Time (Hero talent.)",
+  "resilientshield": "Recharge shield immediately after killing an enemy, and shield recharge won't be interrupted for 3s (Hero talent.)",
+  "swellingtide": "When retracting the Aspis, for every 1s of its remaining duration, -10% cooldown of Tidal Aspis (Hero talent.)",
+  "agiletitan": "+20 Max Shield. Grants +10% total Movement Speed for 6s upon using any hero skill or dashing. (Hero talent.)",
+  "unceasingflow": "Holding the Aspis will restore 1 use of Striking Punch every 2s (Hero talent.)",
+  "wildpunch": "+ 200 base DMG of [Fierce Charge]. Using striking punch while shielding reduces Dash cooldown by 0.5s (Hero talent.)",
+  "heavenarmory": "For every 50 enemies killed, a Special Ammo weapon will drop. (Hero talent.)",
+  "indestructiblespell": "+15 Max HP and Max Shield. For every 10% Shield lost, +10% Shield Recovery Speed. (Hero talent.)",
+  "enhancedartifact": "+200 Essence Chain Base DMG. +50% Soul Strike DMG. (Hero talent.)",
+  "proficienttrick": "+1 [Qi] stack per enemy hit with [Essence Chain]. After 2 hits on the same enemy,+1 extra [Qi] stack for subsequent hits on that enemy (Hero talent.)",
+  "steadystance": "Upon taking lethal DMG from an enemy, HP is fixed at 1, become immune to DMG for 1s, and perform a [Cudgel] hit, dealing 200% DMG to that enemy. If the enemy is killed by [Cudgel], recover 100% Shield. (Hero talent.)",
+  "practicemakesperfect": "When Spiritual Flame hits an enemy, energy consumed will be accumulated. For every 1200 energy accumulated, +30% charging speed of Spiritual Flame, up to 3 stacks. (Hero talent.)",
+  "flamearsenal": "Drop an extra Fire DMG weapon after defeating a Boss or an Elite. (Hero talent.)",
+  "overheating": "+100 Blazing Meteor Base DMG. (Hero talent.)",
+  "flamingcape": "+20 Max Shield. Upon taking DMG, inflict Burning Effect to the enemy. (Hero talent.)",
+  "huntoffire": "+50% DMG against enemies in Burning Effect. (Hero talent.)",
+  "scrolldivination": "Upgrade the quality of Occult Scrolls in your backpack without changing its effect, or reroll the Occult Scroll to another one of equal or higher quality. Each Occult Scroll can only be upgraded or reset once. Start with 1 reset attempts. For each Ascension obtained, gain 2 upgrade attempts and 1 reset attempt. (Hero talent.)",
+  "stellarrecovery": "If [Falling Star] deals no DMG, recover 100% cooldown (CD: 15s). If it is [Impure Astrohouse], increase Astrohouse Level based on [Astroaspects] in slot before casting Falling Star. (Hero talent.)",
+  "cardpractice": "After launching 300 cards, fire rate increases, launching up to 2 cards at a time. After launching 800 cards, fire rate increases again, launching up to 4 cards at a time. After launching 1600 cards, launch up to 8 cards at a time (Hero talent.)",
+  "concentration": "After upgrading an Ascension to level 2, the chance it appears will increase. (Hero talent.)",
+  "starrearrangement": "After switching stages, optimize the initial chance of drawing [Astroaspects]. (Hero talent.)",
+  "armorreinforcement": "+30 Max HP for Nona, +25% HP for Iron Wing. (Hero talent.)",
+  "improvedcraft": "+100 base DMG of [Hardwood Missiles]; +20 Attack Power of Iron Wing for each level of ascensions upgraded. (Hero talent.)",
+  "luckymagazine": "+20% Lucky Shot Chance for 4s after fulfilling the magazine. (Hero talent.)",
+  "emergencyfunction": "When Nona is Knocked down, Iron Wing will go revive her . (Hero talent.)",
+  "aggressivecraft": "There is a 25% chance to deal +100% Iron Wing total DMG. (Hero talent.)",
+  "coldinvasion": "When hitting a Weak Spot, the higher the [Lethal Line], the higher the chance of a lucky shot. +20% the initial value of the [Lethal Line] each time an enemy get Unbalanced (Hero talent.)",
+  "frostblood": "+1% weapon and skill DMG for each 1% DMG resistance; +2% weapon and skill DMG for each -1% DMG resistance (Hero talent.)",
+  "precisesnowball": "Frozen Grenade creates a new \"Weak Spot\" on the enemy upon dealing DMG (Hero talent.)",
+  "icyinternal": "Each Frost Burial cast adds a stack, +1 stacks on successful execution. At 180/360 stacks, +100%/200% Unbalanced chance and reduced skill CD (Hero talent.)",
+  "chilloverflow": "After executing targets, increase AoE DMG based on overflowed proportion of execute DMG, and refund 40% CD of Frost Burial (Hero talent.)",
+  "lingeringrhythm": "+20% Movement Speed, +2% Movement Speed for 12s additionally \\n for each 5 \"Ink Point\" changes, up to 15 stacks. In Ink Spirit state, the movement speed bonus doubles (Hero talent.)",
+  "inkspiritfusion": "+150 Base DMG of [Ink Splash], restore 3s of transformation duration for each collected Ink Orb during Ink Spirit (Hero talent.)",
+  "inkarmor": "+20 Shield cap. +30% DMG resistance when the shield is full (Hero talent.)",
+  "artistsvision": "+60% Chance to occur exclusive inscription when obtaining a weapon with skills (Hero talent.)",
+  "imitation": "Able to increase 1 level of an activated ascension when the total ascension level is not below 6 (Hero talent.)",
+  "shadowreturn": "Dash capacity +1; +1 more during [Rage Morph]. Vigour cost halved when activating [Rage Morph] (Hero talent.)",
+  "stoneguard": "Max HP +20; take 50% less DMG when HP <60% during [Rage Morph] (Hero talent.)",
+  "seallegacy": "[Enhanced Cloudbind Seal] does not Cost Secondary Skill Uses. [Shadowbind] applied by [Enhanced Cloudbind Seal] transfers to the enemy nearest to Cang Jue when the target is defeated, with remaining duration +0.5s. If Secondary Skill Uses ≥3, casting [Guard Stance] doesn't Cost Vigour but instead consumes 2 extra Secondary Skill Use ; if Uses <3, casting [Guard Stance] doesn't Cost Secondary Skill Use charge (Hero talent.)",
+  "shadowbreak": "Weapon DMG to [Shadowbind] +50%. During [Rage Morph], [Strikes] base Attack Power +100 (Hero talent.)",
+  "arcaneinsight": "When total Ascension Level ≥6, you can Select 1 unactivated Ascension to level up by 1 in the Hero interface (Hero talent.)",
+  "forestvault": "Drop a Staff per 50 enemies defeated; 50% chance for Corrosive Element Type, Inscriptions +1 (Hero talent.)",
+  "manaoverflow": "Every 2 casts of [Spirit Summon]: +1 [Leaf Spirit] summons next cast (Hero talent.)",
+  "photosynthesis": "Gain 4 Weapon skill resources when using [Spirit Summon]. Gain 2 Weapon skill resources when a seed is converted into a [Leaf Spirit] (Hero talent.)",
+  "verdantheart": "+2% skill DMG per [Leaf Spirit] or seed on field (Hero talent.)",
+  "corrosionaffinity": "+50% chance to inflict Corrosive abnormal status (Hero talent.)"
+ },
+ "talents": {
+  "cp": [
+   [
+    "Optimized Orb",
+    "Energy Orb cooldown -2s"
+   ],
+   [
+    "Mystic Guard",
+    "Max Shield +20"
+   ],
+   [
+    "Widespread Smoke",
+    "Smoke Grenade Radius +40%"
+   ],
+   [
+    "Energy Charge",
+    "Recover 5% shield for each enemy hit by Energy Orb"
+   ],
+   [
+    "Contingency Plan",
+    "For each 10% Shield lost, +5% Shield recovery speed and -5% recovery interval"
+   ]
+  ],
+  "ab": [
+   [
+    "Enduring Gunner",
+    "Ammo capacity +15%."
+   ],
+   [
+    "Extra Reserves",
+    "Max HP +30."
+   ],
+   [
+    "Destructive Blast",
+    "Explosive Grenade +200 DMG"
+   ],
+   [
+    "Dual Battle Soul",
+    "+2% HP/s while dual-wielding."
+   ],
+   [
+    "Advanced Dual-Wielding",
+    "All damage increases by 50% while dual-wielding."
+   ]
+  ],
+  "qy": [
+   [
+    "Continuous Strike",
+    "If Leap does not hit any enemies, the cooldown is reduced by 50%"
+   ],
+   [
+    "Steel Feathers",
+    "HP +20, Armor +20"
+   ],
+   [
+    "Recharge Shot",
+    "Restore 1 point of Armor whenever your shot hits an enemy (up to 12 Armor/s)"
+   ],
+   [
+    "Black Belt",
+    "Leap and cleave base DMG +300"
+   ],
+   [
+    "Emergency Defense",
+    "When your armor breaks, become immune to normal DMG for 2s (This effect can activate again once your armor has reached its current maximum)"
+   ]
+  ],
+  "ll": [
+   [
+    "Sniper",
+    "Elite monsters/bosses will drop an extra sniper rifle"
+   ],
+   [
+    "Gifted Man",
+    "You can choose a random extra talent after starting the adventure"
+   ],
+   [
+    "Thunderborn",
+    "[Fatal Current] lasts for 1 more second, and -2 seconds cooldown time"
+   ],
+   [
+    "Re-Energized",
+    "When your shield is broken, restore 50% of your [Chain Lightning] uses"
+   ],
+   [
+    "Surging Crit",
+    "When using a sniper rifle but not causing a crit hit, there is a 50% chance of triggering a Crit Hit with 70% weapon CritX."
+   ]
+  ],
+  "tao": [
+   [
+    "Blade in Heart",
+    "+5% [Swords Out] DMG for every [Blade Heart] stack you have"
+   ],
+   [
+    "Galloping Speed",
+    "For each enemy you kill, +10% movement speed for 8s (up to 5 stacks)"
+   ],
+   [
+    "Long-lasting Bloom",
+    "Restore 1 use for every 5 enemies marked by [Fatal Bloom]"
+   ],
+   [
+    "Superior Magazine",
+    "+30% Magazine Capacity and -30% Reload Time"
+   ],
+   [
+    "Resilient Shield",
+    "Recharge shield immediately after killing an enemy, and shield recharge won't be interrupted for 3s"
+   ]
+  ],
+  "qs": [
+   [
+    "Swelling Tide",
+    "When retracting the Aspis, for every 1s of its remaining duration, -10% cooldown of Tidal Aspis"
+   ],
+   [
+    "Agile Titan",
+    "+20 Max Shield. Grants +10% total Movement Speed for 6s upon using any hero skill or dashing."
+   ],
+   [
+    "Unceasing Flow",
+    "Holding the Aspis will restore 1 use of Striking Punch every 2s"
+   ],
+   [
+    "Raging Waves",
+    "When not shielding, for every 1 use of striking punch, the Tidal Aspis's remaining cooldown reduces by 1s. If the punch hits, +50% DMG for the next [Fierce Charge], up to 3 stacks"
+   ],
+   [
+    "Wild Punch",
+    "+ 200 base DMG of [Fierce Charge]. Using striking punch while shielding reduces Dash cooldown by 0.5s"
+   ]
+  ],
+  "xz": [
+   [
+    "Heaven Armory",
+    "For every 50 enemies killed, a Special Ammo weapon will drop."
+   ],
+   [
+    "Indestructible Spell",
+    "+15 Max HP and Max Shield. For every 10% Shield lost, +10% Shield Recovery Speed."
+   ],
+   [
+    "Enhanced Artifact",
+    "+200 Essence Chain Base DMG. +50% Soul Strike DMG."
+   ],
+   [
+    "Proficient Trick",
+    "+1 [Qi] stack per enemy hit with [Essence Chain]. After 2 hits on the same enemy,+1 extra [Qi] stack for subsequent hits on that enemy"
+   ],
+   [
+    "Steady Stance",
+    "Upon taking lethal DMG from an enemy, HP is fixed at 1, become immune to DMG for 1s, and perform a [Cudgel] hit, dealing 200% DMG to that enemy. If the enemy is killed by [Cudgel], recover 100% Shield."
+   ]
+  ],
+  "li": [
+   [
+    "Practice Makes Perfect",
+    "When Spiritual Flame hits an enemy, energy consumed will be accumulated. For every 1200 energy accumulated, +30% charging speed of Spiritual Flame, up to 3 stacks."
+   ],
+   [
+    "Flame Arsenal",
+    "Drop an extra Fire DMG weapon after defeating a Boss or an Elite."
+   ],
+   [
+    "Overheating",
+    "+100 Blazing Meteor Base DMG."
+   ],
+   [
+    "Flaming Cape",
+    "+20 Max Shield. Upon taking DMG, inflict Burning Effect to the enemy."
+   ],
+   [
+    "Hunt of Fire",
+    "+50% DMG against enemies in Burning Effect."
+   ]
+  ],
+  "zx": [
+   [
+    "Scroll Divination",
+    "Upgrade the quality of Occult Scrolls in your backpack without changing its effect, or reroll the Occult Scroll to another one of equal or higher quality. Each Occult Scroll can only be upgraded or reset once. Start with 1 reset attempts. For each Ascension obtained, gain 2 upgrade attempts and 1 reset attempt."
+   ],
+   [
+    "Stellar Recovery",
+    "If [Falling Star] deals no DMG, recover 100% cooldown (CD: 15s). If it is [Impure Astrohouse], increase Astrohouse Level based on [Astroaspects] in slot before casting Falling Star."
+   ],
+   [
+    "Card Practice",
+    "After launching 300 cards, fire rate increases, launching up to 2 cards at a time. After launching 800 cards, fire rate increases again, launching up to 4 cards at a time. After launching 1600 cards, launch up to 8 cards at a time"
+   ],
+   [
+    "Concentration",
+    "After upgrading an Ascension to level 2, the chance it appears will increase."
+   ],
+   [
+    "Star Rearrangement",
+    "After switching stages, optimize the initial chance of drawing [Astroaspects]."
+   ]
+  ],
+  "nona": [
+   [
+    "Armor Reinforcement",
+    "+30 Max HP for Nona, +25% HP for Iron Wing."
+   ],
+   [
+    "Improved Craft",
+    "+100 base DMG of [Hardwood Missiles]; +20 Attack Power of Iron Wing for each level of ascensions upgraded."
+   ],
+   [
+    "Lucky Magazine",
+    "+20% Lucky Shot Chance for 4s after fulfilling the magazine."
+   ],
+   [
+    "Emergency Function",
+    "When Nona is Knocked down, Iron Wing will go revive her ."
+   ],
+   [
+    "Aggressive Craft",
+    "There is a 25% chance to deal +100% Iron Wing total DMG."
+   ]
+  ],
+  "lyn": [
+   [
+    "Cold Invasion",
+    "When hitting a Weak Spot, the higher the [Lethal Line], the higher the chance of a lucky shot. +20% the initial value of the [Lethal Line] each time an enemy get Unbalanced"
+   ],
+   [
+    "Frost Blood",
+    "+1% weapon and skill DMG for each 1% DMG resistance; +2% weapon and skill DMG for each -1% DMG resistance"
+   ],
+   [
+    "Precise Snowball",
+    "Frozen Grenade creates a new \"Weak Spot\" on the enemy upon dealing DMG"
+   ],
+   [
+    "Icy Internal",
+    "Each Frost Burial cast adds a stack, +1 stacks on successful execution. At 180/360 stacks, +100%/200% Unbalanced chance and reduced skill CD"
+   ],
+   [
+    "Chill Overflow",
+    "After executing targets, increase AoE DMG based on overflowed proportion of execute DMG, and refund 40% CD of Frost Burial"
+   ]
+  ],
+  "momo": [
+   [
+    "Lingering Rhythm",
+    "+20% Movement Speed, +2% Movement Speed for 12s additionally \\n for each 5 \"Ink Point\" changes, up to 15 stacks. In Ink Spirit state, the movement speed bonus doubles"
+   ],
+   [
+    "Ink Spirit Fusion",
+    "+150 Base DMG of [Ink Splash], restore 3s of transformation duration for each collected Ink Orb during Ink Spirit"
+   ],
+   [
+    "Ink Armor",
+    "+20 Shield cap. +30% DMG resistance when the shield is full"
+   ],
+   [
+    "Artist's Vision",
+    "+60% Chance to occur exclusive inscription when obtaining a weapon with skills"
+   ],
+   [
+    "Imitation",
+    "Able to increase 1 level of an activated ascension when the total ascension level is not below 6"
+   ]
+  ],
+  "cj": [
+   [
+    "Shadow Return",
+    "Dash capacity +1; +1 more during [Rage Morph]. Vigour cost halved when activating [Rage Morph]"
+   ],
+   [
+    "Stone Guard",
+    "Max HP +20; take 50% less DMG when HP <60% during [Rage Morph]"
+   ],
+   [
+    "Seal Legacy",
+    "[Enhanced Cloudbind Seal] does not Cost Secondary Skill Uses. [Shadowbind] applied by [Enhanced Cloudbind Seal] transfers to the enemy nearest to Cang Jue when the target is defeated, with remaining duration +0.5s. If Secondary Skill Uses ≥3, casting [Guard Stance] doesn't Cost Vigour but instead consumes 2 extra Secondary Skill Use ; if Uses <3, casting [Guard Stance] doesn't Cost Secondary Skill Use charge"
+   ],
+   [
+    "Shadowbreak",
+    "Weapon DMG to [Shadowbind] +50%. During [Rage Morph], [Strikes] base Attack Power +100"
+   ],
+   [
+    "Arcane Insight",
+    "When total Ascension Level ≥6, you can Select 1 unactivated Ascension to level up by 1 in the Hero interface"
+   ]
+  ],
+  "yoyo": [
+   [
+    "Forest Vault",
+    "Drop a Staff per 50 enemies defeated; 50% chance for Corrosive Element Type, Inscriptions +1"
+   ],
+   [
+    "Mana Overflow",
+    "Every 2 casts of [Spirit Summon]: +1 [Leaf Spirit] summons next cast"
+   ],
+   [
+    "Photosynthesis",
+    "Gain 4 Weapon skill resources when using [Spirit Summon]. Gain 2 Weapon skill resources when a seed is converted into a [Leaf Spirit]"
+   ],
+   [
+    "Verdant Heart",
+    "+2% skill DMG per [Leaf Spirit] or seed on field"
+   ],
+   [
+    "Corrosion Affinity",
+    "+50% chance to inflict Corrosive abnormal status"
+   ]
+  ]
+ },
+ "wnames": [
+  "Radioactive Gauntlet",
+  "Thunderclap Gloves",
+  "Crimson Firescale",
+  "Scorching Rounds",
+  "Deafening Mortar",
+  "Lightning Blast",
+  "Poisonous Ghost",
+  "Lightning Ksana",
+  "Frenzied Shark",
+  "Armillary Sash",
+  "Concealed Ammo",
+  "Piercing Flame",
+  "Double Caliber",
+  "Thunder Storm",
+  "Star Devourer",
+  "Aura of Venom",
+  "Flowing Light",
+  "Dragon Breath",
+  "Dragonchaser",
+  "Laser Gloves",
+  "Angelic Aura",
+  "Phoenix Roar",
+  "Storm Chaser",
+  "Bloody Drill",
+  "Cloud Weaver",
+  "Rainbow Arch",
+  "Tiger Cannon",
+  "Fire Dragon",
+  "Strike Wing",
+  "Jet Octopus",
+  "Crane Chant",
+  "Viper Sight",
+  "Drift Shard",
+  "Bone Dragon",
+  "Golden Bow",
+  "Woodpecker",
+  "Cloud Edge",
+  "Glimmering",
+  "Fire Tower",
+  "Arc Light",
+  "Big Hippo",
+  "Star Ring",
+  "Wild Hunt",
+  "Porcupine",
+  "Dual Fang",
+  "Wolf Gaze",
+  "Clawspray",
+  "Demonlore",
+  "Wheel Saw",
+  "Icy Spear",
+  "Revealer",
+  "Purgator",
+  "Illusion",
+  "Shrieker",
+  "Talisman",
+  "Scalpel",
+  "Tracker",
+  "Jackpot",
+  "Tempest",
+  "Justice",
+  "Foundry",
+  "Cavalry",
+  "Hexagon",
+  "Rainbow",
+  "Goshawk",
+  "Starfly",
+  "Sunder",
+  "Prism",
+  "Argus",
+  "Brick",
+  "Sting",
+  "Pupil",
+  "Hell"
+ ]
 }

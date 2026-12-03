@@ -1,0 +1,45 @@
+name: Build feedback
+description: Report wrong info, share how a build performed, or suggest a change.
+title: "[Build] "
+labels: ["build feedback"]
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Build
+      description: Filled in when you use "Suggest a fix" on a card.
+    validations:
+      required: true
+  - type: input
+    id: season
+    attributes:
+      label: Season
+      placeholder: Season 8
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of feedback?
+      options:
+        - Something on the card is wrong
+        - I ran it and it worked
+        - I ran it and it fell short
+        - Suggested change
+    validations:
+      required: true
+  - type: dropdown
+    id: reinc
+    attributes:
+      label: Difficulty you played
+      options:
+        - Reincarnation 10
+        - Reincarnation 6-9
+        - Reincarnation 1-5
+        - Below Reincarnation
+        - Didn't play it
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What's wrong or what happened? Screenshots help (drag them in).
+    validations:
+      required: true

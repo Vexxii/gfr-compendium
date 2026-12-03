@@ -1,5 +1,17 @@
 <meta charset="utf-8">
 <title>GFR Build Compendium</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gunfire Reborn Reincarnation 10 builds for every hero, rated, with Season 8 pendant and Soul Jade loadouts and Season 9 drafts.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GFR Build Compendium">
+<meta property="og:title" content="Gunfire Reborn Build Compendium">
+<meta property="og:description" content="Reincarnation 10 builds for every hero, rated, with Season 8 pendant and Soul Jade loadouts and Season 9 drafts.">
+<meta property="og:url" content="https://vexxii.github.io/gfr-compendium/">
+<meta property="og:image" content="https://vexxii.github.io/gfr-compendium/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ff9a3c">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -106,7 +118,7 @@ a{color:var(--rare)}
 .past h3{font-size:20px}.past .note{margin:2px 0 8px}
 .past ul{margin:0 0 8px;padding-left:18px;font-size:14px}
 .past p{margin:0;font-size:14px;border-top:1px solid var(--line);padding-top:8px}
-@media(max-width:720px){.season{grid-template-columns:1fr}.roster{grid-template-columns:repeat(2,minmax(0,1fr))}.count{margin-left:0;width:100%}}
+@media(max-width:720px){.season{grid-template-columns:1fr}.roster{grid-template-columns:repeat(2,minmax(0,1fr))}.count{margin-left:0;width:100%}.seg{display:flex;flex-wrap:wrap;max-width:100%}.seg button{padding:7px 10px;font-size:13px}.acts .note{width:100%}.bar{position:static}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .fold{border:1px solid var(--line);border-radius:10px;background:var(--panel);margin-top:10px}
 .fold summary{cursor:pointer;padding:14px 16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font:700 20px "Barlow Condensed",sans-serif;list-style:none}
@@ -117,6 +129,7 @@ a{color:var(--rare)}
 .fold-b{padding:0 16px 16px}
 .seemore{grid-column:1/-1;justify-self:center;font:inherit;font-weight:600;padding:10px 22px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}.seemore:hover,.seemore:focus-visible{border-color:var(--leg);outline:none}
 .jade.key{border:1.5px solid var(--leg);font-weight:700}
+.acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}.acts .note{margin-right:auto;font-size:13px}.act{font:inherit;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;text-decoration:none}.act:hover,.act:focus-visible{border-color:var(--leg);outline:none}.tal{grid-column:1/-1}.tal p{margin:4px 0 0}
 </style>
 
 <section class="band"><div class="wrap">
@@ -204,6 +217,13 @@ const clean=n=>n.replace(/\(.*?\)/g,'').replace(/\s\d$/,'').trim();
 function ico(n,big){const u=iurl(n);return u?`<img class="ico"${tip(n)} src="${esc(u)}" alt="${esc(clean(n))}" loading="lazy" referrerpolicy="no-referrer" data-l="${esc((clean(n)[0]||'?').toUpperCase())}">`:`<span class="ico" aria-hidden="true">${esc((clean(n)[0]||'?').toUpperCase())}</span>`}
 const chipList=(a,c,num)=>a.map((n,i)=>`<div class="chip${i<c?' core':''}"${tip(n)}>${num?`<span class="n">${i+1}</span>`:''}${ico(n)}<span>${esc(clean(n))}</span>${note(n)&&!/^must$/i.test(note(n))?`<em>${esc(note(n))}</em>`:''}</div>`).join('');
 const chips=(a,c,num)=>`<div class="chips">${chipList(a,c,num)}</div>`;
+const wtip=w=>{let out=esc(w);for(const n of (D.wnames||[])){const i=w.indexOf(n);if(i>=0&&dsc(n)){out=esc(w.slice(0,i))+`<span class="tipt"${tip(n)} tabindex="0">${esc(n)}</span>`+esc(w.slice(i+n.length));break}}return out};
+const REPO='https://github.com/Vexxii/gfr-compendium';
+const issueUrl=b=>`${REPO}/issues/new?template=build-feedback.yml&title=${encodeURIComponent('[Build] '+b.n)}&build=${encodeURIComponent(b.n+' ('+b.id+')')}&season=${encodeURIComponent(st.season)}`;
+const SEAS={'Season 9':'9','Season 8':'8'};
+function writeHash(){const p=new URLSearchParams();p.set('s',SEAS[st.season]);if(st.hero)p.set('h',st.hero);if(st.m!=='All')p.set('m',st.m);if(st.r!=='All')p.set('r',st.r);if(st.q)p.set('q',st.q);if(st.b)p.set('b',st.b);const h='#'+p.toString();if(location.hash!==h)history.replaceState(null,'',h)}
+function readHash(){const p=new URLSearchParams(location.hash.slice(1));if(!p.toString())return false;if(p.get('s'))st.season='Season '+p.get('s');if(p.get('h'))st.hero=p.get('h');if(p.get('m'))st.m=p.get('m');if(p.get('r'))st.r=p.get('r');if(p.get('q'))st.q=p.get('q');const bid=p.get('b');if(bid){const i=D.builds.findIndex(x=>x.id===bid);if(i>=0){const b=D.builds[i];if(b.only)st.season='Season '+b.only;open.add(i);st.b=bid;st.jump=i}}return true}
+
 let D;
 const seg=(id,opts,key)=>{const el=document.getElementById(id);el.innerHTML=opts.map(o=>`<button type="button" data-v="${esc(o)}" aria-pressed="${st[key]===o}">${esc(o==='All'&&key==='m'?'Any type':o==='All'&&key==='r'?'Any rating':o==='All'&&key==='p'?'Any pendant':o)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;st[key]=b.dataset.v;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()}};
 function roster(){
@@ -230,6 +250,7 @@ function render(){
   document.getElementById('count').textContent=`${list.length} of ${D.builds.filter(inS).length} ${st.season} builds`+(st.hero?` · ${H[st.hero].name}`:'');
   const g=document.getElementById('grid');
   const fk=[st.hero,st.m,st.r,st.q,st.season].join('|');if(fk!==st.fk){st.fk=fk;st.all=false}
+  if(st.jump!=null&&list.indexOf(D.builds[st.jump])>=9)st.all=true;
   const shown=st.all?list:list.slice(0,9),moreBtn=list.length>9?`<button type="button" class="seemore" id="seemore">${st.all?'Show fewer ▴':`See all ${list.length} builds ▾`}</button>`:'';
   g.innerHTML=list.length?shown.map(b=>{const id=D.builds.indexOf(b),o=open.has(id),s8=b.s8,pic=[...(b.asc||[]),...(b.bls||[])].filter(iurl);
   return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span><span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.src?`<span class="tag" style="--c:var(--norm)">${esc(b.src)}</span>`:''}${b.unv&&st.season==='Season 8'?'<span class="tag" style="--c:var(--mute)">Untested</span>':''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
@@ -237,11 +258,15 @@ function render(){
   <div class="det">
    <div><h4>Ascensions, in pick order</h4>${b.asc&&b.asc.length?chips(b.asc,b.core,1)+(b.ascnote?`<p class="note" style="margin-top:8px">${esc(b.ascnote)}</p>`:'')+(b.core?`<p class="note" style="margin-top:8px">Gold outline = core: take ${b.core>1?'these':'this'} the moment ${b.core>1?'they show':'it shows'} up. The rest are in the wiki's suggested order.</p>`:'<p class="note" style="margin-top:8px">Not ranked yet: the source gives no priority.</p>'):'<p class="note">None listed.</p>'}</div>
    <div><h4>Blessings (R10)</h4>${(()=>{const all=b.bls||[],must=all.filter(n=>/\b(must|reinc)\b/i.test(note(n))),rest=all.filter(n=>!must.includes(n)),sb=st.season==='Season 8'&&s8&&s8.bless;if(!all.length&&!sb)return '<p class="note">None listed.</p>';const sbChip=sb?`<div class="chip"${tip(sb[0])}>${ico(sb[0])}<span>${esc(sb[0])}</span><em>S8</em></div>`:'';return `<div class="chips">${chipList(must,must.length)}${sbChip}${chipList(rest,0)}</div>`+(sb?`<p class="note" style="margin-top:8px">${esc(sb[1])} ${must.length?`Take ${must.length>1?'the must blessings':esc(clean(must[0]))} first; the season blessing replaces the weakest of the rest.`:'If it shows up, take it over the weakest of the others.'}</p>`:'')})()}
-    <h4 style="margin-top:14px">Weapons</h4><p>${esc((b.wpn||[]).join(', ')||'Any')}</p>
+    <h4 style="margin-top:14px">Weapons</h4><p>${(b.wpn||[]).length?b.wpn.map(wtip).join(', '):'Any'}</p>
     <h4 style="margin-top:14px">Scrolls</h4><p>${(b.scr||[]).length?b.scr.map(n=>dsc(n)?`<span class="tipt"${tip(n)} tabindex="0">${esc(n)}</span>`:esc(n)).join(', '):'Any'}</p></div>
    ${seasonBlock(b)}
+   ${(D.talents&&D.talents[b.h])?`<div class="tal"><h4>Hero talents (talent tree)</h4><p>${D.talents[b.h].map(x=>`<span class="tipt" data-tip="${esc(x[1])}" data-tn="${esc(x[0])}" tabindex="0">${esc(x[0])}</span>`).join(', ')}</p></div>`:''}
+   <div class="acts"><span class="note" style="border:0;padding:0">Last checked: ${esc(b.chk||'not yet')}</span><button type="button" class="act" data-link="${esc(b.id)}">Copy link</button><a class="act" href="${esc(issueUrl(b))}" target="_blank" rel="noopener">Suggest a fix</a></div>
   </div>
   <div class="more"><span>${esc(b.m)}</span><span>${o?'Close ▴':'Open build ▾'}</span></div></article>`}).join('')+moreBtn:'<p class="empty">No builds match these filters. Try clearing the search or picking another hero.</p>';
+  if(st.b&&!list.some(x=>x.id===st.b))st.b=null;
+  writeHash();
 }
 function season(){
   const s=D.season;document.getElementById('s-name').textContent=s.name;
@@ -259,7 +284,7 @@ function season(){
   document.getElementById('s8-extra').innerHTML=(e.bless?`<div style="--c:var(--leg)"><b>Spiritual Blessings (Season 8)</b><p class="note" style="border:0;padding:0;margin:4px 0 0">${esc(e.blessnote||'')}</p><ul style="margin:6px 0 0;padding-left:18px">${e.bless.map(x=>`<li><b>${esc(x[0])}:</b> ${esc(x[1])} <span class="note" style="border:0;padding:0">(${esc(x[2])})</span></li>`).join('')}</ul></div>`:'')+(e.seals?`<div style="--c:var(--norm)"><b>Soul Seals</b><ul style="margin:6px 0 0;padding-left:18px">${e.seals.map(x=>`<li><b>${esc(x[0])}:</b> ${esc(x[1])}</li>`).join('')}</ul></div>`:'')+(e.jadelist?`<div style="--c:var(--norm)"><b>Soul Jades (${e.jadelist.length})</b><p class="note" style="border:0;padding:0;margin:4px 0 0">Hover for max-level text. The number is how many copies you can equip (∞ = no limit).</p>${[...new Set(e.jadelist.map(j=>j.c))].map(c=>`<h4 style="margin-top:10px">${esc(c)}</h4><p style="margin:4px 0 0">${e.jadelist.filter(j=>j.c===c).map(j=>`<span class="tipt" data-tip="${esc(j.x+(j.tags.length?' Tags: '+j.tags.join(', ')+'.':''))}" data-tn="${esc(j.n)}" tabindex="0">${esc(j.n)} ×${j.eq===99?'∞':j.eq}</span>`).join(', ')}</p>`).join('')}</div>`:'')+(e.rarity?`<div style="--c:var(--mute)"><b>How a loadout works</b><p style="margin:6px 0 0">${esc(e.loadout||'')}</p><p style="margin:6px 0 0">${esc(e.rarity)} ${esc(e.custom||'')}</p></div>`:'');
   document.getElementById('past').innerHTML=D.seasons.map(x=>`<div><h3>${esc(x.n)}</h3><p class="note" style="border:0;padding:0">${esc(x.mech)}</p><ul>${x.top.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><p>${esc(x.now)}</p></div>`).join('');
 }
-const G=document.getElementById('grid');const tog=e=>{const c=e.target.closest('.card');if(!c||e.target.closest('a'))return;if(c.classList.contains('open')&&e.target.closest('.det'))return;const i=+c.dataset.i;open.has(i)?open.delete(i):open.add(i);render();const n=G.querySelector(`[data-i="${i}"]`);n&&n.focus({preventScroll:true})};G.addEventListener('click',e=>{if(e.target.closest('#seemore')){st.all=!st.all;render();if(!st.all)G.scrollIntoView({block:'start'});else G.querySelector('#seemore')?.focus({preventScroll:true});return}tog(e)});G.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('card')){e.preventDefault();tog(e)}});
+const G=document.getElementById('grid');const tog=e=>{const c=e.target.closest('.card');if(!c||e.target.closest('a'))return;if(c.classList.contains('open')&&e.target.closest('.det'))return;const i=+c.dataset.i;if(open.has(i)){open.delete(i);if(st.b===D.builds[i].id)st.b=null}else{open.add(i);st.b=D.builds[i].id}render();const n=G.querySelector(`[data-i="${i}"]`);n&&n.focus({preventScroll:true})};G.addEventListener('click',e=>{const L=e.target.closest('[data-link]');if(L){const u=location.href.split('#')[0]+'#'+new URLSearchParams({s:SEAS[st.season],b:L.dataset.link}).toString();(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{L.textContent='Copied ✓'},()=>{prompt('Copy this link:',u)});setTimeout(()=>{L.textContent='Copy link'},1800);return}if(e.target.closest('.act'))return;if(e.target.closest('#seemore')){st.all=!st.all;render();if(!st.all)G.scrollIntoView({block:'start'});else G.querySelector('#seemore')?.focus({preventScroll:true});return}tog(e)});G.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('card')){e.preventDefault();tog(e)}});
 const TP=document.createElement('div');TP.id='tip';TP.setAttribute('role','tooltip');document.body.appendChild(TP);
 const showTip=(el,x,y)=>{TP.innerHTML=`<b>${esc(el.dataset.tn)}</b>${esc(el.dataset.tip)}`;TP.style.display='block';const r=TP.getBoundingClientRect();let L=Math.min(x+14,innerWidth-r.width-12),T=y+18;if(T+r.height>innerHeight-8)T=y-r.height-12;TP.style.left=Math.max(12,L)+'px';TP.style.top=Math.max(8,T)+'px'};
 document.addEventListener('mouseover',e=>{const el=e.target.closest('[data-tip]');if(el)showTip(el,e.clientX,e.clientY);else TP.style.display='none'});
@@ -273,6 +298,6 @@ seg('fm',['All','Weapon','Primary skill','Secondary skill','Season skill','Other
 seg('fr',['All','Broken','Strong','Solid','Draft'],'r');
 
 document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value;render()});
-fetch('builds.json').then(r=>r.json()).then(d=>{D=d;if(D.season&&D.season.date&&new Date()>=new Date(D.season.date+'T00:00:00')){st.season='Season 9';seg('fs',['Season 9','Season 8'],'season')}roster();render();season()}).catch(()=>{document.getElementById('grid').innerHTML='<p class="empty">Could not load builds.json.</p>'});
+fetch('builds.json').then(r=>r.json()).then(d=>{D=d;if(!readHash()&&D.season&&D.season.date&&new Date()>=new Date(D.season.date+'T00:00:00'))st.season='Season 9';seg('fs',['Season 9','Season 8'],'season');seg('fm',['All','Weapon','Primary skill','Secondary skill','Season skill','Other'],'m');seg('fr',['All','Broken','Strong','Solid','Draft'],'r');document.getElementById('q').value=st.q;roster();render();season();if(st.jump!=null){const n=G.querySelector(`[data-i="${st.jump}"]`);st.jump=null;if(n){n.style.scrollMarginTop=(document.querySelector('.bar').offsetHeight+16)+'px';n.scrollIntoView({block:'start'})}}}).catch(()=>{document.getElementById('grid').innerHTML='<p class="empty">Could not load builds.json.</p>'});
 }
 </script>
