@@ -392,7 +392,7 @@
     "Skill Freak",
     "Endless Assault"
    ],
-   "t": "Keep smoke on the field at all times. At Acidominance 3, weapon crits throw free grenades.",
+   "t": "Keep smoke on the field at all times. At Acidominance 3, weapon crits throw free grenades. A Bilibili Reincarnation 8 video (BV1eaeN6xEG5) runs the same build with ICHTHYOSAURUS.",
    "s8": {
     "pend": "ICHTHYOSAURUS Corrosion Orb",
     "pri": "Keep all three elements on targets. The secondary-skill affix grows the next orb and makes enemies in the ring take 3 extra secondary-skill hits.",
@@ -2795,7 +2795,7 @@
      "S5 Power Strike / Cooldown Reduction gems on a Loop talisman"
     ],
     "type": "prim",
-    "alt": "GOLEM Laser",
+    "alt": "POLE MONARCH Orb",
     "why": "POLE MONARCH Orb only stores critical damage and non-crit weapon damage, so primary-skill hits barely charge it. The Jellyfish primary-skill affix turns your primary-skill damage into Jellyfish Corrosion that pops as true damage, and its Rare affix repeats the skill 3 times on detonated enemies.",
     "ev": "I",
     "pick": [
@@ -2885,7 +2885,7 @@
    ],
    "t": "Fatal Bloom spawns flying swords.",
    "s8": {
-    "pend": "WIND GOD Tornado",
+    "pend": "POLE MONARCH Orb",
     "pri": "Stack secondary capacity and refunds so you can spam the secondary. Spirit Reserve also feeds the affix that speeds up Tornado hits.",
     "past": [
      "S5 Spirit talisman + Spirit Surge / Spiritual Arcane / Infinite Spirit gems",
@@ -2893,13 +2893,13 @@
      "S6 Spirit Storm + Celestial Broken + Fair Trade dice"
     ],
     "type": "sec",
-    "alt": "POLE MONARCH Orb",
-    "why": "Spams the secondary skill, which is exactly how Wind God was used (with the secondary-skill affix) in the 933M Lei Luo run.",
+    "alt": "WIND GOD Tornado",
+    "why": "Bilibili's top sword-Tao sheets use POLE MONARCH: its secondary affix fires the secondary skill at 600% on every orb hit.",
     "ev": "I",
     "pick": [
      1,
-     2,
-     4
+     3,
+     2
     ],
     "gems": [
      [
@@ -2943,8 +2943,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Demon Soul Surge",
+     "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
    "core": 1,
@@ -2987,7 +2987,7 @@
      "S5 Power Strike / Cooldown Reduction gems on a Loop talisman"
     ],
     "type": "prim",
-    "alt": "GOLEM Laser",
+    "alt": "POLE MONARCH Orb",
     "why": "POLE MONARCH Orb only stores critical damage and non-crit weapon damage, so primary-skill hits barely charge it. The Jellyfish primary-skill affix turns your primary-skill damage into Jellyfish Corrosion that pops as true damage, and its Rare affix repeats the skill 3 times on detonated enemies.",
     "ev": "I",
     "pick": [
@@ -3082,7 +3082,7 @@
      "S5 Power Strike / Cooldown Reduction gems on a Loop talisman"
     ],
     "type": "prim",
-    "alt": "GOLEM Laser",
+    "alt": "POLE MONARCH Orb",
     "why": "POLE MONARCH Orb only stores critical damage and non-crit weapon damage, so primary-skill hits barely charge it. The Jellyfish primary-skill affix turns your primary-skill damage into Jellyfish Corrosion that pops as true damage, and its Rare affix repeats the skill 3 times on detonated enemies.",
     "ev": "I",
     "pick": [
@@ -3368,7 +3368,7 @@
    ],
    "t": "Crash into enemies with dashes.",
    "s8": {
-    "pend": "YORUHIME-MARU Jellyfish",
+    "pend": "WIND GOD Tornado",
     "pri": "Build primary-skill damage and cooldown first. Fight inside the jellyfish zone so enemies take a detonation before your skill lands.",
     "past": [
      "S3 Mage legendary (+50% per pet spell, up to +500%, doubled by Blood Purity)",
@@ -3376,13 +3376,13 @@
      "S5 Power Strike / Cooldown Reduction gems on a Loop talisman"
     ],
     "type": "prim",
-    "alt": "GLUTTONY'S Devour",
-    "why": "POLE MONARCH Orb only stores critical damage and non-crit weapon damage, so primary-skill hits barely charge it. The Jellyfish primary-skill affix turns your primary-skill damage into Jellyfish Corrosion that pops as true damage, and its Rare affix repeats the skill 3 times on detonated enemies.",
+    "alt": "YORUHIME-MARU Jellyfish",
+    "why": "Bilibili's top Qian Sui skill build uses WIND GOD: the dash affix deals 600% of the pendant's damage along the path.",
     "ev": "I",
     "pick": [
-     1,
-     4,
-     6
+     0,
+     2,
+     4
     ],
     "gems": [
      [
@@ -4147,7 +4147,7 @@
      "S1 Elemental Fusion; S5 Element Arcana + Elemental Boost gems"
     ],
     "type": "weapon",
-    "alt": "POLE MONARCH Orb",
+    "alt": "LU WU Shield",
     "why": "Damage depends on Decay and element fusions. Corrosion Orb acts like a second Smoke Grenade, spreading Decay so Fire (Combustion) and Lightning (Miasma) fusions fire everywhere. Fire hits on Decayed enemies trigger Combustion, so a second Decay source multiplies the build.",
     "ev": "I",
     "pick": [
@@ -4514,7 +4514,7 @@
    ],
    "t": "Hold Falling Star to keep the Astrohouse full, which powers Perfect Deck (up to +480%).",
    "s8": {
-    "pend": "WIND GOD Tornado",
+    "pend": "POLE MONARCH Orb",
     "pri": "Stack secondary capacity and refunds so you can spam the secondary. Spirit Reserve also feeds the affix that speeds up Tornado hits.",
     "past": [
      "S5 Spirit talisman + Spirit Surge / Spiritual Arcane / Infinite Spirit gems",
@@ -4522,13 +4522,13 @@
      "S6 Spirit Storm + Celestial Broken + Fair Trade dice"
     ],
     "type": "sec",
-    "alt": "POLE MONARCH Orb",
-    "why": "Spams the secondary skill, which is exactly how Wind God was used (with the secondary-skill affix) in the 933M Lei Luo run.",
+    "alt": "WIND GOD Tornado",
+    "why": "The Bilibili auto-cards sheet uses POLE MONARCH: its secondary affix deals cards from every orb hit.",
     "ev": "I",
     "pick": [
      1,
-     2,
-     4
+     3,
+     2
     ],
     "gems": [
      [
@@ -4572,8 +4572,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Demon Soul Surge",
+     "Untested: the orb's release is pendant skill damage, so this should multiply what it stores. If it does not, take Jade Slot Expansion."
     ]
    },
    "core": 2,
@@ -6018,7 +6018,7 @@
    ],
    "t": "With Shadow Break, cast the Enhanced Seal at max Vigour, then unload weapon damage into the Shadowbound target (x3 bonus). Vigour Surge gives a bigger pool to spend.",
    "s8": {
-    "pend": "POLE MONARCH Orb",
+    "pend": "LU WU Shield",
     "pri": "Push crit rate, CritX and Lucky Shot until most hits crit. Each crit also gives 2 Energy, the orb's only energy source (it has no natural restore).",
     "past": [
      "S5 Notch→Unleashed talisman + Unleashed Power gem (same store-damage, release-as-true-damage idea)",
@@ -6026,13 +6026,13 @@
      "S6 Critical + Quick Reload + Burst Shot dice; S4 Critical Eye / Shadow Strike links"
     ],
     "type": "weapon",
-    "alt": "GOLEM Laser",
-    "why": "POLE MONARCH Orb stores all of your critical damage (and 30% of non-crit weapon damage) and fires it back as true damage; players say it breaks the damage cap.",
+    "alt": "POLE MONARCH Orb",
+    "why": "The Bilibili Cang Jue weapon sheet uses LU WU: excess Shield becomes auto-tracking shots, +40% final damage at full Shield.",
     "ev": "I",
     "pick": [
      0,
-     2,
-     6
+     3,
+     4
     ],
     "gems": [
      [
@@ -8499,6 +8499,1308 @@
    },
    "id": "qy-oppressor-blood-pact-leap",
    "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "tao",
+   "n": "Flying-Sword Tao",
+   "m": "Secondary skill",
+   "r": "draft",
+   "src": "Bilibili",
+   "vid": "BV1wNec6bESA",
+   "pw": [
+    "S",
+    "2.4 trillion on the Endless bear at 43,000 layers; 33.26 billion per second"
+   ],
+   "unv": true,
+   "only": 8,
+   "core": 2,
+   "asc": [
+    "Sword Enthusiast",
+    "Swordsman",
+    "Empathy with Sword",
+    "Sword Shadow",
+    "Luminous Heart",
+    "Furious Wave"
+   ],
+   "wpn": [
+    "Demonlore or Starfly (early)",
+    "Starfly + Lightning Ksana (late)",
+    "Starfly + Porcupine (late)"
+   ],
+   "scr": [
+    "Double Exhilaration",
+    "Penetration Bullet",
+    "Fish or Bear Paw",
+    "Elemental Magazine (enhanced)",
+    "Bloody Ammo"
+   ],
+   "bls": [
+    "Ultimate Gambler (start)",
+    "Sword Mastery (must)",
+    "Ice Blade"
+   ],
+   "t": "Every orb hit fires the secondary skill, which summons up to 22 flying swords (30 with Sword Mastery). Weak in stages 1-2 and slow to start, but the creator calls it the most violent late-season build. Later blessings on the sheet: Blossom Enthusiast, Ice Blade, Endless Assault.",
+   "s8": {
+    "alt": null,
+    "ev": "I",
+    "past": [],
+    "pend": "POLE MONARCH Orb",
+    "type": "sec",
+    "pick": [
+     1,
+     3,
+     2
+    ],
+    "gems": [
+     [
+      "Spirit Charge",
+      1
+     ],
+     [
+      "Energy Flow",
+      1
+     ],
+     [
+      "Fire Conversion",
+      1
+     ],
+     [
+      "Energy Storage",
+      3
+     ],
+     [
+      "Energy Recovery",
+      1
+     ],
+     [
+      "Spirit Recovery",
+      3
+     ],
+     [
+      "Drain Magic",
+      1
+     ],
+     [
+      "Arcane Surge",
+      1
+     ]
+    ],
+    "extra": [
+     [
+      "Arcane Surge",
+      2
+     ],
+     [
+      "Spirit Boost",
+      1
+     ]
+    ],
+    "key": [
+     "Spirit Charge",
+     "Energy Flow",
+     "Fire Conversion"
+    ],
+    "gnote": "Swap Fire Conversion for Lightning Conversion against the Endless bear.",
+    "why": "POLE MONARCH's secondary affix makes every orb hit fire the secondary skill at 600%; the fire-twice and extra-orb affixes multiply it.",
+    "pri": "Raise max Energy first: every 30 Max Energy adds an orb. Spirit Charge, Energy Flow and Fire Conversion must be gold.",
+    "bless": [
+     "Jade Inlay Master",
+     "The creator's pick: it finds the three gold must-have jades faster."
+    ]
+   },
+   "ascnote": "Guessed: the sheet shows no ascensions, so these are the sword ascensions from the same creator's other Tao sheets.",
+   "id": "tao-flying-sword-tao",
+   "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "tao",
+   "n": "Feral Hunt Tao",
+   "m": "Weapon",
+   "r": "draft",
+   "src": "Bilibili",
+   "vid": "BV1BfjA67Ewx",
+   "pw": [
+    "S",
+    "2.8 trillion on the Scarecrow; \"the only true god of the season\""
+   ],
+   "unv": true,
+   "only": 8,
+   "core": 2,
+   "asc": [
+    "Sword Enthusiast",
+    "Warlike Blade",
+    "Sword Shadow",
+    "Luminous Heart",
+    "Swordsman",
+    "Furious Wave"
+   ],
+   "wpn": [
+    "Anything (early)",
+    "Wild Hunt (late)",
+    "Big Hippo (late)"
+   ],
+   "scr": [
+    "Deadly Counter",
+    "Fish or Bear Paw",
+    "Elemental Magazine (enhanced)",
+    "Magic Watch",
+    "Ancient Timer (guess)",
+    "Good and Evil (enhanced)"
+   ],
+   "bls": [
+    "Ultimate Gambler (start)",
+    "Thorny Bloom (must)",
+    "Sword Mastery"
+   ],
+   "t": "Wild Hunt weapon build that keeps the sword ascensions for cooldown and damage. Mana Haste at gold gives a permanent 23% cooldown cut. Later blessings on the sheet: Counterviolence, Field Proficiency.",
+   "s8": {
+    "alt": null,
+    "ev": "I",
+    "past": [],
+    "pend": "POLE MONARCH Orb",
+    "type": "weapon",
+    "pick": [
+     0,
+     3,
+     2
+    ],
+    "gems": [
+     [
+      "CritX",
+      3
+     ],
+     [
+      "Energy Storage",
+      3
+     ],
+     [
+      "Energy Recovery",
+      1
+     ],
+     [
+      "Lucky Charge",
+      1
+     ],
+     [
+      "Rapidfire Upgrade",
+      1
+     ],
+     [
+      "Fire Conversion",
+      1
+     ],
+     [
+      "Mana Haste",
+      1
+     ],
+     [
+      "Drain Shot",
+      1
+     ]
+    ],
+    "extra": [
+     [
+      "Mana Reserve",
+      2
+     ],
+     [
+      "Drain Magic",
+      1
+     ]
+    ],
+    "key": [
+     "Mana Haste",
+     "CritX"
+    ],
+    "gnote": "The sheet writes the hourglass as just \"Timer\"; Ancient Timer is the cooldown scroll of that name.",
+    "why": "POLE MONARCH stores crit and weapon damage and releases it as true damage; the sheet uses it for a weapon build.",
+    "pri": "Ascension tiers from the sheet: 1 Sword Enthusiast, Warlike Blade; 2 Sword Shadow, Luminous Heart; 3 Swordsman, Furious Wave. Pendant affixes guessed (weapon, extra orb, fire twice).",
+    "bless": [
+     "Jade Slot Expansion",
+     "Your damage comes from your weapon, so 3 more jades are worth more."
+    ]
+   },
+   "ascnote": "From the creator's tier sheet: tier 1 first, then 2, then 3.",
+   "id": "tao-feral-hunt-tao",
+   "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "tao",
+   "n": "Flower Sword Tao",
+   "m": "Secondary skill",
+   "r": "draft",
+   "src": "Bilibili",
+   "vid": "BV1o5jc6zE9W",
+   "pw": [
+    "S/A",
+    "1 trillion+ on the Endless bear at 23,000 layers"
+   ],
+   "unv": true,
+   "only": 8,
+   "core": 2,
+   "asc": [
+    "Glowing Bloom",
+    "Sword Enthusiast",
+    "Luminous Heart",
+    "Blade of Bloom",
+    "Furious Wave",
+    "Swordsman",
+    "Empathy with Sword"
+   ],
+   "wpn": [
+    "Concealed Ammo (early)",
+    "Agile weapon or Expanded Big Hippo (late)"
+   ],
+   "scr": [
+    "Double Exhilaration",
+    "Capacity Overdraft",
+    "Windrider (guess)",
+    "Advanced Joggers (guess)"
+   ],
+   "bls": [
+    "Thorny Bloom (must)",
+    "Blossom Enthusiast",
+    "Skill Freak"
+   ],
+   "t": "Blade of Bloom variant of the flying-sword build with the same orb affixes. Ultimate Gambler is also on the sheet as a later blessing.",
+   "s8": {
+    "alt": null,
+    "ev": "I",
+    "past": [],
+    "pend": "POLE MONARCH Orb",
+    "type": "sec",
+    "pick": [
+     1,
+     3,
+     2
+    ],
+    "gems": [
+     [
+      "Spirit Charge",
+      1
+     ],
+     [
+      "Auto Cast",
+      1
+     ],
+     [
+      "Energy Flow",
+      1
+     ],
+     [
+      "Energy Storage",
+      3
+     ],
+     [
+      "Drain Magic",
+      1
+     ],
+     [
+      "Energy Recovery",
+      1
+     ],
+     [
+      "Fire Conversion",
+      1
+     ],
+     [
+      "Spirit Recovery",
+      3
+     ]
+    ],
+    "extra": [
+     [
+      "Spirit Boost",
+      3
+     ]
+    ],
+    "key": [
+     "Spirit Charge",
+     "Auto Cast",
+     "Energy Flow"
+    ],
+    "gnote": "Spirit Recovery is fine at purple.",
+    "why": "Same as flying-sword Tao: the secondary affix turns every orb into a 600% secondary-skill cast.",
+    "pri": "The sheet only says \"movement-speed scrolls\"; Windrider and Advanced Joggers are our picks for that slot.",
+    "bless": [
+     "Jade Slot Expansion",
+     "Your damage comes from your secondary skill, so 3 more jades are worth more."
+    ]
+   },
+   "ascnote": "Tiers from the sheet: Glowing Bloom and Sword Enthusiast first, then Luminous Heart and Blade of Bloom, then the rest.",
+   "id": "tao-flower-sword-tao",
+   "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "ll",
+   "n": "Thunder Tiger",
+   "m": "Secondary skill",
+   "r": "draft",
+   "src": "Bilibili",
+   "vid": "BV1ngu26sExE",
+   "pw": [
+    "S",
+    "\"T0 skill build\", simple and easy to complete (16.7k views)"
+   ],
+   "unv": true,
+   "only": 8,
+   "core": 2,
+   "asc": [
+    "Bolt from the blue",
+    "Fulminous Zap",
+    "Lightning Governor",
+    "Heart of Battle",
+    "Lightning from void",
+    "Thunder Turbo",
+    "Voltage Surge",
+    "Magical Supply"
+   ],
+   "wpn": [
+    "Drift Shard + Arc Light (early, twin)",
+    "Phoenix Roar + Lightning Ksana (late)"
+   ],
+   "scr": [
+    "Elemental Power",
+    "Dual-edge",
+    "Energy Sandals",
+    "Spirit Bible",
+    "Surprise Bonus (enhanced)",
+    "Lightning Enthusiast (guess)",
+    "Elemental Magazine (enhanced)",
+    "Fire Enthusiast",
+    "Deadly Counter",
+    "Fish or Bear Paw",
+    "Penetration Bullet"
+   ],
+   "bls": [
+    "Thunder & Glory (must)",
+    "Lightning Messenger",
+    "Counterviolence"
+   ],
+   "t": "Lightning skill build boosted by the mid-season Arcane Surge jade. Early, Drift Shard and Arc Light share one resource cap as twins. Later blessings on the sheet: Jade Inlay Master, Jade Slot Expansion.",
+   "s8": {
+    "alt": "GLUTTONY'S Devour",
+    "ev": "I",
+    "past": [],
+    "pend": "WIND GOD Tornado",
+    "type": "sec",
+    "pick": [
+     1,
+     2,
+     4
+    ],
+    "gems": [
+     [
+      "Energy Storage",
+      3
+     ],
+     [
+      "Arcane Surge",
+      3
+     ],
+     [
+      "Element Expert",
+      2
+     ],
+     [
+      "Drain Magic",
+      1
+     ],
+     [
+      "Lightning Conversion",
+      1
+     ],
+     [
+      "Mana Focus",
+      1
+     ],
+     [
+      "Element Resonance",
+      1
+     ]
+    ],
+    "extra": [
+     [
+      "Energy Recovery",
+      1
+     ],
+     [
+      "Spirit Recovery",
+      2
+     ]
+    ],
+    "key": [
+     "Arcane Surge",
+     "Element Resonance",
+     "Mana Focus",
+     "Element Expert"
+    ],
+    "gnote": "With GLUTTONY'S Devour (Scarecrow, long fights) add Blood Pact and Weapon Recharge.",
+    "why": "WIND GOD's secondary affix fires the secondary skill every 0.2s while in Tornado form.",
+    "pri": "Sheet tiers: 1 Bolt from the blue, Fulminous Zap; 2 Lightning Governor, Heart of Battle, Lightning from void; 3 Thunder Turbo, Voltage Surge, Magical Supply.",
+    "bless": [
+     "Jade Slot Expansion",
+     "On the sheet; the gold jades carry this build."
+    ]
+   },
+   "ascnote": "The sheet writes the first one as 电磁雷引; read as Bolt from the blue (电激雷引). \"Element boost\" scroll read as Lightning Enthusiast (guess).",
+   "id": "ll-thunder-tiger",
+   "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "xz",
+   "n": "Rubber-band Soul Strike",
+   "m": "Weapon",
+   "r": "draft",
+   "src": "Bilibili",
+   "vid": "BV1ym8Y65E87",
+   "pw": [
+    "A",
+    "1 trillion on the Scarecrow; 12.6 billion per second; 400 billion before Endless"
+   ],
+   "unv": true,
+   "only": 8,
+   "core": 1,
+   "asc": [
+    "Wombo Combo",
+    "Raging Waves",
+    "Critical Cudgel",
+    "Turn into Reality",
+    "Unstoppable Phantom",
+    "Smash into Dust"
+   ],
+   "wpn": [
+    "Dragon Breath or Tempest + Tiger Cannon (early, twin)",
+    "Phoenix Roar + Lightning Ksana (late)"
+   ],
+   "scr": [
+    "Double Exhilaration",
+    "Penetration Bullet",
+    "Merciless Combo",
+    "Elemental Magazine (enhanced)",
+    "Enhancement Lover",
+    "Concurrent Cooldown",
+    "Bloody Ammo",
+    "Sabotaged Magazine"
+   ],
+   "bls": [
+    "Ultimate Gambler (start)",
+    "Thunder & Glory (must)",
+    "Endless Assault"
+   ],
+   "t": "Auto Soul Strike off the orb. Shrink the explosion radius to 0.8m (Concurrent Cooldown, Bloody Ammo, Sabotaged Magazine) so every blast lands on one target. Do not open with Primordial Unity. Endless Assault is also on the sheet.",
+   "s8": {
+    "alt": null,
+    "ev": "I",
+    "past": [],
+    "pend": "POLE MONARCH Orb",
+    "type": "weapon",
+    "pick": [
+     0,
+     3,
+     2
+    ],
+    "gems": [
+     [
+      "Spirit Charge",
+      1
+     ],
+     [
+      "Energy Flow",
+      1
+     ],
+     [
+      "Fire Conversion",
+      1
+     ],
+     [
+      "Drain Magic",
+      1
+     ],
+     [
+      "Energy Storage",
+      3
+     ],
+     [
+      "Energy Recovery",
+      1
+     ],
+     [
+      "Mana Recovery",
+      1
+     ],
+     [
+      "Level Infusion",
+      3
+     ]
+    ],
+    "extra": [
+     [
+      "CritX",
+      2
+     ],
+     [
+      "Arcane Surge",
+      1
+     ]
+    ],
+    "key": [
+     "Spirit Charge",
+     "Energy Flow",
+     "Fire Conversion"
+    ],
+    "gnote": "Spirit Charge, Energy Flow and Fire Conversion gold.",
+    "why": "POLE MONARCH stores the explosion damage and releases it as true damage; a co-developer of the build comments that Wombo Combo level 3 is about 5x level 2.",
+    "pri": "Wombo Combo to level 3 first. Pendant affixes guessed (weapon, extra orb, fire twice).",
+    "bless": [
+     "Jade Slot Expansion",
+     "On the sheet."
+    ]
+   },
+   "ascnote": "Only Wombo Combo is on the sheet; the rest are guessed from our Sniper Soul Strike build.",
+   "id": "xz-rubber-band-soul-strike",
+   "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "nona",
+   "n": "Star Ring Crit",
+   "m": "Weapon",
+   "r": "draft",
+   "src": "Bilibili",
+   "vid": "BV1fdjA6JEt9",
+   "pw": [
+    "A",
+    "1 trillion in random matchmaking"
+   ],
+   "unv": true,
+   "only": 8,
+   "core": 1,
+   "asc": [
+    "Eagle Eye",
+    "Energy Overload",
+    "Lucky Break",
+    "Charged Magazine",
+    "Battle Pace"
+   ],
+   "wpn": [
+    "Viper Sight or Star Ring (early)",
+    "Expanded Star Ring or Expanded Big Hippo (late)"
+   ],
+   "scr": [
+    "Deadly Counter",
+    "Fish or Bear Paw",
+    "Elemental Magazine (enhanced)",
+    "Against the Flow",
+    "Skateboarder",
+    "Genesis"
+   ],
+   "bls": [
+    "First Strike (must)",
+    "Counterviolence",
+    "Field Proficiency"
+   ],
+   "t": "Star Ring weapon build on POLE MONARCH Orb.",
+   "s8": {
+    "alt": null,
+    "ev": "I",
+    "past": [],
+    "pend": "POLE MONARCH Orb",
+    "type": "weapon",
+    "pick": [
+     0,
+     3,
+     2
+    ],
+    "gems": [
+     [
+      "Lucky Shot",
+      3
+     ],
+     [
+      "Energy Storage",
+      3
+     ],
+     [
+      "Fire Conversion",
+      1
+     ],
+     [
+      "Damage Boost",
+      1
+     ],
+     [
+      "Drain Shot",
+      1
+     ],
+     [
+      "Energy Recovery",
+      1
+     ],
+     [
+      "Rapidfire Upgrade",
+      1
+     ],
+     [
+      "Soul Weapon Critical",
+      1
+     ]
+    ],
+    "extra": [
+     [
+      "Rapidfire Upgrade",
+      2
+     ],
+     [
+      "CritX",
+      1
+     ]
+    ],
+    "key": [
+     "Lucky Shot",
+     "Fire Conversion"
+    ],
+    "gnote": "",
+    "why": "POLE MONARCH stores crit and Lucky Shot damage and releases it as true damage.",
+    "pri": "Pendant affixes guessed (weapon, extra orb, fire twice).",
+    "bless": [
+     "Jade Slot Expansion",
+     "Your damage comes from your weapon, so 3 more jades are worth more."
+    ]
+   },
+   "ascnote": "Guessed: the sheet shows no ascensions, so these are from our Pistol Crit build.",
+   "id": "nona-star-ring-crit",
+   "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "qs",
+   "n": "Tornado Slam",
+   "m": "Primary skill",
+   "r": "draft",
+   "src": "Bilibili",
+   "vid": "BV1dVTr6FEE7",
+   "pw": [
+    "A",
+    "on par with door-panel Momo; \"this season's strongest skill build\""
+   ],
+   "unv": true,
+   "only": 8,
+   "core": 4,
+   "asc": [
+    "Mighty Stream",
+    "Unfathomable Ocean",
+    "Unbearable Hurtle",
+    "Irrepressible Surge",
+    "Wave Rider",
+    "Gradual Progression",
+    "Tidal Rhythm"
+   ],
+   "wpn": [
+    "Starfly + Aura of Venom"
+   ],
+   "scr": [],
+   "bls": [
+    "Overwhelming Abyss (must)",
+    "Field Proficiency",
+    "Copycat"
+   ],
+   "t": "Dash through enemies in Tornado form. Cast the primary skill, then the pendant, then dash. Later blessings on the sheet: Power of the Ocean, Jade Inlay Master, Painkiller.",
+   "s8": {
+    "alt": null,
+    "ev": "I",
+    "past": [],
+    "pend": "WIND GOD Tornado",
+    "type": "prim",
+    "pick": [
+     2,
+     4,
+     0
+    ],
+    "gems": [
+     [
+      "Fire Conversion",
+      1
+     ],
+     [
+      "Focus Regeneration",
+      1
+     ],
+     [
+      "Mana Charge",
+      1
+     ],
+     [
+      "Swiftstep",
+      3
+     ],
+     [
+      "Mana Recovery",
+      1
+     ],
+     [
+      "Energy Storage",
+      3
+     ],
+     [
+      "Energy Flow",
+      1
+     ],
+     [
+      "Drain Shot",
+      1
+     ]
+    ],
+    "extra": [
+     [
+      "Mana Focus",
+      1
+     ],
+     [
+      "Soul Power Boost",
+      1
+     ],
+     [
+      "Mana Infusion",
+      1
+     ]
+    ],
+    "key": [
+     "Fire Conversion",
+     "Focus Regeneration",
+     "Mana Charge"
+    ],
+    "gnote": "Swiftstep speeds the dash. The sheet's \"魔法增幅\" is read as Soul Power Boost (guess). The creator says Energy Storage can replace Mana Infusion.",
+    "why": "WIND GOD's pendant affix makes each dash deal 600% of the pendant skill's damage along its path.",
+    "pri": "Affix 1 is the dash affix; the creator's comment swaps picks 2 and 3, which is the order shown. Picks 2 and 3 are our guess.",
+    "bless": [
+     "Jade Slot Expansion",
+     "On the sheet."
+    ]
+   },
+   "id": "qs-tornado-slam",
+   "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "cj",
+   "n": "Lu Wu Gunner",
+   "m": "Weapon",
+   "r": "draft",
+   "src": "Bilibili",
+   "vid": "BV1DDMt6nEHd",
+   "pw": [
+    "B+",
+    "one-shots all the way through"
+   ],
+   "unv": true,
+   "only": 8,
+   "core": 2,
+   "asc": [
+    "Profound Shadow",
+    "Versatile Fighter",
+    "Eternal Cloud",
+    "Vigour Stride",
+    "Spirit Flow",
+    "Vigour Burn",
+    "Celestial Embodiment"
+   ],
+   "wpn": [
+    "Demonlore or Wild Hunt + a 160-round off-hand twin (early)",
+    "Demonlore + Scalpel, or a lightning Wild Hunt (late)"
+   ],
+   "scr": [
+    "Deadly Counter",
+    "Bloody Ammo",
+    "Fire Enthusiast",
+    "Merciless Combo",
+    "Fish or Bear Paw",
+    "Penetration Bullet",
+    "Elemental Magazine (enhanced)",
+    "Hawkeye Sight",
+    "Reasonable Exclusive (enhanced, guess)",
+    "Against the Flow",
+    "Terminal Lucidity (guess)"
+   ],
+   "bls": [
+    "Vigour Immolation (must)",
+    "First Strike",
+    "Counterviolence"
+   ],
+   "t": "\"No skill, only numbers\" weapon build on LU WU Shield. Put Level Infusion in on stage 1.",
+   "s8": {
+    "alt": "POLE MONARCH Orb",
+    "ev": "I",
+    "past": [],
+    "pend": "LU WU Shield",
+    "type": "weapon",
+    "pick": [
+     0,
+     3,
+     4
+    ],
+    "gems": [
+     [
+      "CritX",
+      3
+     ],
+     [
+      "Energy Storage",
+      3
+     ],
+     [
+      "Energy Flow",
+      1
+     ],
+     [
+      "Drain Shot",
+      1
+     ],
+     [
+      "Fire Conversion",
+      1
+     ],
+     [
+      "Auto Cast",
+      1
+     ],
+     [
+      "Lucky Shot",
+      1
+     ],
+     [
+      "Rapidfire Upgrade",
+      1
+     ]
+    ],
+    "extra": [
+     [
+      "Soul Weapon Critical",
+      1
+     ],
+     [
+      "Lucky Shot",
+      2
+     ]
+    ],
+    "key": [
+     "Energy Flow",
+     "Drain Shot",
+     "Fire Conversion"
+    ],
+    "gnote": "Level Infusion on stage 1, then swap it out.",
+    "why": "LU WU turns excess Shield into auto-tracking shots at 80% weapon damage and gives +40% final damage at full Shield.",
+    "pri": "Pendant affixes guessed (weapon, full-Shield damage, Energy on Shield loss).",
+    "bless": [
+     "Jade Slot Expansion",
+     "Your damage comes from your weapon, so 3 more jades are worth more."
+    ]
+   },
+   "ascnote": "Unclear scroll names: 合理变招 read as Reasonable Exclusive (enhanced lets you move a level between ascensions); 清醒 read as Terminal Lucidity.",
+   "id": "cj-lu-wu-gunner",
+   "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "li",
+   "n": "Lu Wu Weapon",
+   "m": "Weapon",
+   "r": "draft",
+   "src": "Bilibili",
+   "vid": "BV1nUgz6uEcF",
+   "pw": [
+    "B",
+    "570k Shield"
+   ],
+   "unv": true,
+   "only": 8,
+   "core": 1,
+   "asc": [
+    "Burning Bullet",
+    "Furious Flame",
+    "Flame Forged",
+    "Molten Meteor",
+    "Flare Calling 2"
+   ],
+   "wpn": [
+    "Demonlore + a 160-round off-hand twin (early)",
+    "Demonlore + Scalpel (late)"
+   ],
+   "scr": [
+    "Deadly Counter",
+    "Bloody Ammo",
+    "Fire Enthusiast",
+    "Merciless Combo",
+    "Fish or Bear Paw",
+    "Penetration Bullet",
+    "Elemental Magazine (enhanced)",
+    "Hawkeye Sight",
+    "Against the Flow"
+   ],
+   "bls": [
+    "Energy Draining (must)",
+    "First Strike",
+    "Counterviolence"
+   ],
+   "t": "Weapon build on LU WU Shield with a huge Shield pool. Aura link: Energized Defence. Flame Dance is also on the sheet.",
+   "s8": {
+    "alt": "POLE MONARCH Orb",
+    "ev": "I",
+    "past": [],
+    "pend": "LU WU Shield",
+    "type": "weapon",
+    "pick": [
+     0,
+     3,
+     4
+    ],
+    "gems": [
+     [
+      "Rapidfire Upgrade",
+      3
+     ],
+     [
+      "CritX",
+      3
+     ],
+     [
+      "Lucky Shot",
+      2
+     ],
+     [
+      "Drain Shot",
+      1
+     ],
+     [
+      "Energy Flow",
+      1
+     ],
+     [
+      "Fire Conversion",
+      1
+     ],
+     [
+      "Level Infusion",
+      1
+     ]
+    ],
+    "extra": [
+     [
+      "Energy Storage",
+      3
+     ]
+    ],
+    "key": [
+     "Drain Shot",
+     "Energy Flow",
+     "Fire Conversion"
+    ],
+    "gnote": "",
+    "why": "LU WU turns excess Shield into auto-tracking shots at 80% weapon damage; Li stacks Shield to feed it.",
+    "pri": "Pendant affixes guessed (weapon, full-Shield damage, Energy on Shield loss).",
+    "bless": [
+     "Jade Slot Expansion",
+     "Your damage comes from your weapon, so 3 more jades are worth more."
+    ]
+   },
+   "ascnote": "Guessed: the sheet shows no ascensions, so these are from our Fire Weapon build.",
+   "id": "li-lu-wu-weapon",
+   "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "momo",
+   "n": "Tempest Orb Starter",
+   "m": "Weapon",
+   "r": "draft",
+   "src": "Bilibili",
+   "vid": "BV1HMJW69EyY",
+   "pw": [
+    "B",
+    "\"100+ billion casually\" (beginner build, 25k views)"
+   ],
+   "unv": true,
+   "only": 8,
+   "core": 1,
+   "asc": [
+    "Grinding Ink",
+    "Geometry Art",
+    "Quick Sketch"
+   ],
+   "wpn": [
+    "Agile Tempest + Tiger Cannon (twin)"
+   ],
+   "scr": [],
+   "bls": [
+    "Counterviolence (must)",
+    "Overconsumption",
+    "Field Proficiency"
+   ],
+   "t": "Hold Tempest's right-click to lock onto more enemies and release at 3 stacks; the twin Tiger Cannon adds an extra explosion. Cast the pendant at full Energy.",
+   "s8": {
+    "alt": null,
+    "ev": "I",
+    "past": [],
+    "pend": "POLE MONARCH Orb",
+    "type": "weapon",
+    "pick": [
+     0,
+     3,
+     2
+    ],
+    "gems": [
+     [
+      "Power Boost",
+      3
+     ],
+     [
+      "Energy Storage",
+      3
+     ],
+     [
+      "CritX",
+      2
+     ],
+     [
+      "Energy Recovery",
+      1
+     ],
+     [
+      "Energy Flow",
+      1
+     ],
+     [
+      "Drain Shot",
+      1
+     ],
+     [
+      "Lucky Charge",
+      1
+     ]
+    ],
+    "extra": [
+     [
+      "Lucky Shot",
+      3
+     ]
+    ],
+    "key": [
+     "Power Boost",
+     "Energy Storage"
+    ],
+    "gnote": "CritX is our filler; the sheet lists only 6 jades.",
+    "why": "POLE MONARCH releases the stored Tempest damage; casting at full Energy fires the most orbs.",
+    "pri": "Pendant affixes guessed (weapon, extra orb, fire twice).",
+    "bless": [
+     "Demon Soul Surge",
+     "On the sheet."
+    ]
+   },
+   "ascnote": "Guessed: the sheet shows no ascensions, so these are from our Tempest Momo build.",
+   "id": "momo-tempest-orb-starter",
+   "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "zx",
+   "n": "Auto Cards Orb",
+   "m": "Secondary skill",
+   "r": "draft",
+   "src": "Bilibili",
+   "vid": "BV1wxHd6JEBb",
+   "pw": [
+    "B",
+    "no damage number given"
+   ],
+   "unv": true,
+   "only": 8,
+   "core": 2,
+   "asc": [
+    "Card Storm",
+    "Perfect Deck",
+    "Under Control",
+    "Lucky Day",
+    "Mirror Hand",
+    "Bet It All"
+   ],
+   "wpn": [
+    "Any crit weapon"
+   ],
+   "scr": [],
+   "bls": [
+    "Skill Freak",
+    "Explosive Hand",
+    "Armed Caster"
+   ],
+   "t": "Orb hits deal cards automatically through the secondary affix. Energy and element jades should be gold.",
+   "s8": {
+    "alt": "WIND GOD Tornado",
+    "ev": "I",
+    "past": [],
+    "pend": "POLE MONARCH Orb",
+    "type": "sec",
+    "pick": [
+     1,
+     3,
+     2
+    ],
+    "gems": [
+     [
+      "CritX",
+      3
+     ],
+     [
+      "Energy Storage",
+      3
+     ],
+     [
+      "Fire Conversion",
+      1
+     ],
+     [
+      "Level Infusion",
+      1
+     ],
+     [
+      "Lucky Shot",
+      1
+     ],
+     [
+      "Rapidfire Upgrade",
+      1
+     ],
+     [
+      "Spirit Charge",
+      1
+     ],
+     [
+      "Energy Flow",
+      1
+     ]
+    ],
+    "extra": [
+     [
+      "Energy Recovery",
+      1
+     ],
+     [
+      "Spirit Recovery",
+      2
+     ]
+    ],
+    "key": [
+     "Fire Conversion",
+     "Spirit Charge",
+     "Energy Flow"
+    ],
+    "gnote": "Rapidfire Upgrade is optional.",
+    "why": "POLE MONARCH's secondary affix casts the cards from every orb hit.",
+    "pri": "Pendant affixes guessed from the sword Tao sheets (secondary trigger, extra orb, fire twice).",
+    "bless": [
+     "Jade Slot Expansion",
+     "Your damage comes from your secondary skill, so 3 more jades are worth more."
+    ]
+   },
+   "ascnote": "Guessed: the description lists jades only, so ascensions and blessings are from our Twisted Fate (Cards) build.",
+   "id": "zx-auto-cards-orb",
+   "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "yoyo",
+   "n": "Lucky Dragon Farm",
+   "m": "Season skill",
+   "r": "draft",
+   "src": "Bilibili",
+   "vid": "BV15S1Gz4Ekr",
+   "pw": [
+    "B",
+    "farming build (Copper and Lucky Points)"
+   ],
+   "unv": true,
+   "only": 8,
+   "core": 0,
+   "asc": [
+    "Mana Convert",
+    "New Dawn",
+    "Energy Recall",
+    "Deep Corrosion",
+    "Thornfield",
+    "Forest Domain"
+   ],
+   "wpn": [
+    "Any Corrosion weapon"
+   ],
+   "scr": [],
+   "bls": [
+    "Corrosive Wither",
+    "Spiritual Domain",
+    "Painkiller"
+   ],
+   "t": "Start with the Overdraft Soul Seal and Mana Recovery to stack the blessing to 250 quickly. Gold Corrosion Conversion and Element Resonance are required.",
+   "s8": {
+    "alt": null,
+    "ev": "I",
+    "past": [],
+    "pend": "Lucky Dragon Qian",
+    "type": "pend",
+    "pick": [
+     1,
+     2,
+     3
+    ],
+    "gems": [
+     [
+      "Energy Storage",
+      3
+     ],
+     [
+      "Power Boost",
+      3
+     ],
+     [
+      "Corrosion Conversion",
+      1
+     ],
+     [
+      "Element Resonance",
+      1
+     ],
+     [
+      "Mana Recovery",
+      1
+     ],
+     [
+      "Energy Flow",
+      1
+     ],
+     [
+      "Energy Recovery",
+      1
+     ],
+     [
+      "Elemental Effect",
+      1
+     ]
+    ],
+    "extra": [
+     [
+      "Elemental Effect",
+      2
+     ],
+     [
+      "Lucky Charge",
+      1
+     ]
+    ],
+    "key": [
+     "Corrosion Conversion",
+     "Element Resonance"
+    ],
+    "gnote": "Energy Flow and Energy Recovery are the jades the official Lucky Dragon guide recommends.",
+    "why": "Lucky Dragon Qian turns Lucky Points into extra Dragon Qians and spells, and Copper Bombs make enemies take +50% damage.",
+    "pri": "Pendant affixes guessed (spells, Copper drops, +50% damage taken).",
+    "bless": [
+     "Demon Soul Surge",
+     "Your pendant skill is the damage, and every jade you inlay adds to it."
+    ]
+   },
+   "ascnote": "Guessed: the video gives the opener only, so ascensions and blessings are from our Corrosion Staff draft.",
+   "id": "yoyo-lucky-dragon-farm",
+   "chk": "Season 8, Dec 2026"
   }
  ],
  "scrolls": [
@@ -10520,6 +11822,27 @@
   "variablescrolls": "Every occult scroll can be reset one more time. Obtain 1 extra time to reset scrolls when acquiring 1 ascension. There is a 50% chance to upgrade scrolls to enhanced scrolls when resetting.",
   "steadyprofit": "You can purchase 2 Enhanced Occult Scrolls from Phantom Peddler. Merch in Phantom Peddler can be refreshed once.",
   "cripplingtorment": "+1 Enemy's \"\"Weak Spots\"\" capacity, -50% \"\"Weak Spots\"\" generation interval, -60% Unbalanced chance. Hitting a “Weak Spot” causes other “Weak Spots” to take 50% DMG",
+  "empathywithsword": "When dealing DMG to an enemy, there's a 10% chance to summon a flying sword with an additional 100% skill DMG to hit the same enemy (Max level.)",
+  "elementalmagazine": "Deals an additional 50% DMG when Weapon DMG causes an elemental effect/Crit Hit/Lucky Shot. (Enhanced.)",
+  "lightningfromvoid": "Every Crit has a chance to trigger [Chain Lightning] (Higher CritX increases the chance, only one trigger per second.).",
+  "voltagesurge": "Crit Hit will make the enemy take +40% total Crit DMG for 5s. (Max level.)",
+  "dualedge": "Gain +1% DMG dealt and -0.2% DMG Resistance for each enemy you defeat.",
+  "lightningenthusiast": "Whenever you inflict the Shock effect to enemies also inflict Shock on yourself (DMG taken +10%). When you are in Shock, +75% Lightning DMG.",
+  "wombocombo": "Every 3 hits of Essence Chain will trigger a Soul Strike with 3 [Cudgel] hits. (Max level.)",
+  "enhancementlover": "Unlimited enhancement for each craftsman, after the 3rd enhancement, +130 copper cost every time, free from the effect of [Craftsman's Inheritor] (cannot be discarded)",
+  "concurrentcooldown": "-10% magazine ammo per second and gains a stack after reloading. Each stack ＋10% weapon damage (up to 100%). Stops consuming when the magazine is ≤50% or has 1 round left. Stacks reset after reloading.",
+  "sabotagedmagazine": "Magazine capacity -20%.",
+  "firststrike": "+5% Weapon DMG for every remaining ammo in the magazine.",
+  "irrepressiblesurge": "Gain 2 temporary Dash charges while defeat enemies during shielding. If an enemy is defeated within 1.2s after retracting the Aspis, Tidal Aspis enters a no-cooldown state for 2s.",
+  "copycat": "Upon killing (or assisting on kill) an enhanced monster, you obtain their enhanced effects, which lasts for some time. Different enhanced effects will be applied at the same time while the same effect can be stacked, up to 3 stacks.",
+  "profoundshadow": "+60% Lucky Shot Chance when shooting [Shadowbind]. +40% per 1s [Shadowbind] lasts (max +80%) (Max level.)",
+  "versatilefighter": "+60% RoF for 3s when hitting enemies on high ground (not stackable) -45% damage taken from non-high-ground enemies (Max level.)",
+  "eternalcloud": "+1 Vigour recovery per second; recovery effect +100/200% after generating 40/200 [Shadowbind]",
+  "vigourstride": "+60 Max Vigour. +30% Movement Speed when Vigour ≤60, effect persists for 6s after Vigour >60",
+  "spiritflow": "Gain 20 Vigour per 50% Magazine Ammo hit on enemies, triggers at most once every 3s. Consecutive hits grant +1 extra Vigour (Max level.)",
+  "vigourburn": "+24% all DMG every 10 Vigour Cost, lasts 10s (Max level.)",
+  "celestialembodiment": "[Shadowbind] duration and size +60%. Enemies affected deal -60% DMG (Max level.)",
+  "terminallucidity": "Reset the cooldown of all skills when lose over 20% Total Max HP in a single hit (CD: 2s)",
   "cavalry": "3-round burst. Third shot auto-crits on hit.",
   "rainbowarch": "Charge Shot. The longer you charge the weapon, the higher DMG the shot will be.",
   "dragonchaser": "Launch a mark and shots home in on the mark.",
@@ -10663,6 +11986,81 @@
   "verdantheart": "+2% skill DMG per [Leaf Spirit] or seed on field (Hero talent.)",
   "corrosionaffinity": "+50% chance to inflict Corrosive abnormal status (Hero talent.)"
  },
+ "wnames": [
+  "Radioactive Gauntlet",
+  "Thunderclap Gloves",
+  "Crimson Firescale",
+  "Scorching Rounds",
+  "Deafening Mortar",
+  "Poisonous Ghost",
+  "Lightning Blast",
+  "Lightning Ksana",
+  "Concealed Ammo",
+  "Frenzied Shark",
+  "Double Caliber",
+  "Armillary Sash",
+  "Piercing Flame",
+  "Flowing Light",
+  "Star Devourer",
+  "Thunder Storm",
+  "Aura of Venom",
+  "Dragon Breath",
+  "Angelic Aura",
+  "Bloody Drill",
+  "Phoenix Roar",
+  "Rainbow Arch",
+  "Dragonchaser",
+  "Cloud Weaver",
+  "Storm Chaser",
+  "Laser Gloves",
+  "Tiger Cannon",
+  "Drift Shard",
+  "Crane Chant",
+  "Viper Sight",
+  "Jet Octopus",
+  "Fire Dragon",
+  "Strike Wing",
+  "Bone Dragon",
+  "Woodpecker",
+  "Golden Bow",
+  "Fire Tower",
+  "Glimmering",
+  "Cloud Edge",
+  "Wild Hunt",
+  "Demonlore",
+  "Clawspray",
+  "Icy Spear",
+  "Arc Light",
+  "Star Ring",
+  "Dual Fang",
+  "Wheel Saw",
+  "Big Hippo",
+  "Porcupine",
+  "Wolf Gaze",
+  "Shrieker",
+  "Purgator",
+  "Illusion",
+  "Revealer",
+  "Talisman",
+  "Justice",
+  "Scalpel",
+  "Cavalry",
+  "Tracker",
+  "Rainbow",
+  "Jackpot",
+  "Foundry",
+  "Goshawk",
+  "Tempest",
+  "Hexagon",
+  "Starfly",
+  "Sunder",
+  "Sting",
+  "Brick",
+  "Pupil",
+  "Argus",
+  "Prism",
+  "Hell"
+ ],
  "talents": {
   "cp": [
    [
@@ -10972,80 +12370,5 @@
     "+50% chance to inflict Corrosive abnormal status"
    ]
   ]
- },
- "wnames": [
-  "Radioactive Gauntlet",
-  "Thunderclap Gloves",
-  "Crimson Firescale",
-  "Scorching Rounds",
-  "Deafening Mortar",
-  "Lightning Blast",
-  "Poisonous Ghost",
-  "Lightning Ksana",
-  "Frenzied Shark",
-  "Armillary Sash",
-  "Concealed Ammo",
-  "Piercing Flame",
-  "Double Caliber",
-  "Thunder Storm",
-  "Star Devourer",
-  "Aura of Venom",
-  "Flowing Light",
-  "Dragon Breath",
-  "Dragonchaser",
-  "Laser Gloves",
-  "Angelic Aura",
-  "Phoenix Roar",
-  "Storm Chaser",
-  "Bloody Drill",
-  "Cloud Weaver",
-  "Rainbow Arch",
-  "Tiger Cannon",
-  "Fire Dragon",
-  "Strike Wing",
-  "Jet Octopus",
-  "Crane Chant",
-  "Viper Sight",
-  "Drift Shard",
-  "Bone Dragon",
-  "Golden Bow",
-  "Woodpecker",
-  "Cloud Edge",
-  "Glimmering",
-  "Fire Tower",
-  "Arc Light",
-  "Big Hippo",
-  "Star Ring",
-  "Wild Hunt",
-  "Porcupine",
-  "Dual Fang",
-  "Wolf Gaze",
-  "Clawspray",
-  "Demonlore",
-  "Wheel Saw",
-  "Icy Spear",
-  "Revealer",
-  "Purgator",
-  "Illusion",
-  "Shrieker",
-  "Talisman",
-  "Scalpel",
-  "Tracker",
-  "Jackpot",
-  "Tempest",
-  "Justice",
-  "Foundry",
-  "Cavalry",
-  "Hexagon",
-  "Rainbow",
-  "Goshawk",
-  "Starfly",
-  "Sunder",
-  "Prism",
-  "Argus",
-  "Brick",
-  "Sting",
-  "Pupil",
-  "Hell"
- ]
+ }
 }

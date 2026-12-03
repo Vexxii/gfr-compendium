@@ -203,7 +203,7 @@ const JCOL={'Weapon':'#ff6a3d','Primary skill':'#e35ae3','Secondary skill':'#3fd
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const RC={broken:'var(--leg)',strong:'var(--rare)',ok:'var(--norm)',draft:'var(--draft)'};
 const RL={broken:'Broken',strong:'Strong',ok:'Solid',draft:'Draft'};
-const ORD={broken:0,strong:1,ok:2,draft:3};
+const ORD={broken:0,strong:1,ok:2,draft:3};const PWO={S:0,'S/A':1,A:2,'B+':3,B:4,C:5},pwo=b=>b.pw?PWO[b.pw[0]]??6:7;
 const st={hero:null,m:'All',r:'All',q:'',season:'Season 8'};
 const inS=b=>!b.only||('Season '+b.only)===st.season;
 const heroOn=h=>h.dlc!=='Lunar Melody'||st.season==='Season 9';
@@ -230,7 +230,7 @@ let D;
 const seg=(id,opts,key)=>{const el=document.getElementById(id);el.innerHTML=opts.map(o=>`<button type="button" data-v="${esc(o)}" aria-pressed="${st[key]===o}">${esc(o==='All'&&key==='m'?'Any type':o==='All'&&key==='r'?'Any rating':o==='All'&&key==='p'?'Any pendant':o)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;st[key]=b.dataset.v;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()}};
 function roster(){
   const el=document.getElementById('roster');
-  el.innerHTML=D.heroes.filter(heroOn).map(h=>{const bs=D.builds.filter(b=>b.h===h.id&&inS(b)).sort((a,b)=>ORD[a.r]-ORD[b.r]);
+  el.innerHTML=D.heroes.filter(heroOn).map(h=>{const bs=D.builds.filter(b=>b.h===h.id&&inS(b)).sort((a,b)=>ORD[a.r]-ORD[b.r]||pwo(a)-pwo(b));
     return `<button class="hero" type="button" data-h="${h.id}" aria-pressed="${st.hero===h.id}"><span class="hp"><img src="icons/hero_${esc(h.id)}.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><b>${esc(h.name)}</b></span><small>${esc(h.p)} · ${esc(h.s)}</small><span class="stat">HP ${esc(h.hp)} · ${esc(h.def)} · Speed ${h.spd}</span><span class="pips">${bs.map(b=>`<i class="${b.r==='broken'?'leg':''}" style="--c:${RC[b.r]}" title="${esc(b.n)}"></i>`).join('')}</span><small>${esc(h.dlc==='Base'?'Base game':h.dlc+' DLC')}</small></button>`}).join('');
   el.onclick=e=>{const b=e.target.closest('.hero');if(!b)return;st.hero=st.hero===b.dataset.h?null:b.dataset.h;el.querySelectorAll('.hero').forEach(x=>x.setAttribute('aria-pressed',x.dataset.h===st.hero));render();if(st.hero){const g=document.getElementById('grid');g.style.scrollMarginTop=(document.querySelector('.bar').offsetHeight+16)+'px';g.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}};
 }
@@ -248,20 +248,21 @@ function render(){
   roster();
   const H=Object.fromEntries(D.heroes.map(h=>[h.id,h]));
   const q=st.q.toLowerCase();
-  const list=D.builds.filter(b=>inS(b)&&(!st.hero||b.h===st.hero)&&(st.m==='All'||b.m===st.m)&&(st.r==='All'||RL[b.r]===st.r)&&(!q||JSON.stringify(b).toLowerCase().includes(q)||H[b.h].name.toLowerCase().includes(q))).sort((a,b)=>ORD[a.r]-ORD[b.r]);
+  const list=D.builds.filter(b=>inS(b)&&(!st.hero||b.h===st.hero)&&(st.m==='All'||b.m===st.m)&&(st.r==='All'||RL[b.r]===st.r)&&(!q||JSON.stringify(b).toLowerCase().includes(q)||H[b.h].name.toLowerCase().includes(q))).sort((a,b)=>ORD[a.r]-ORD[b.r]||pwo(a)-pwo(b));
   document.getElementById('count').textContent=`${list.length} of ${D.builds.filter(inS).length} ${st.season} builds`+(st.hero?` · ${H[st.hero].name}`:'');
   const g=document.getElementById('grid');
   const fk=[st.hero,st.m,st.r,st.q,st.season].join('|');if(fk!==st.fk){st.fk=fk;st.all=false}
   if(st.jump!=null&&list.indexOf(D.builds[st.jump])>=9)st.all=true;
   const shown=st.all?list:list.slice(0,9),moreBtn=list.length>9?`<button type="button" class="seemore" id="seemore">${st.all?'Show fewer ▴':`See all ${list.length} builds ▾`}</button>`:'';
   g.innerHTML=list.length?shown.map(b=>{const id=D.builds.indexOf(b),o=open.has(id),s8=b.s8,pic=[...(b.asc||[]),...(b.bls||[])].filter(iurl);
-  return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span><span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.src?`<span class="tag" style="--c:var(--norm)">${esc(b.src)}</span>`:''}${b.unv&&st.season==='Season 8'?'<span class="tag" style="--c:var(--mute)">Untested</span>':''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
+  return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span><span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.pw?`<span class="tag" style="--c:var(--rare)" title="Estimated from the creator's claim: ${esc(b.pw[1])}">Power ${esc(b.pw[0])}</span>`:''}${b.src?`<span class="tag" style="--c:var(--norm)">${esc(b.src)}</span>`:''}${b.unv&&st.season==='Season 8'?'<span class="tag" style="--c:var(--mute)">Untested</span>':''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
   <div class="strip" title="Ascensions and blessings">${pic.map(n=>ico(n)).join('')}</div>
   <div class="det">
    <div><h4>Ascensions, in pick order</h4>${b.asc&&b.asc.length?chips(b.asc,b.core,1)+(b.ascnote?`<p class="note" style="margin-top:8px">${esc(b.ascnote)}</p>`:'')+(b.core?`<p class="note" style="margin-top:8px">Gold outline = core: take ${b.core>1?'these':'this'} the moment ${b.core>1?'they show':'it shows'} up. The rest are in the wiki's suggested order.</p>`:'<p class="note" style="margin-top:8px">Not ranked yet: the source gives no priority.</p>'):'<p class="note">None listed.</p>'}</div>
    <div><h4>Blessings (R10)</h4>${(()=>{const all=b.bls||[],must=all.filter(n=>/\b(must|reinc)\b/i.test(note(n))),rest=all.filter(n=>!must.includes(n)),sb=st.season==='Season 8'&&s8&&s8.bless;if(!all.length&&!sb)return '<p class="note">None listed.</p>';const sbChip=sb?`<div class="chip"${tip(sb[0])}>${ico(sb[0])}<span>${esc(sb[0])}</span><em>S8</em></div>`:'';return `<div class="chips">${chipList(must,must.length)}${sbChip}${chipList(rest,0)}</div>`+(sb?`<p class="note" style="margin-top:8px">${esc(sb[1])} ${must.length?`Take ${must.length>1?'the must blessings':esc(clean(must[0]))} first; the season blessing replaces the weakest of the rest.`:'If it shows up, take it over the weakest of the others.'}</p>`:'')})()}
     <h4 style="margin-top:14px">Weapons</h4><p>${(b.wpn||[]).length?b.wpn.map(wtip).join(', '):'Any'}</p>
     <h4 style="margin-top:14px">Scrolls</h4><p>${(b.scr||[]).length?b.scr.map(n=>dsc(n)?`<span class="tipt"${tip(n)} tabindex="0">${esc(n)}</span>`:esc(n)).join(', '):'Any'}</p></div>
+   ${b.vid?`<div class="tal"><h4>Source</h4><p><a href="https://www.bilibili.com/video/${esc(b.vid)}" target="_blank" rel="noopener">Bilibili build sheet (${esc(b.vid)})</a>. Creator's claim: ${esc(b.pw[1])}. Power ${esc(b.pw[0])} is our estimate from that claim; untested.</p></div>`:''}
    ${seasonBlock(b)}
    ${(D.talents&&D.talents[b.h])?`<div class="tal"><h4>Hero talents (talent tree)</h4><p>${D.talents[b.h].map(x=>`<span class="tipt" data-tip="${esc(x[1])}" data-tn="${esc(x[0])}" tabindex="0">${esc(x[0])}</span>`).join(', ')}</p></div>`:''}
    <div class="acts"><span class="note" style="border:0;padding:0">Last checked: ${esc(b.chk||'not yet')}</span><button type="button" class="act" data-link="${esc(b.id)}">Copy link</button><a class="act" href="${esc(issueUrl(b))}" target="_blank" rel="noopener">Suggest a fix</a></div>
