@@ -37,6 +37,22 @@ for b in d['builds']:
     b.pop('mode', None); b.pop('mnote', None)
     if b['n'] in MODE:
         b['mode'], b['mnote'] = MODE[b['n']]
+# Season blessing by mode (Eotidiss's Season 8 guide): Jade Slot Expansion's 3 extra slots stay locked until every other
+# slot is open (act 3-4), so it only pays off in long Endless runs. Jade Inlay Master reaches legendary jade packs by act 2.
+JIM = ['Jade Inlay Master', "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; "
+       "Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."]
+for b in d['builds']:
+    s = b.get('s8') or {}
+    bl = s.get('bless')
+    if not bl or bl[0] != 'Jade Slot Expansion':
+        continue
+    if b.get('mode') == 'Endless':
+        bl[1] = 'It pays off in long Endless runs, once every other slot is open.'
+    elif bl[1].startswith('On the sheet'):
+        bl[1] += ' For a normal R10 run, Jade Inlay Master is the better opener.'
+    else:
+        s['bless'] = list(JIM)
 json.dump(d, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 import collections
+print(collections.Counter(b['s8']['bless'][0] for b in d['builds'] if b.get('s8') and b['s8'].get('bless')))
 print(collections.Counter(b.get('mode', 'Both') for b in d['builds']))

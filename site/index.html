@@ -83,7 +83,7 @@ a{color:var(--rare)}
 .strip{display:flex;flex-wrap:wrap;gap:4px}
 #tip{position:fixed;z-index:50;max-width:min(360px,calc(100vw - 24px));padding:10px 12px;border-radius:8px;background:var(--panel);color:var(--ink);border:1px solid var(--line);box-shadow:0 6px 24px rgb(0 0 0/.25);font-size:14px;line-height:1.45;pointer-events:none;display:none}
 #tip b{display:block;font-size:15px;margin-bottom:2px}
-.tipt{text-decoration:underline dotted;text-underline-offset:3px;cursor:help}
+.tipt{text-decoration:underline dotted;text-underline-offset:3px;cursor:help}.sico{width:20px;height:20px;border-radius:4px;vertical-align:-5px;margin-right:4px;background:var(--line)}
 .strip .ico{width:30px;height:30px}
 .card{cursor:pointer;transition:border-color .15s}
 .card:hover{border-color:var(--mute);border-left-color:var(--c)}
@@ -262,7 +262,7 @@ function render(){
    <div><h4>Ascensions, in pick order</h4>${b.asc&&b.asc.length?chips(b.asc,b.core,1)+(b.ascnote?`<p class="note" style="margin-top:8px">${esc(b.ascnote)}</p>`:'')+(b.core?`<p class="note" style="margin-top:8px">Gold outline = core: take ${b.core>1?'these':'this'} the moment ${b.core>1?'they show':'it shows'} up. The rest are in the wiki's suggested order.</p>`:'<p class="note" style="margin-top:8px">Not ranked yet: the source gives no priority.</p>'):'<p class="note">None listed.</p>'}</div>
    <div><h4>Blessings (R10)</h4>${(()=>{const all=b.bls||[],must=all.filter(n=>/\b(must|reinc)\b/i.test(note(n))),rest=all.filter(n=>!must.includes(n)),sb=st.season==='Season 8'&&s8&&s8.bless;if(!all.length&&!sb)return '<p class="note">None listed.</p>';const sbChip=sb?`<div class="chip"${tip(sb[0])}>${ico(sb[0])}<span>${esc(sb[0])}</span><em>S8</em></div>`:'';return `<div class="chips">${chipList(must,must.length)}${sbChip}${chipList(rest,0)}</div>`+(sb?`<p class="note" style="margin-top:8px">${esc(sb[1])} ${must.length?`Take ${must.length>1?'the must blessings':esc(clean(must[0]))} first; the season blessing replaces the weakest of the rest.`:'If it shows up, take it over the weakest of the others.'}</p>`:'')})()}
     <h4 style="margin-top:14px">Weapons</h4><p>${(b.wpn||[]).length?b.wpn.map(wtip).join(', '):'Any'}</p>
-    <h4 style="margin-top:14px">Scrolls</h4><p>${(b.scr||[]).length?b.scr.map(n=>dsc(n)?`<span class="tipt"${tip(n)} tabindex="0">${esc(n)}</span>`:esc(n)).join(', '):'Any'}</p></div>
+    <h4 style="margin-top:14px">Scrolls</h4><p>${(b.scr||[]).length?b.scr.map(n=>(iurl(n)?`<img class="sico" src="${esc(iurl(n))}" alt="" loading="lazy">`:'')+(dsc(n)?`<span class="tipt"${tip(n)} tabindex="0">${esc(n)}</span>`:esc(n))).join(', '):'Any'}</p></div>
    ${b.mode?`<div class="tal"><h4>Game mode: ${esc(b.mode)} only</h4><p>${esc(b.mnote)} Our estimate.</p></div>`:''}
    ${b.vid?`<div class="tal"><h4>Source</h4><p><a href="https://www.bilibili.com/video/${esc(b.vid)}" target="_blank" rel="noopener">Bilibili build sheet (${esc(b.vid)})</a>. Creator's claim: ${esc(b.pw[1])}. Power ${esc(b.pw[0])} is our estimate from that claim; untested.</p></div>`:''}
    ${seasonBlock(b)}

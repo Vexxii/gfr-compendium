@@ -359,8 +359,8 @@
      "Elemental Effect"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -452,8 +452,8 @@
      "Elemental Effect"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -513,10 +513,14 @@
      ],
      [
       "Element Expert",
-      2
+      1
      ],
      [
-      "Element Surge",
+      "Focus Regeneration",
+      1
+     ],
+     [
+      "Element Resonance",
       1
      ],
      [
@@ -524,7 +528,7 @@
       1
      ]
     ],
-    "gnote": "",
+    "gnote": "From the official Corrosion Orb guide: Focus Regeneration first, then Energy Flow (refunds the throw) and Element Resonance (the orb shares every element's counter effect). Save Energy and throw one big orb.",
     "extra": [
      [
       "Energy Storage",
@@ -535,13 +539,14 @@
       1
      ],
      [
-      "Element Resonance",
+      "Element Surge",
       1
      ]
     ],
     "key": [
-     "Element Surge",
-     "Power Boost"
+     "Focus Regeneration",
+     "Energy Flow",
+     "Element Resonance"
     ],
     "bless": [
      "Demon Soul Surge",
@@ -736,8 +741,8 @@
      "Elemental Effect"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -984,8 +989,8 @@
     "ev": "I",
     "pick": [
      0,
-     3,
-     5
+     6,
+     3
     ],
     "gems": [
      [
@@ -1005,7 +1010,7 @@
       1
      ],
      [
-      "Charged Shot",
+      "Ricochet Shot",
       1
      ],
      [
@@ -1017,7 +1022,7 @@
       1
      ]
     ],
-    "gnote": "Energy Storage adds lasers, and lasers add true-damage shots.",
+    "gnote": "Energy Storage adds lasers, and lasers add true-damage shots. The official GOLEM guide picks Ricochet Shot first and takes the weapon, Energy-on-kill and extra-laser affixes, in that order.",
     "extra": [
      [
       "Level Infusion",
@@ -1029,6 +1034,7 @@
      ]
     ],
     "key": [
+     "Ricochet Shot",
      "Auto Cast",
      "Energy Storage"
     ],
@@ -1218,8 +1224,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 2,
@@ -1690,8 +1696,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -1787,8 +1793,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 2,
@@ -1805,7 +1811,10 @@
     "Storm Blast",
     "Voltaic Aegis",
     "Thunder Turbo",
-    "Bolt From the Blue"
+    "Bolt From the Blue",
+    "Super Charge",
+    "Lightning from Void",
+    "Lightning Governor"
    ],
    "wpn": [
     "Bloody Drill",
@@ -1897,6 +1906,7 @@
     ]
    },
    "core": 2,
+   "ascnote": "A Lei Luo main's R10 guide calls these 7 must-haves; Super Charge with Lightning from Void is the main survival tool. It rates Voltage Surge, Fulminous Zap, Eye of the Storm and Shadow Knight low for snipers. Best sniper: Bloody Drill (bleed spreads on crit).",
    "id": "ll-powerful-weapon-sniper",
    "chk": "Season 8, Dec 2026"
   },
@@ -2085,8 +2095,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 3,
@@ -2177,8 +2187,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -2324,8 +2334,8 @@
     "ev": "I",
     "pick": [
      0,
-     3,
-     5
+     6,
+     3
     ],
     "gems": [
      [
@@ -2345,7 +2355,7 @@
       1
      ],
      [
-      "Charged Shot",
+      "Ricochet Shot",
       1
      ],
      [
@@ -2357,7 +2367,7 @@
       1
      ]
     ],
-    "gnote": "Energy Storage adds lasers, and lasers add true-damage shots.",
+    "gnote": "Energy Storage adds lasers, and lasers add true-damage shots. The official GOLEM guide picks Ricochet Shot first and takes the weapon, Energy-on-kill and extra-laser affixes, in that order.",
     "extra": [
      [
       "Level Infusion",
@@ -2369,6 +2379,7 @@
      ]
     ],
     "key": [
+     "Ricochet Shot",
      "Auto Cast",
      "Energy Storage"
     ],
@@ -2567,8 +2578,8 @@
      "Elemental Effect"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -2764,8 +2775,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 2,
@@ -2869,8 +2880,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -2981,8 +2992,8 @@
    ],
    "wpn": [],
    "scr": [
-    "Enh. Evil-Devouring Sword",
-    "Enh. Good and Evil",
+    "Evil-Devouring Sword (enhanced)",
+    "Good and Evil (enhanced)",
     "Magic Watch",
     "Terrific Crossfire",
     "Ancient Timer",
@@ -3062,7 +3073,7 @@
     ],
     "bless": [
      "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "It pays off in long Endless runs, once every other slot is open."
     ]
    },
    "core": 2,
@@ -3158,8 +3169,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -3264,8 +3275,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 2,
@@ -3356,8 +3367,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 3,
@@ -3454,8 +3465,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -3482,7 +3493,8 @@
     "Improved Clip",
     "Abnormal Speed",
     "Ostrich Rider",
-    "Corrosion Enthusiast + Snow Boots"
+    "Corrosion Enthusiast",
+    "Snow Boots"
    ],
    "bls": [
     "Libra Warrior (must)",
@@ -3696,8 +3708,8 @@
     "ev": "D",
     "pick": [
      0,
-     3,
-     5
+     6,
+     3
     ],
     "gems": [
      [
@@ -3717,7 +3729,7 @@
       1
      ],
      [
-      "Charged Shot",
+      "Ricochet Shot",
       1
      ],
      [
@@ -3729,7 +3741,7 @@
       1
      ]
     ],
-    "gnote": "Energy Storage adds lasers, and lasers add true-damage shots. Inner Force Recovery (up to 3) refills this hero's skill resource; swap it in for the weakest jade if the build runs dry.",
+    "gnote": "Energy Storage adds lasers, and lasers add true-damage shots. Inner Force Recovery (up to 3) refills this hero's skill resource; swap it in for the weakest jade if the build runs dry. The official GOLEM guide picks Ricochet Shot first and takes the weapon, Energy-on-kill and extra-laser affixes, in that order.",
     "extra": [
      [
       "Level Infusion",
@@ -3741,6 +3753,7 @@
      ]
     ],
     "key": [
+     "Ricochet Shot",
      "Auto Cast",
      "Energy Storage"
     ],
@@ -3792,8 +3805,8 @@
     "ev": "D",
     "pick": [
      0,
-     3,
-     5
+     6,
+     3
     ],
     "gems": [
      [
@@ -3813,7 +3826,7 @@
       1
      ],
      [
-      "Charged Shot",
+      "Ricochet Shot",
       1
      ],
      [
@@ -3825,7 +3838,7 @@
       1
      ]
     ],
-    "gnote": "Energy Storage adds lasers, and lasers add true-damage shots. Inner Force Recovery (up to 3) refills this hero's skill resource; swap it in for the weakest jade if the build runs dry.",
+    "gnote": "Energy Storage adds lasers, and lasers add true-damage shots. Inner Force Recovery (up to 3) refills this hero's skill resource; swap it in for the weakest jade if the build runs dry. The official GOLEM guide picks Ricochet Shot first and takes the weapon, Energy-on-kill and extra-laser affixes, in that order.",
     "extra": [
      [
       "Level Infusion",
@@ -3837,6 +3850,7 @@
      ]
     ],
     "key": [
+     "Ricochet Shot",
      "Auto Cast",
      "Energy Storage"
     ],
@@ -3932,8 +3946,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 2,
@@ -4156,7 +4170,8 @@
     "Corrosion offhand g2"
    ],
    "scr": [
-    "Fire Enthusiast + Flesh and Bones"
+    "Fire Enthusiast",
+    "Flesh and Bones"
    ],
    "bls": [
     "Flame Dance",
@@ -4223,8 +4238,8 @@
      "Elemental Effect"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -4313,8 +4328,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 2,
@@ -4510,8 +4525,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -4976,8 +4991,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -5073,8 +5088,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -5175,8 +5190,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -5266,8 +5281,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 2,
@@ -5343,7 +5358,7 @@
       1
      ]
     ],
-    "gnote": "",
+    "gnote": "A Season 8 video runs this on GOLEM Laser (the alternative) with Mana Reserve and Energy Storage for extra ultimates.",
     "extra": [
      [
       "Mana Infusion",
@@ -5363,8 +5378,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 3,
@@ -5463,8 +5478,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 2,
@@ -5652,8 +5667,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -5753,8 +5768,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 2,
@@ -5838,8 +5853,8 @@
      "Weapon Skill"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -5935,8 +5950,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 2,
@@ -6026,8 +6041,8 @@
      "Soul Flow"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -6213,8 +6228,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 0,
@@ -6857,10 +6872,14 @@
      ],
      [
       "Element Expert",
-      2
+      1
      ],
      [
-      "Element Surge",
+      "Focus Regeneration",
+      1
+     ],
+     [
+      "Element Resonance",
       1
      ],
      [
@@ -6868,7 +6887,7 @@
       1
      ]
     ],
-    "gnote": "",
+    "gnote": "From the official Corrosion Orb guide: Focus Regeneration first, then Energy Flow (refunds the throw) and Element Resonance (the orb shares every element's counter effect). Save Energy and throw one big orb.",
     "extra": [
      [
       "Energy Storage",
@@ -6879,13 +6898,14 @@
       1
      ],
      [
-      "Element Resonance",
+      "Element Surge",
       1
      ]
     ],
     "key": [
-     "Element Surge",
-     "Power Boost"
+     "Focus Regeneration",
+     "Energy Flow",
+     "Element Resonance"
     ],
     "bless": [
      "Demon Soul Surge",
@@ -7078,8 +7098,8 @@
      "Mana Haste"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 0,
@@ -7358,8 +7378,8 @@
      "Weapon Skill"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -7538,8 +7558,8 @@
      "Blood Pact"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 2,
@@ -7622,8 +7642,8 @@
      "Energy Shield"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 0,
@@ -7945,8 +7965,8 @@
     "ev": "D",
     "pick": [
      0,
-     3,
-     5
+     6,
+     3
     ],
     "gems": [
      [
@@ -7966,7 +7986,7 @@
       1
      ],
      [
-      "Charged Shot",
+      "Ricochet Shot",
       1
      ],
      [
@@ -7978,7 +7998,7 @@
       1
      ]
     ],
-    "gnote": "Energy Storage adds lasers, and lasers add true-damage shots.",
+    "gnote": "Energy Storage adds lasers, and lasers add true-damage shots. The official GOLEM guide picks Ricochet Shot first and takes the weapon, Energy-on-kill and extra-laser affixes, in that order.",
     "extra": [
      [
       "Level Infusion",
@@ -7990,6 +8010,7 @@
      ]
     ],
     "key": [
+     "Ricochet Shot",
      "Auto Cast",
      "Energy Storage"
     ],
@@ -8090,8 +8111,8 @@
      "Arcane Surge"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "core": 1,
@@ -8545,8 +8566,8 @@
      "Blood Pact"
     ],
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "id": "qy-oppressor-blood-pact-leap",
@@ -8770,8 +8791,8 @@
     "why": "POLE MONARCH stores crit and weapon damage and releases it as true damage; the sheet uses it for a weapon build.",
     "pri": "Ascension tiers from the sheet: 1 Sword Enthusiast, Warlike Blade; 2 Sword Shadow, Luminous Heart; 3 Swordsman, Furious Wave. Pendant affixes guessed (weapon, extra orb, fire twice).",
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your weapon, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "ascnote": "From the creator's tier sheet: tier 1 first, then 2, then 3.",
@@ -8878,7 +8899,7 @@
     "pri": "The sheet only says \"movement-speed scrolls\"; Windrider and Advanced Joggers are our picks for that slot.",
     "bless": [
      "Jade Slot Expansion",
-     "Your damage comes from your secondary skill, so 3 more jades are worth more."
+     "It pays off in long Endless runs, once every other slot is open."
     ]
    },
    "ascnote": "Tiers from the sheet: Glowing Bloom and Sword Enthusiast first, then Luminous Heart and Blade of Bloom, then the rest.",
@@ -8996,7 +9017,7 @@
     "pri": "Sheet tiers: 1 Bolt from the blue, Fulminous Zap; 2 Lightning Governor, Heart of Battle, Lightning from void; 3 Thunder Turbo, Voltage Surge, Magical Supply.",
     "bless": [
      "Jade Slot Expansion",
-     "On the sheet; the gold jades carry this build."
+     "On the sheet; the gold jades carry this build. For a normal R10 run, Jade Inlay Master is the better opener."
     ]
    },
    "ascnote": "The sheet writes the first one as 电磁雷引; read as Bolt from the blue (电激雷引). \"Element boost\" scroll read as Lightning Enthusiast (guess).",
@@ -9110,7 +9131,7 @@
     "pri": "Wombo Combo to level 3 first. Pendant affixes guessed (weapon, extra orb, fire twice).",
     "bless": [
      "Jade Slot Expansion",
-     "On the sheet."
+     "On the sheet. For a normal R10 run, Jade Inlay Master is the better opener."
     ]
    },
    "ascnote": "Only Wombo Combo is on the sheet; the rest are guessed from our Sniper Soul Strike build.",
@@ -9219,8 +9240,8 @@
     "why": "POLE MONARCH stores crit and Lucky Shot damage and releases it as true damage.",
     "pri": "Pendant affixes guessed (weapon, extra orb, fire twice).",
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your weapon, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "ascnote": "Guessed: the sheet shows no ascensions, so these are from our Pistol Crit build.",
@@ -9329,7 +9350,7 @@
     "pri": "Affix 1 is the dash affix; the creator's comment swaps picks 2 and 3, which is the order shown. Picks 2 and 3 are our guess.",
     "bless": [
      "Jade Slot Expansion",
-     "On the sheet."
+     "On the sheet. For a normal R10 run, Jade Inlay Master is the better opener."
     ]
    },
    "id": "qs-tornado-slam",
@@ -9445,8 +9466,8 @@
     "why": "LU WU turns excess Shield into auto-tracking shots at 80% weapon damage and gives +40% final damage at full Shield.",
     "pri": "Pendant affixes guessed (weapon, full-Shield damage, Energy on Shield loss).",
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your weapon, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "ascnote": "Unclear scroll names: 合理变招 read as Reasonable Exclusive (enhanced lets you move a level between ascensions); 清醒 read as Terminal Lucidity.",
@@ -9553,8 +9574,8 @@
     "why": "LU WU turns excess Shield into auto-tracking shots at 80% weapon damage; Li stacks Shield to feed it.",
     "pri": "Pendant affixes guessed (weapon, full-Shield damage, Energy on Shield loss).",
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your weapon, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "ascnote": "Guessed: the sheet shows no ascensions, so these are from our Fire Weapon build.",
@@ -9753,8 +9774,8 @@
     "why": "POLE MONARCH's secondary affix casts the cards from every orb hit.",
     "pri": "Pendant affixes guessed from the sword Tao sheets (secondary trigger, extra orb, fire twice).",
     "bless": [
-     "Jade Slot Expansion",
-     "Your damage comes from your secondary skill, so 3 more jades are worth more."
+     "Jade Inlay Master",
+     "Your damage is not from the pendant. Jade Inlay Master gets you to legendary jade packs by act 2; Jade Slot Expansion's extra slots stay locked until about act 3-4, so save it for long Endless runs."
     ]
    },
    "ascnote": "Guessed: the description lists jades only, so ascensions and blessings are from our Twisted Fate (Cards) build.",
@@ -10239,10 +10260,103 @@
   "corrosivewither": "1/1a/CorrosiveWither.png",
   "primordialunity": "5/55/Weapon_Mastery.png",
   "combatelite": "a/ab/OneDogArmy.png",
-  "oppressor": "3/32/Oppressor.png",
-  "laststand": "4/41/Last_Stand.png",
+  "abnormalspeed": "4/40/Abnormal_Speed.png",
+  "advanceddepot": "6/6c/Advanced_Depot.png",
+  "advancedjoggers": "4/41/Advanced_Joggers.png",
+  "againsttheflow": "3/39/Against_the_Flow.png",
+  "ancienttimer": "c/c9/Ancient_Timer.png",
+  "armsdealer": "9/9e/Arms_Dealer.png",
+  "blessingindisguise": "7/76/Blessing_in_Disguise.png",
+  "bloodyammo": "2/23/Bloody_Ammo.png",
+  "bluff": "0/02/Bluff.png",
+  "breaktheice": "c/cb/Break_the_Ice.png",
+  "briefrespite": "0/0b/Brief_Respite.png",
+  "capacityoverdraft": "3/3e/Capacity_Overdraft.png",
+  "celestialembodiment": "game:celestialembodiment",
+  "chargedmagazine": "game:chargedmagazine",
+  "concurrentcooldown": "9/94/Concurrent_Cooldown.png",
+  "copycat": "4/49/Copycat.png",
+  "corrosionenthusiast": "6/6a/Corrosion_Enthusiast.png",
+  "corrosionshard": "3/33/Corrosion_Shard.png",
+  "cripplingtorment": "game:cripplingtorment",
+  "curiositybox": "4/4e/Curiosity_Box.png",
+  "deadlycounter": "f/f2/Deadly_Counter.png",
+  "defthands": "e/ec/Deft_Hands.png",
+  "demonsoulsurge": "game:demonsoulsurge",
+  "dormantbullet": "9/9b/Dormant_Bullet.png",
+  "doubleexhilaration": "d/d2/Double_Exhilaration.png",
+  "dualedge": "c/c4/Dual-edge.png",
+  "effectivesplit": "b/b9/Effective_Split.png",
+  "elementalmagazine": "9/9e/Elemental_Magazine.png",
+  "elementalpower": "7/73/Elemental_Power.png",
+  "elementalweave": "9/96/Elemental_Weave.png",
+  "empathywithsword": "0/03/Empathy_with_Sword.png",
+  "enduringcaster": "a/ac/Enduring_Caster.png",
+  "energysandals": "3/38/Energy_Sandals.png",
+  "energystorage": "6/62/Energy_Storage.png",
+  "enhancementlover": "b/b3/Enhancement_Lover.png",
+  "eternalcloud": "game:eternalcloud",
+  "evilbanishingtalisman": "d/d8/Evil-Banishing_Talisman.png",
+  "evildevouringsword": "2/2a/Evil-Devouring_Sword.png",
+  "extrasurprise": "a/a4/Extra_Surprise.png",
   "fakedeath": "6/61/FakeDeath.png",
-  "steadyprofit": "b/b9/SteadyProfit.png"
+  "fastloader": "2/2a/Fast-Loader.png",
+  "fightforimmortality": "c/cd/Fight_for_Immortality.png",
+  "fireenthusiast": "1/19/Fire_Enthusiast.png",
+  "firststrike": "f/f2/First_Strike.png",
+  "fishorbearpaw": "2/2a/Fish_or_Bear_Paw.png",
+  "fleshandbones": "8/8b/Flesh_and_Bones.png",
+  "flowingtime": "f/fe/Flowing_Time.png",
+  "genesis": "7/74/Genesis.png",
+  "glazedsight": "1/19/Glazed_Sight.png",
+  "goldmedal": "e/e9/Gold_Medal.png",
+  "goodandevil": "4/43/Good_and_Evil.png",
+  "hawkeyesight": "4/4f/Hawkeye_Sight.png",
+  "heavyshield": "f/f9/Heavy_Shield.png",
+  "improvedclip": "9/97/Improved_Clip.png",
+  "irrepressiblesurge": "4/47/Irrepressible_Surge.png",
+  "jadeinlaymaster": "game:jadeinlaymaster",
+  "jadeslotexpansion": "game:jadeslotexpansion",
+  "laststand": "4/41/Last_Stand.png",
+  "lightningenthusiast": "f/f5/Lightning_Enthusiast.png",
+  "lightningfromvoid": "e/e9/Lightning_From_Void.png",
+  "magicwatch": "2/22/Magic_Watch.png",
+  "mercilesscombo": "0/0e/Merciless_Combo.png",
+  "mercilessstrike": "3/3d/Merciless_Strike.png",
+  "oppressor": "3/32/Oppressor.png",
+  "ostrichrider": "7/7b/Ostrich_Rider.png",
+  "paranormality": "6/65/Paranormality.png",
+  "penetrationbullet": "9/92/Penetration_Bullet.png",
+  "preemptivestrike": "c/ce/Preemptive_Strike.png",
+  "profoundshadow": "game:profoundshadow",
+  "propulsiondevice": "3/30/Propulsion_Device.png",
+  "rdtimeunlucky": "7/73/3rd_Time_Unlucky.png",
+  "reasonableexclusive": "c/cb/Reasonable_Exclusive.png",
+  "reinforcedeggshell": "e/e9/Reinforced_Eggshell.png",
+  "rockharddetermination": "8/8a/Rock-Hard_Determination.png",
+  "sabotagedmagazine": "4/4f/Sabotaged_Magazine.png",
+  "sanguinerelic": "6/67/Sanguine_Relic.png",
+  "skateboarder": "f/f5/Skateboarder.png",
+  "skillbooster": "3/3b/Skill_Booster.png",
+  "snowboots": "0/0a/Snow_Boots.png",
+  "spiritbible": "f/fd/Spirit_Bible.png",
+  "spiritfeline": "0/07/Spirit_Feline.png",
+  "spiritflow": "game:spiritflow",
+  "steadyprofit": "b/b9/SteadyProfit.png",
+  "stoneskin": "2/2d/Stone_Skin.png",
+  "strategicadvantage": "9/95/Strategic_Advantage.png",
+  "surprisebonus": "5/5a/Surprise_Bonus.png",
+  "takeitall": "c/c0/Take_It_All.png",
+  "terminallucidity": "f/f1/Terminal_Lucidity.png",
+  "terrificcrossfire": "7/7a/Terrific_Crossfire.png",
+  "untoldeffort": "6/6f/Untold_Effort.png",
+  "versatilefighter": "game:versatilefighter",
+  "vigourburn": "game:vigourburn",
+  "vigourstride": "game:vigourstride",
+  "voltagesurge": "2/24/Voltage_Surge.png",
+  "waitforgood": "3/3d/Wait_For_Good.png",
+  "windrider": "b/b7/Windrider.png",
+  "wombocombo": "9/90/Wombo_Combo.png"
  },
  "s8": {
   "name": "Season 8: Myriad Souls",
@@ -12056,73 +12170,73 @@
   "Crimson Firescale",
   "Scorching Rounds",
   "Deafening Mortar",
-  "Poisonous Ghost",
   "Lightning Ksana",
   "Lightning Blast",
-  "Double Caliber",
+  "Poisonous Ghost",
   "Frenzied Shark",
-  "Armillary Sash",
-  "Concealed Ammo",
+  "Double Caliber",
   "Piercing Flame",
-  "Flowing Light",
-  "Star Devourer",
+  "Concealed Ammo",
+  "Armillary Sash",
   "Aura of Venom",
-  "Dragon Breath",
+  "Flowing Light",
   "Thunder Storm",
-  "Rainbow Arch",
-  "Bloody Drill",
-  "Laser Gloves",
-  "Storm Chaser",
+  "Star Devourer",
+  "Dragon Breath",
   "Cloud Weaver",
-  "Phoenix Roar",
-  "Dragonchaser",
-  "Angelic Aura",
+  "Laser Gloves",
   "Tiger Cannon",
-  "Viper Sight",
-  "Strike Wing",
+  "Angelic Aura",
+  "Storm Chaser",
+  "Phoenix Roar",
+  "Bloody Drill",
+  "Rainbow Arch",
+  "Dragonchaser",
   "Drift Shard",
+  "Crane Chant",
+  "Bone Dragon",
   "Fire Dragon",
   "Jet Octopus",
-  "Bone Dragon",
-  "Crane Chant",
+  "Viper Sight",
+  "Strike Wing",
   "Woodpecker",
-  "Glimmering",
   "Fire Tower",
   "Cloud Edge",
   "Golden Bow",
-  "Clawspray",
-  "Arc Light",
-  "Star Ring",
+  "Glimmering",
   "Porcupine",
+  "Arc Light",
   "Demonlore",
-  "Icy Spear",
-  "Dual Fang",
+  "Clawspray",
   "Wild Hunt",
   "Wolf Gaze",
-  "Wheel Saw",
   "Big Hippo",
-  "Illusion",
+  "Dual Fang",
+  "Star Ring",
+  "Wheel Saw",
+  "Icy Spear",
+  "Talisman",
   "Shrieker",
+  "Illusion",
   "Purgator",
   "Revealer",
-  "Talisman",
-  "Jackpot",
-  "Foundry",
-  "Justice",
-  "Tracker",
-  "Hexagon",
+  "Cavalry",
   "Goshawk",
-  "Starfly",
+  "Hexagon",
   "Scalpel",
   "Tempest",
-  "Cavalry",
+  "Starfly",
+  "Foundry",
+  "Tracker",
+  "Jackpot",
+  "Justice",
   "Rainbow",
   "Sunder",
+  "Prism",
+  "Argus",
   "Brick",
   "Sting",
-  "Prism",
   "Pupil",
-  "Argus",
   "Hell"
  ],
  "talents": {

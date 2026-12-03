@@ -10,6 +10,9 @@ for key, path in icons.items():
     if os.path.exists(out) and os.path.getsize(out) > 0:
         ok += 1
         continue
+    if path.startswith('game:'):  # captured from the running game's menus; no wiki file exists
+        bad.append(f'{key}: game capture missing, re-capture from the in-game menu')
+        continue
     if path.startswith('@'):
         url = 'https://gunfirereborn.fandom.com/wiki/Special:FilePath/' + path[1:]
     else:
