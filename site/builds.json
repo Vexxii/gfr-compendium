@@ -198,7 +198,9 @@
    ],
    "scr": [
     "Terrific Crossfire",
-    "Ancient Timer"
+    "Ancient Timer",
+    "Hawkeye Sight",
+    "Penetration Bullet"
    ],
    "bls": [
     "Splinter Orb",
@@ -293,7 +295,11 @@
     "Fire main",
     "Corrosion offhand (g2)"
    ],
-   "scr": [],
+   "scr": [
+    "Fire Enthusiast",
+    "Elemental Power",
+    "Double Exhilaration"
+   ],
    "bls": [
     "Elemental Maestro",
     "Painkiller",
@@ -474,7 +480,11 @@
    "wpn": [
     "Fire + Lightning with high proc chance"
    ],
-   "scr": [],
+   "scr": [
+    "Double Exhilaration",
+    "Elemental Weave",
+    "Stone Skin"
+   ],
    "bls": [
     "Splinter Orb",
     "Smogbound Zone",
@@ -859,7 +869,8 @@
    "asc": [
     "Sharpshooter",
     "Golden Comeback",
-    "Battle-Tested"
+    "Battle-Tested",
+    "Twin Gunner"
    ],
    "wpn": [
     "any Dual-Wield pair"
@@ -968,7 +979,8 @@
    ],
    "scr": [
     "Spirit Bible",
-    "Enduring Caster"
+    "Enduring Caster",
+    "Surprise Bonus"
    ],
    "bls": [
     "Combat Elite",
@@ -1238,7 +1250,10 @@
    "m": "Weapon",
    "r": "ok",
    "asc": [
-    "Ember Eruption"
+    "Ember Eruption",
+    "Twin Gunner",
+    "Sustained Fire",
+    "Battle-Tested"
    ],
    "wpn": [
     "SMG main",
@@ -1439,7 +1454,9 @@
     "Crimson Firescale"
    ],
    "scr": [
-    "Merciless Combo"
+    "Merciless Combo",
+    "Arms Dealer",
+    "Hawkeye Sight"
    ],
    "bls": [
     "Double Tap (Reinc)",
@@ -1526,7 +1543,8 @@
    "asc": [
     "Hail of Bullets (max)",
     "Fully Equipped",
-    "Fierce Wings"
+    "Fierce Wings",
+    "Victory Rush"
    ],
    "wpn": [
     "Rainbow Arch",
@@ -1537,7 +1555,9 @@
     "Shrieker"
    ],
    "scr": [
-    "Preemptive Strike"
+    "Preemptive Strike",
+    "Hawkeye Sight",
+    "Bluff"
    ],
    "bls": [
     "Double Tap",
@@ -1630,7 +1650,11 @@
     "Absolute Advantage"
    ],
    "wpn": [],
-   "scr": [],
+   "scr": [
+    "Double Exhilaration",
+    "Untold Effort",
+    "Spirit Bible"
+   ],
    "bls": [
     "Bladed Cleave",
     "Skill Freak",
@@ -1718,7 +1742,8 @@
    "wpn": [],
    "scr": [
     "Fight for Immortality (enhanced)",
-    "Paranormality"
+    "Paranormality",
+    "Gold Medal"
    ],
    "bls": [
     "All or Nothing (must)",
@@ -1929,7 +1954,8 @@
    ],
    "scr": [
     "Glazed Sight",
-    "Hawkeye Sight"
+    "Hawkeye Sight",
+    "Penetration Bullet"
    ],
    "bls": [
     "Lightning Messenger",
@@ -2028,7 +2054,9 @@
    ],
    "scr": [
     "Elemental Weave",
-    "Elemental Power"
+    "Elemental Power",
+    "Spirit Bible",
+    "Double Exhilaration"
    ],
    "bls": [
     "Thunder & Glory (must)",
@@ -2313,7 +2341,9 @@
     "Fire Tower"
    ],
    "scr": [
-    "Spirit Bible"
+    "Spirit Bible",
+    "Hawkeye Sight",
+    "Penetration Bullet"
    ],
    "bls": [
     "Counterviolence (must)",
@@ -2414,7 +2444,9 @@
    ],
    "scr": [
     "Wait For Good",
-    "Penetration Bullet"
+    "Penetration Bullet",
+    "Hawkeye Sight",
+    "Merciless Strike"
    ],
    "bls": [
     "Gradual Improvement (must)",
@@ -2502,7 +2534,8 @@
    "asc": [
     "Voltaic Aegis",
     "Thunder Turbo",
-    "Storm Blast"
+    "Storm Blast",
+    "Eye of the Storm"
    ],
    "wpn": [
     "Porcupine",
@@ -2511,7 +2544,8 @@
    ],
    "scr": [
     "Elemental Power",
-    "Fish or Bear Paw"
+    "Fish or Bear Paw",
+    "Lightning Enthusiast"
    ],
    "bls": [
     "Lightning Messenger (must)",
@@ -2595,7 +2629,8 @@
    "asc": [
     "Warlike Blade",
     "Swordsman",
-    "Ammo Extractor"
+    "Ammo Extractor",
+    "Sword Enthusiast"
    ],
    "wpn": [
     "Rainbow or Radioactive Gauntlet + g4",
@@ -3090,11 +3125,14 @@
    "asc": [
     "Blade of Bloom",
     "Sword Shadow",
-    "Luminous Heart"
+    "Luminous Heart",
+    "Ice Blade"
    ],
    "wpn": [],
    "scr": [
-    "Energy Storage"
+    "Energy Storage",
+    "Spirit Bible",
+    "Magic Watch"
    ],
    "bls": [
     "Ice Blade (must)",
@@ -3383,7 +3421,8 @@
    "asc": [
     "Mighty Stream",
     "Unfathomable Ocean",
-    "Backfire"
+    "Backfire",
+    "Wave Rider"
    ],
    "wpn": [],
    "scr": [
@@ -3592,7 +3631,9 @@
     "Strike Wing (g3 with 2nd sniper)"
    ],
    "scr": [
-    "crit + cooldown scrolls"
+    "Hawkeye Sight",
+    "Penetration Bullet",
+    "Flowing Time"
    ],
    "bls": [
     "Dimensional Strike",
@@ -3687,7 +3728,9 @@
     "offhand Sniper"
    ],
    "scr": [
-    "cooldown scrolls"
+    "Flowing Time",
+    "Hawkeye Sight",
+    "Penetration Bullet"
    ],
    "bls": [
     "Want Them All (must)",
@@ -3784,7 +3827,9 @@
     "Shrieker"
    ],
    "scr": [
-    "skill damage"
+    "Spirit Bible",
+    "Surprise Bonus",
+    "Flowing Time"
    ],
    "bls": [
     "Dimensional Strike",
@@ -3879,7 +3924,8 @@
    ],
    "scr": [
     "Double Exhilaration",
-    "Untold Effort"
+    "Untold Effort",
+    "Spirit Bible"
    ],
    "bls": [
     "Essence Drainer",
@@ -3971,7 +4017,9 @@
     "any heavy hitter"
    ],
    "scr": [
-    "weapon dmg / lucky"
+    "Merciless Combo",
+    "Arms Dealer",
+    "Fast-Loader"
    ],
    "bls": [
     "Primordial Unity",
@@ -4171,7 +4219,8 @@
    ],
    "scr": [
     "Fire Enthusiast",
-    "Flesh and Bones"
+    "Flesh and Bones",
+    "Elemental Power"
    ],
    "bls": [
     "Flame Dance",
@@ -4352,7 +4401,8 @@
    ],
    "scr": [
     "Energy Sandals",
-    "Gold Medal"
+    "Gold Medal",
+    "Spirit Bible"
    ],
    "bls": [
     "Raging Inferno",
@@ -4549,7 +4599,11 @@
    "wpn": [
     "fast SMG"
    ],
-   "scr": [],
+   "scr": [
+    "Double Exhilaration",
+    "Untold Effort",
+    "Spirit Bible"
+   ],
    "bls": [
     "Skill Freak",
     "Explosive Hand",
@@ -4638,7 +4692,11 @@
     "Argus (g6)",
     "Bloody Drill offhand"
    ],
-   "scr": [],
+   "scr": [
+    "Hawkeye Sight",
+    "Penetration Bullet",
+    "Bluff"
+   ],
    "bls": [
     "Functional Deck",
     "Variable Scrolls",
@@ -4722,7 +4780,10 @@
    "m": "Other",
    "r": "strong",
    "asc": [
-    "Arcane Shot"
+    "Arcane Shot",
+    "Lucky Break",
+    "Bet It All",
+    "Lucky Day"
    ],
    "wpn": [],
    "scr": [
@@ -5013,7 +5074,9 @@
    ],
    "wpn": [],
    "scr": [
-    "movement speed scrolls"
+    "Abnormal Speed",
+    "Strategic Advantage",
+    "Gold Medal"
    ],
    "bls": [
     "Overconsumption",
@@ -5214,7 +5277,8 @@
    "wpn": [],
    "scr": [
     "Reasonable Exclusive",
-    "Blessing in Disguise"
+    "Blessing in Disguise",
+    "Double Exhilaration"
    ],
    "bls": [
     "Cold Afterwind (must)",
@@ -5303,7 +5367,9 @@
    ],
    "wpn": [],
    "scr": [
-    "skill damage (avoid unenhanced Energy Storage)"
+    "Spirit Bible",
+    "Surprise Bonus",
+    "Enduring Caster"
    ],
    "bls": [
     "Ultimate Execution",
@@ -5600,7 +5666,8 @@
    "wpn": [],
    "scr": [
     "Double Exhilaration",
-    "Energy Sandals"
+    "Energy Sandals",
+    "Spirit Bible"
    ],
    "bls": [
     "Cold Afterwind",
@@ -5793,7 +5860,11 @@
     "Crimson Firescale",
     "Arc Light (g8)"
    ],
-   "scr": [],
+   "scr": [
+    "Bluff",
+    "Arms Dealer",
+    "Elemental Magazine"
+   ],
    "bls": [
     "Inkwash Fusion (must)",
     "Skilled Trick",
@@ -5875,7 +5946,8 @@
    "wpn": [],
    "scr": [
     "Magic Watch",
-    "Ancient Timer"
+    "Ancient Timer",
+    "Spirit Bible"
    ],
    "bls": [
     "Rebirth from Brush",
@@ -5974,7 +6046,8 @@
    "wpn": [],
    "scr": [
     "Double Exhilaration",
-    "Capacity Overdraft"
+    "Capacity Overdraft",
+    "Spirit Bible"
    ],
    "bls": [
     "Overflowing Ink (must)",
@@ -6055,14 +6128,18 @@
    "m": "Weapon",
    "r": "draft",
    "asc": [
-    "(wiki has no ascension list yet)"
+    "Vigour Burn",
+    "Vigour Stride",
+    "Profound Shadow",
+    "Celestial Embodiment"
    ],
    "wpn": [
     "slow heavy hitter"
    ],
    "scr": [
     "Merciless Combo",
-    "Penetration Bullet"
+    "Penetration Bullet",
+    "Bluff"
    ],
    "bls": [
     "Vigour Immolation",
@@ -6138,7 +6215,7 @@
     ]
    },
    "core": 0,
-   "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in.",
+   "ascnote": "Picked from the Cang Jue ascensions we could read in the game (Vigour Burn, Vigour Stride, Profound Shadow, Celestial Embodiment, Eternal Cloud, Spirit Flow, Versatile Fighter); not a confirmed order.",
    "id": "cj-vigour-immolation-gunner",
    "chk": "Season 8, Dec 2026"
   },
@@ -6148,12 +6225,16 @@
    "m": "Primary skill",
    "r": "draft",
    "asc": [
-    "(wiki has no ascension list yet)"
+    "Celestial Embodiment",
+    "Eternal Cloud",
+    "Vigour Burn",
+    "Vigour Stride"
    ],
    "wpn": [],
    "scr": [
     "Spirit Bible",
-    "Surprise Bonus"
+    "Surprise Bonus",
+    "Enduring Caster"
    ],
    "bls": [
     "Shadow Merge",
@@ -6233,7 +6314,7 @@
     ]
    },
    "core": 0,
-   "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in.",
+   "ascnote": "Picked from the Cang Jue ascensions we could read in the game (Vigour Burn, Vigour Stride, Profound Shadow, Celestial Embodiment, Eternal Cloud, Spirit Flow, Versatile Fighter); not a confirmed order.",
    "id": "cj-shadow-merge-rage",
    "chk": "Season 8, Dec 2026"
   },
@@ -6454,7 +6535,9 @@
     "slow heavy hitter"
    ],
    "scr": [
-    "crit + lucky shot scrolls"
+    "Hawkeye Sight",
+    "Merciless Strike",
+    "Fast-Loader"
    ],
    "bls": [
     "Primordial Unity",
@@ -6545,7 +6628,9 @@
     "launchers and snipers also work"
    ],
    "scr": [
-    "reload-bonus scrolls"
+    "Fast-Loader",
+    "Dormant Bullet",
+    "Brief Respite"
    ],
    "bls": [
     "Primordial Unity (must)",
@@ -6736,7 +6821,9 @@
     "Drift Shard"
    ],
    "scr": [
-    "crit scrolls"
+    "Hawkeye Sight",
+    "Glazed Sight",
+    "Penetration Bullet"
    ],
    "bls": [
     "Lightning Messenger",
@@ -6833,7 +6920,11 @@
    "wpn": [
     "Fire weapon for Combustion"
    ],
-   "scr": [],
+   "scr": [
+    "Corrosion Enthusiast",
+    "Elemental Power",
+    "Double Exhilaration"
+   ],
    "bls": [
     "Smogbound Zone",
     "Skill Freak",
@@ -6925,11 +7016,16 @@
    "m": "Season skill",
    "r": "draft",
    "asc": [
-    "Arcane Shot"
+    "Arcane Shot",
+    "Lucky Break",
+    "Bet It All",
+    "Lucky Day"
    ],
    "wpn": [],
    "scr": [
-    "as many scrolls as possible"
+    "Curiosity Box",
+    "Effective Split",
+    "Take It All"
    ],
    "bls": [
     "Variable Scrolls (must)",
@@ -7018,12 +7114,16 @@
    "m": "Primary skill",
    "r": "strong",
    "asc": [
-    "every primary-skill (Rage Morph) ascension"
+    "Vigour Burn",
+    "Vigour Stride",
+    "Eternal Cloud",
+    "Versatile Fighter"
    ],
    "wpn": [],
    "scr": [
-    "max HP scrolls",
-    "skill damage scrolls"
+    "Spirit Bible",
+    "Enduring Caster",
+    "Flesh and Bones"
    ],
    "bls": [
     "Unrivaled Swiftness",
@@ -7103,7 +7203,7 @@
     ]
    },
    "core": 0,
-   "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in.",
+   "ascnote": "Picked from the Cang Jue ascensions we could read in the game (Vigour Burn, Vigour Stride, Profound Shadow, Celestial Embodiment, Eternal Cloud, Spirit Flow, Versatile Fighter); not a confirmed order.",
    "id": "cj-rage-morph-punch",
    "chk": "Season 8, Dec 2026"
   },
@@ -7114,14 +7214,19 @@
    "m": "Weapon",
    "r": "ok",
    "asc": [
-    "weapon / Shadowbind picks"
+    "Profound Shadow",
+    "Celestial Embodiment",
+    "Spirit Flow",
+    "Versatile Fighter"
    ],
    "wpn": [
     "Hell",
     "Argus"
    ],
    "scr": [
-    "Merciless Combo"
+    "Merciless Combo",
+    "Arms Dealer",
+    "Bluff"
    ],
    "bls": [
     "Vigour Immolation",
@@ -7197,7 +7302,7 @@
     ]
    },
    "core": 0,
-   "ascnote": "The wiki has no Cang Jue ascension list yet. The game's translation spreadsheet will fill this in.",
+   "ascnote": "Picked from the Cang Jue ascensions we could read in the game (Vigour Burn, Vigour Stride, Profound Shadow, Celestial Embodiment, Eternal Cloud, Spirit Flow, Versatile Fighter); not a confirmed order.",
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "cj-shadowbind-shotgun",
@@ -7212,7 +7317,8 @@
    "asc": [
     "Warlike Blade",
     "Ammo Extractor",
-    "Swordsman"
+    "Swordsman",
+    "Sword Enthusiast"
    ],
    "wpn": [
     "Angelic Aura",
@@ -7223,7 +7329,8 @@
    ],
    "scr": [
     "Skateboarder",
-    "Bloody Ammo (risky)"
+    "Bloody Ammo (risky)",
+    "Arms Dealer"
    ],
    "bls": [
     "Sword Mastery",
@@ -7313,12 +7420,17 @@
    "asc": [
     "Grinding Ink",
     "Geometry Art",
-    "Quick Sketch"
+    "Quick Sketch",
+    "Shade Drawing"
    ],
    "wpn": [
     "Tempest"
    ],
-   "scr": [],
+   "scr": [
+    "Bluff",
+    "Arms Dealer",
+    "Elemental Magazine"
+   ],
    "bls": [
     "Inkwash Fusion (must)",
     "Skilled Trick",
@@ -7395,13 +7507,16 @@
    "asc": [
     "Frosty Gaze",
     "Chill Accumulation",
-    "Ice Crush"
+    "Ice Crush",
+    "Crippling Torment"
    ],
    "wpn": [
     "Purgator"
    ],
    "scr": [
-    "CritX scrolls"
+    "Hawkeye Sight",
+    "Glazed Sight",
+    "Penetration Bullet"
    ],
    "bls": [
     "Full of Flaws (must)",
@@ -7496,7 +7611,8 @@
    "wpn": [],
    "scr": [
     "Fight for Immortality (enhanced)",
-    "Paranormality"
+    "Paranormality",
+    "Gold Medal"
    ],
    "bls": [
     "All or Nothing (must)",
@@ -7584,7 +7700,11 @@
     "Phoenix Roar (Corrosion or Lightning)",
     "Fire Tower (or any Fire weapon)"
    ],
-   "scr": [],
+   "scr": [
+    "Spirit Bible",
+    "Reinforced Eggshell",
+    "Paranormality"
+   ],
    "bls": [
     "Forest Infusion",
     "Leaf Essence",
@@ -7854,7 +7974,8 @@
    "wpn": [],
    "scr": [
     "Magic Watch",
-    "Ancient Timer"
+    "Ancient Timer",
+    "Spirit Bible"
    ],
    "bls": [
     "Rebirth from Brush",
@@ -8040,7 +8161,9 @@
    ],
    "wpn": [],
    "scr": [
-    "movement speed scrolls"
+    "Abnormal Speed",
+    "Strategic Advantage",
+    "Gold Medal"
    ],
    "bls": [
     "Overconsumption",
@@ -8176,7 +8299,9 @@
     "Red Prime"
    ],
    "scr": [
-    "crit + cooldown scrolls"
+    "Hawkeye Sight",
+    "Penetration Bullet",
+    "Flowing Time"
    ],
    "bls": [
     "Dimensional Strike",
@@ -8211,7 +8336,8 @@
    ],
    "scr": [
     "Spirit Bible",
-    "Enduring Caster"
+    "Enduring Caster",
+    "Brief Respite"
    ],
    "bls": [
     "Combat Elite",
@@ -8497,7 +8623,8 @@
    ],
    "scr": [
     "Fight for Immortality (enhanced)",
-    "Sanguine Relic"
+    "Sanguine Relic",
+    "Gold Medal"
    ],
    "bls": [
     "Oppressor (must)",
@@ -9274,7 +9401,11 @@
    "wpn": [
     "Starfly + Aura of Venom"
    ],
-   "scr": [],
+   "scr": [
+    "Advanced Joggers",
+    "Propulsion Device",
+    "Windrider"
+   ],
    "bls": [
     "Overwhelming Abyss (must)",
     "Field Proficiency",
@@ -9601,12 +9732,17 @@
    "asc": [
     "Grinding Ink",
     "Geometry Art",
-    "Quick Sketch"
+    "Quick Sketch",
+    "Shade Drawing"
    ],
    "wpn": [
     "Agile Tempest + Tiger Cannon (twin)"
    ],
-   "scr": [],
+   "scr": [
+    "Bluff",
+    "Arms Dealer",
+    "Elemental Magazine"
+   ],
    "bls": [
     "Counterviolence (must)",
     "Overconsumption",
@@ -9703,7 +9839,11 @@
    "wpn": [
     "Any crit weapon"
    ],
-   "scr": [],
+   "scr": [
+    "Hawkeye Sight",
+    "Penetration Bullet",
+    "Spirit Bible"
+   ],
    "bls": [
     "Skill Freak",
     "Explosive Hand",
@@ -9807,7 +9947,11 @@
    "wpn": [
     "Any Corrosion weapon"
    ],
-   "scr": [],
+   "scr": [
+    "Corrosion Enthusiast",
+    "Elemental Power",
+    "Extra Surprise"
+   ],
    "bls": [
     "Corrosive Wither",
     "Spiritual Domain",
@@ -12170,73 +12314,73 @@
   "Crimson Firescale",
   "Scorching Rounds",
   "Deafening Mortar",
+  "Lightning Blast",
   "Lightning Ksana",
   "Poisonous Ghost",
-  "Lightning Blast",
-  "Piercing Flame",
-  "Double Caliber",
-  "Concealed Ammo",
-  "Frenzied Shark",
   "Armillary Sash",
-  "Aura of Venom",
+  "Concealed Ammo",
+  "Piercing Flame",
+  "Frenzied Shark",
+  "Double Caliber",
   "Dragon Breath",
   "Flowing Light",
   "Thunder Storm",
+  "Aura of Venom",
   "Star Devourer",
-  "Laser Gloves",
-  "Tiger Cannon",
-  "Dragonchaser",
-  "Bloody Drill",
-  "Phoenix Roar",
-  "Storm Chaser",
-  "Rainbow Arch",
   "Angelic Aura",
+  "Dragonchaser",
   "Cloud Weaver",
-  "Fire Dragon",
+  "Phoenix Roar",
+  "Laser Gloves",
+  "Rainbow Arch",
+  "Tiger Cannon",
+  "Bloody Drill",
+  "Storm Chaser",
+  "Bone Dragon",
   "Strike Wing",
   "Drift Shard",
   "Crane Chant",
-  "Bone Dragon",
   "Viper Sight",
   "Jet Octopus",
+  "Fire Dragon",
   "Woodpecker",
+  "Glimmering",
+  "Cloud Edge",
   "Fire Tower",
   "Golden Bow",
-  "Cloud Edge",
-  "Glimmering",
-  "Clawspray",
-  "Wild Hunt",
-  "Icy Spear",
   "Big Hippo",
-  "Star Ring",
-  "Porcupine",
-  "Wheel Saw",
-  "Dual Fang",
+  "Clawspray",
+  "Icy Spear",
   "Arc Light",
-  "Wolf Gaze",
+  "Porcupine",
+  "Wild Hunt",
+  "Wheel Saw",
   "Demonlore",
+  "Wolf Gaze",
+  "Dual Fang",
+  "Star Ring",
   "Shrieker",
-  "Talisman",
-  "Purgator",
-  "Revealer",
   "Illusion",
-  "Rainbow",
-  "Jackpot",
+  "Revealer",
+  "Purgator",
+  "Talisman",
   "Hexagon",
-  "Tracker",
-  "Tempest",
-  "Scalpel",
   "Justice",
-  "Cavalry",
+  "Tracker",
   "Goshawk",
-  "Foundry",
+  "Cavalry",
+  "Scalpel",
+  "Jackpot",
+  "Rainbow",
   "Starfly",
+  "Foundry",
+  "Tempest",
   "Sunder",
   "Prism",
-  "Pupil",
-  "Brick",
-  "Sting",
   "Argus",
+  "Pupil",
+  "Sting",
+  "Brick",
   "Hell"
  ],
  "talents": {
