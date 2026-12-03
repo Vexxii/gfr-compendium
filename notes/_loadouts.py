@@ -32,6 +32,7 @@ G = {
  'leap': [('Life Bloom', 3), ('Arcane Surge', 3), ('Spirit Boost', 3), ('Blood Pact', 1), ('Mana Charge', 1), ('Mana Haste', 1)],
  'shield': [('Energy Shield', 3), ('Arcane Surge', 3), ('Spirit Boost', 3), ('Shield Padding', 2), ('Mega Summon', 1)],
  'luck': [('Energy Storage', 3), ('Power Boost', 3), ('Lucky Shot', 3), ('Arcane Echo', 1), ('Energy Recovery', 1), ('Auto Cast', 1)],
+ 'oppressor': [('Blood Pact', 1), ('Energy Shield', 3), ('Life Bloom', 3), ('Arcane Surge', 3), ('Mana Charge', 1), ('Energy Recovery', 1)],
  'sec_jelly': [('Spirit Reserve', 3), ('Spirit Recovery', 3), ('Spirit Boost', 2), ('Soul Flow', 1), ('Soul Echo', 1), ('Spirit Charge', 1), ('Lightning Conversion', 1)],
 }
 for k, v in G.items():
@@ -224,3 +225,35 @@ json.dump(d, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 d['s8']['rarity'] = d['s8']['rarity'].replace('Normal offers only the build-type affixes (weapon, primary, secondary, pendant damage).', 'Normal offers only the build-type affixes (weapon, primary, secondary, pendant damage), and two of them can be taken together.')
 json.dump(d, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('added Blood Pact Devourer')
+
+# Theorycraft: Qing Yan's Oppressor blessing fed by Blood Pact HP swings.
+d = json.load(open(P, encoding='utf-8'))
+d['builds'] = [b for b in d['builds'] if b['n'] != 'Oppressor Blood Pact Leap']
+d['builds'].append({
+ 'h': 'qy', 'n': 'Oppressor Blood Pact Leap', 'm': 'Primary skill', 'r': 'draft', 'src': 'Claude', 'unv': True, 'only': 8, 'core': 2,
+ 'asc': ['Regen Hit 2', 'Iron Scud', 'Last Stand', 'Steel Armor', 'Nova Shockwave', 'Gigantic Explosion'],
+ 'wpn': ['Any shotgun or multi-hit weapon (Sunder, Crimson Firescale)'],
+ 'scr': ['Fight for Immortality (enhanced)', 'Sanguine Relic'],
+ 'bls': ['Oppressor (must)', 'All or Nothing'],
+ 'ascnote': 'Avoid the Life Power blessing (every Blood Pact drain wipes it) and Flesh and Bones (it turns your Armor into HP).',
+ 't': ("Claude's theorycraft, untested. Oppressor turns every HP change in the last 10s into extra Max Armor, and every Armor change into the same % of weapon and skill damage. "
+       "Blood Pact drains 50% HP every 30 Energy restored, GLUTTONY'S Devour heals it back, Regen Hit refills Armor on each Leap and All or Nothing empties it, "
+       "so both bars swing constantly. Blood Pact's own bonus is small on Qing Yan's HP; here it is mainly an Oppressor trigger."),
+ 's8': {
+  'pend': GLUT, 'alt': None, 'type': 'prim', 'ev': 'I', 'pick': [1, 4, 3],
+  'gems': [list(x) for x in G['oppressor']],
+  'gnote': ('Blood Pact makes the HP swings; Energy Shield and Life Bloom raise max Armor and HP, which raises how big each swing (and the Oppressor bonus) can get. '
+            'If a Blood Shield jade ever shows up (in the game files, not in the Logbook), take it: it turns the HP lost into Armor.'),
+  'why': ("GLUTTONY'S Devour restores Energy fast (more Blood Pact drains) and heals off its own damage (more HP swings), and it is a close-range pendant that suits Leap."),
+  'pri': ('Order: Regen Hit 2 and Iron Scud first, then Oppressor, then Blood Pact. The test: with Oppressor, Regen Hit 2 and Blood Pact equipped, watch the Oppressor buff when Blood Pact fires. '
+          'If the weapon and skill damage bonus reaches the hundreds of %, the build works; if it stays in the tens, drop it.'),
+  'past': ['Infinite HP Oppressor (archived, patched Nov 2023): same HP-to-Armor loop'],
+ },
+})
+json.dump(d, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+t = json.load(open(R + 'notes/gametext.json', encoding='utf-8'))
+gt = lambda k: next(v for kk, v in t.items() if k in kk.split('|'))
+d['desc']['oppressor'] = gt('benediction_desc_13514')
+d['desc']['laststand'] = gt('talent_desc_2224_3') + ' (Max level.)'
+json.dump(d, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print('added Oppressor Blood Pact Leap')

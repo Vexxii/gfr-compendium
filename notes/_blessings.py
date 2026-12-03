@@ -46,6 +46,7 @@ EXTRA = {
  'shield': [('Shield Padding', 1), ('Mana Reserve', 2)],
  'luck': [('Lucky Charge', 1), ('Energy Flow', 1), ('Focus Regeneration', 1)],
  'sec_jelly': [('Spirit Surge', 3)],
+ 'oppressor': [('Health Fodder', 1), ('Focus Regeneration', 1), ('Energy Flow', 1)],
 }
 KEY = {  # build-defining jades, shown first with a gold outline
  'w_crit': ['CritX', 'Soul Weapon Critical'], 'w_rof': ['CritX', 'Rapidfire Upgrade'], 'w_golem': ['Auto Cast', 'Energy Storage'],
@@ -53,7 +54,7 @@ KEY = {  # build-defining jades, shown first with a gold outline
  'sec': ['Spirit Reserve', 'Soul Flow'], 'elem_sec': ['Element Surge', 'Elemental Effect'], 'elem_wpn': ['Element Surge', 'Elemental Effect'],
  'elem_prim': ['Element Surge', 'Elemental Effect'], 'elem_pend': ['Element Surge', 'Power Boost'], 'pend_pole': ['Power Boost', 'Energy Storage'],
  'def_hp': ['Life Bloom'], 'blood': ['Blood Pact'], 'leap': ['Blood Pact'], 'shield': ['Mega Summon', 'Energy Shield'],
- 'luck': ['Arcane Echo', 'Lucky Shot'], 'sec_jelly': ['Spirit Reserve', 'Spirit Charge'],
+ 'luck': ['Arcane Echo', 'Lucky Shot'], 'sec_jelly': ['Spirit Reserve', 'Spirit Charge'], 'oppressor': ['Blood Pact'],
 }
 PEND_DMG = {'pend_pole', 'elem_pend', 'blood', 'def_hp', 'luck', 'w_golem'}
 seen = {}
@@ -79,6 +80,13 @@ for b in d['builds']:
     else:
         s['bless'] = ['Jade Slot Expansion', 'Your damage comes from your build type, not the pendant, so 3 more jades are worth more.']
     seen[key] = seen.get(key, 0) + 1
+def _strip(x):
+    if isinstance(x, str):
+        return re.sub(r'\s+([,.;:)])', r'\1', re.sub(r'  +', ' ', re.sub(r'</?(link|u|b|i|color|size)\b[^>]*>', '', x)))
+    if isinstance(x, list): return [_strip(v) for v in x]
+    if isinstance(x, dict): return {k: _strip(v) for k, v in x.items()}
+    return x
+d = _strip(d)
 json.dump(d, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 import collections
 print(seen)

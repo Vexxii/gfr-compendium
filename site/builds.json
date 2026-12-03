@@ -8101,6 +8101,101 @@
      "Your pendant skill is the damage, and every jade you inlay adds to it (+292% to +400% with 12)."
     ]
    }
+  },
+  {
+   "h": "qy",
+   "n": "Oppressor Blood Pact Leap",
+   "m": "Primary skill",
+   "r": "draft",
+   "src": "Claude",
+   "unv": true,
+   "only": 8,
+   "core": 2,
+   "asc": [
+    "Regen Hit 2",
+    "Iron Scud",
+    "Last Stand",
+    "Steel Armor",
+    "Nova Shockwave",
+    "Gigantic Explosion"
+   ],
+   "wpn": [
+    "Any shotgun or multi-hit weapon (Sunder, Crimson Firescale)"
+   ],
+   "scr": [
+    "Fight for Immortality (enhanced)",
+    "Sanguine Relic"
+   ],
+   "bls": [
+    "Oppressor (must)",
+    "All or Nothing"
+   ],
+   "ascnote": "Avoid the Life Power blessing (every Blood Pact drain wipes it) and Flesh and Bones (it turns your Armor into HP).",
+   "t": "Claude's theorycraft, untested. Oppressor turns every HP change in the last 10s into extra Max Armor, and every Armor change into the same % of weapon and skill damage. Blood Pact drains 50% HP every 30 Energy restored, GLUTTONY'S Devour heals it back, Regen Hit refills Armor on each Leap and All or Nothing empties it, so both bars swing constantly. Blood Pact's own bonus is small on Qing Yan's HP; here it is mainly an Oppressor trigger.",
+   "s8": {
+    "pend": "GLUTTONY'S Devour",
+    "alt": null,
+    "type": "prim",
+    "ev": "I",
+    "pick": [
+     1,
+     4,
+     3
+    ],
+    "gems": [
+     [
+      "Blood Pact",
+      1
+     ],
+     [
+      "Energy Shield",
+      3
+     ],
+     [
+      "Life Bloom",
+      3
+     ],
+     [
+      "Arcane Surge",
+      3
+     ],
+     [
+      "Mana Charge",
+      1
+     ],
+     [
+      "Energy Recovery",
+      1
+     ]
+    ],
+    "gnote": "Blood Pact makes the HP swings; Energy Shield and Life Bloom raise max Armor and HP, which raises how big each swing (and the Oppressor bonus) can get. If a Blood Shield jade ever shows up (in the game files, not in the Logbook), take it: it turns the HP lost into Armor.",
+    "why": "GLUTTONY'S Devour restores Energy fast (more Blood Pact drains) and heals off its own damage (more HP swings), and it is a close-range pendant that suits Leap.",
+    "pri": "Order: Regen Hit 2 and Iron Scud first, then Oppressor, then Blood Pact. The test: with Oppressor, Regen Hit 2 and Blood Pact equipped, watch the Oppressor buff when Blood Pact fires. If the weapon and skill damage bonus reaches the hundreds of %, the build works; if it stays in the tens, drop it.",
+    "past": [
+     "Infinite HP Oppressor (archived, patched Nov 2023): same HP-to-Armor loop"
+    ],
+    "extra": [
+     [
+      "Health Fodder",
+      1
+     ],
+     [
+      "Focus Regeneration",
+      1
+     ],
+     [
+      "Energy Flow",
+      1
+     ]
+    ],
+    "key": [
+     "Blood Pact"
+    ],
+    "bless": [
+     "Jade Slot Expansion",
+     "Your damage comes from your build type, not the pendant, so 3 more jades are worth more."
+    ]
+   }
   }
  ],
  "scrolls": [
@@ -10109,6 +10204,8 @@
   "arcaneecho": "+ (0.3 * number of Equipped Soul Jades)% DMG per Occult Scroll owned; Enhanced Occult Scrolls provide 3x the effect Equippable: 1.",
   "quickcharge": "For every 15 max Soul Pendant energy, -4.5% max Weapon Skill resources (max 36%) Equippable: 3.",
   "weaponrecharge": "Obtain 4 Weapon Skill resources per 20 Soul Pendant Energy recovered Equippable: 3.",
+  "oppressor": "Restoring or losing HP within the last 10 seconds increases Max Armor by the same amount of HP change (the max bonus is determined by your Max HP). Restoring or losing Armor within the last 10 seconds increases weapon DMG and Skill DMG by the same percentage of Armor change (the max bonus is determined by your Max Armor).",
+  "laststand": "When your Armor breaks, +100% weapon and Skill DMG, +50% RoF, +20% DMG Resistance and grants immunity to Slows for 10s. (Max level.)",
   "demonsoulsurge": "+100% Final DMG for Soul Pendant skills. +16%/24%/32% Final DMG per Normal/Rare/Legendary Soul Jade Inlaid (Max +300%) (Season 8 Spiritual Blessing.)",
   "jadeslotexpansion": "Obtain 1 Soul Jade slot immediately upon first obtaining this Spiritual Blessing. +3 max Soul Jade slots, double the chance to unlock a new slot when inlaying a Soul Jade (Season 8 Spiritual Blessing.)",
   "jadeinlaymaster": "+1 lockable Soul Jade, +1 selectable slot when Inlaying. Gain 10 Soul Jade Selection Pack Charge per Soul Jade Inlaid (includes Inlays before obtaining Spiritual Blessing) (Season 8 Spiritual Blessing.)"
