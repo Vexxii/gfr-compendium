@@ -162,9 +162,9 @@
    "hp": "?",
    "def": "?",
    "spd": "?",
-   "p": "Finger-snap notes",
-   "s": "Clap note bubbles",
-   "id_": "Fires note projectiles and claps out note bubbles; her melody merges with charged weapons. Stats come out on December 8."
+   "p": "Ensemble",
+   "s": "Chord Strike",
+   "id_": "Charged-weapon and note hero. Ensemble spawns Note Bubbles and buffs charged weapons; Chord Strike fires a piercing note that deals AoE damage and makes more bubbles. HP and shield stats aren't in the patch notes."
   },
   {
    "id": "loong",
@@ -173,9 +173,9 @@
    "hp": "?",
    "def": "?",
    "spd": "?",
-   "p": "Moon ear-pendant throw",
-   "s": "Meteors",
-   "id_": "Rides a cloud, throws a moon ear-pendant, swings a moonlight blade and calls down meteors. Stats come out on December 8."
+   "p": "Wind Rider",
+   "s": "Star Toss",
+   "id_": "Flies for 20s and casts Moonburst (1200 damage in 6m) from Moon Radiance; Star Toss hits for 300 in 4m and activates Star Pivots. Talents favour launchers and explosion range. HP and shield stats aren't in the patch notes."
   }
  ],
  "builds": [
@@ -8280,15 +8280,15 @@
     "Leaf Essence",
     "Field Proficiency"
    ],
-   "t": "Wolfbrush summons the General of the Azure Wolf, which buffs all summons. Yoyo's Leaf Spirits are summons, so stack every Leaf Spirit ascension and let the General multiply them.",
+   "t": "Wolfbrush summons General Wolf, who marks enemies Wolfbrush hits. When its weapon skill fills, he's Enhanced for 10s: the mark applies to all summons, and every summon within 25m is Enhanced too. Yoyo's Leaf Spirits are summons, so stack every Leaf Spirit ascension.",
    "core": 0,
    "s9": {
-    "why": "Official preview: the General buffs all summons.",
-    "pri": "Test first whether the buff covers Leaf Spirits. If not, try it on Nona's Iron Wing."
+    "why": "Official: marks and the Enhanced buff cover all summons within 25m.",
+    "pri": "The exclusive inscription refunds energy per summon hit, so more Leaf Spirits means more Enhanced uptime."
    },
    "only": 9,
    "id": "yoyo-wolfbrush-summon-army",
-   "chk": "Season 9 preview, Dec 2026"
+   "chk": "Season 9 launch notes, Dec 8 2026"
   },
   {
    "h": "xz",
@@ -8315,15 +8315,15 @@
     "Overconsumption",
     "Counterviolence"
    ],
-   "t": "Red Prime's hover cannons fuse into a giant cannon at full energy. Soul Strike copies the held weapon's base damage, so a huge single cannon hit could make this the new sniper Xing Zhe.",
+   "t": "Red Prime's Floating Cannon fires extra projectiles after crits. At full charge it merges into Artillery Form: shots use reserve ammo, deal AoE damage and always crit. Soul Strike copies the held weapon's base damage.",
    "core": 2,
    "s9": {
-    "why": "Soul Strike copies base damage, and the giant cannon should have a big base hit.",
-    "pri": "Check whether Soul Strike copies the cannon or only the sniper shot."
+    "why": "Official: Artillery Form always crits and deals AoE damage.",
+    "pri": "Check whether Soul Strike copies Artillery Form hits. The CritX inscription stacks +1.0x per crit (up to +3.0x)."
    },
    "only": 9,
    "id": "xz-red-prime-soul-strike",
-   "chk": "Season 9 preview, Dec 2026"
+   "chk": "Season 9 launch notes, Dec 8 2026"
   },
   {
    "h": "ab",
@@ -8351,68 +8351,15 @@
     "Weapon Genius",
     "Overconsumption"
    ],
-   "t": "Reload throws a paint pot that bursts into colour projectiles. Dual-Wield reloads two guns, so two pots, and explosion ascensions may boost them.",
+   "t": "Meltpaint's weapon skill throws the magazine to reload; it explodes into tracking paint projectiles. A bigger magazine means more projectiles, and a faster reload makes them stronger. It can dual-wield, so Ao Bai throws two.",
    "core": 1,
    "s9": {
-    "why": "Reload-triggered damage worked in Season 4 explosive-magazine builds.",
-    "pri": "Test whether the paint burst counts as an explosion for Ao Bai's ascensions."
+    "why": "Official: magazine size and reload speed scale the paint burst.",
+    "pri": "Take the -50% Reload Time inscription. Test whether the burst counts as an explosion for Ao Bai's ascensions."
    },
    "only": 9,
    "id": "ab-meltpaint-reload-bombs",
-   "chk": "Season 9 preview, Dec 2026"
-  },
-  {
-   "asc": [],
-   "core": 0,
-   "wpn": [
-    "Firefly",
-    "Golden Bow"
-   ],
-   "scr": [],
-   "bls": [
-    "Overconsumption",
-    "Field Proficiency",
-    "Fake Death"
-   ],
-   "h": "ly",
-   "n": "Firefly Charged Melody",
-   "m": "Weapon",
-   "t": "Lang Yao's melody merges with charged weapons. Firefly is a charged laser that summons a firefly net, so the melody and the net could stack.",
-   "ascnote": "Ascensions are unknown until launch.",
-   "s9": {
-    "why": "Official preview: melody merges with charged weapons.",
-    "pri": "Test whether the firefly net counts as a summon for Wolfbrush buffs."
-   },
-   "r": "draft",
-   "only": 9,
-   "id": "ly-firefly-charged-melody",
-   "chk": "Season 9 preview, Dec 2026"
-  },
-  {
-   "asc": [],
-   "core": 0,
-   "wpn": [
-    "Any elemental weapon"
-   ],
-   "scr": [],
-   "bls": [
-    "Skill Freak",
-    "Endless Assault",
-    "Overconsumption"
-   ],
-   "h": "loong",
-   "n": "Meteor Caster",
-   "m": "Secondary skill",
-   "t": "Meteors and the moonlight blade look like skill damage. Start from the Li Blazing Meteor and Lei Luo Chain Lightning skill-spam builds.",
-   "ascnote": "Ascensions are unknown until launch.",
-   "s9": {
-    "why": "Skill spam has been strong in every season.",
-    "pri": "Look for Sigil Arts or Cloud Scripts that refund energy."
-   },
-   "r": "draft",
-   "only": 9,
-   "id": "loong-meteor-caster",
-   "chk": "Season 9 preview, Dec 2026"
+   "chk": "Season 9 launch notes, Dec 8 2026"
   },
   {
    "h": "li",
@@ -10037,6 +9984,185 @@
    "mnote": "Lucky Points and Copper pile up over the run; the longer it goes, the stronger it gets.",
    "id": "yoyo-lucky-dragon-farm",
    "chk": "Season 8, Dec 2026"
+  },
+  {
+   "h": "ly",
+   "n": "Presto Charged Shots",
+   "m": "Weapon",
+   "r": "draft",
+   "asc": [],
+   "wpn": [
+    "Firefly",
+    "Golden Bow",
+    "Red Prime"
+   ],
+   "scr": [
+    "Hawkeye Sight",
+    "Penetration Bullet",
+    "Merciless Strike"
+   ],
+   "bls": [
+    "Presto Rain",
+    "Sustained Presto",
+    "Field Proficiency"
+   ],
+   "core": 0,
+   "ascnote": "Regular ascensions aren't in the patch notes yet; they'll come from the in-game text export.",
+   "s9": {
+    "why": "Lang Yao is built around charged weapons, and Presto Rain multiplies shots per charge.",
+    "pri": "Take the Bass talent (charged shots that spend Chord inflict Vulnerable). In Season 1 mode take Golden Echo; in Season 4 mode, Lucky Fingers and Taut Tuning."
+   },
+   "only": 9,
+   "chk": "Season 9 launch notes, Dec 8 2026",
+   "id": "ly-presto-charged-shots"
+  },
+  {
+   "h": "ly",
+   "n": "Rhapsody Notes",
+   "m": "Secondary skill",
+   "r": "draft",
+   "asc": [],
+   "wpn": [
+    "Any charged weapon (for charge speed)"
+   ],
+   "scr": [
+    "Spirit Bible",
+    "Double Exhilaration",
+    "Surprise Bonus"
+   ],
+   "bls": [
+    "Unbidden Notes",
+    "Lingering Echo",
+    "Skill Freak"
+   ],
+   "core": 0,
+   "ascnote": "Regular ascensions aren't in the patch notes yet; they'll come from the in-game text export.",
+   "s9": {
+    "why": "Auto-firing notes with a +1000% ramp is a hands-free skill engine.",
+    "pri": "Take Mid Tone (extra pierce, Ensemble CD cut). In Season 1 mode take Wild Chord."
+   },
+   "only": 9,
+   "chk": "Season 9 launch notes, Dec 8 2026",
+   "id": "ly-rhapsody-notes"
+  },
+  {
+   "h": "ly",
+   "n": "Note Bubble Chain",
+   "m": "Primary skill",
+   "r": "draft",
+   "asc": [],
+   "wpn": [
+    "Any weapon"
+   ],
+   "scr": [
+    "Spirit Bible",
+    "Ancient Timer",
+    "Magic Watch"
+   ],
+   "bls": [
+    "Lingering Echo",
+    "Sustained Presto",
+    "Skill Freak"
+   ],
+   "core": 0,
+   "ascnote": "Regular ascensions aren't in the patch notes yet; they'll come from the in-game text export.",
+   "s9": {
+    "why": "Chain explosions scale with enemy density, like the old smoke and grenade builds.",
+    "pri": "Take Endless Echo (each new bubble explodes). In Season 1 mode take Note Swell."
+   },
+   "only": 9,
+   "chk": "Season 9 launch notes, Dec 8 2026",
+   "id": "ly-note-bubble-chain"
+  },
+  {
+   "h": "loong",
+   "n": "Moonburst Flight",
+   "m": "Primary skill",
+   "r": "draft",
+   "asc": [],
+   "wpn": [
+    "Any weapon"
+   ],
+   "scr": [
+    "Spirit Bible",
+    "Ancient Timer",
+    "Magic Watch"
+   ],
+   "bls": [
+    "Moon Detonation",
+    "Moonfall",
+    "Skill Freak"
+   ],
+   "core": 0,
+   "ascnote": "Regular ascensions aren't in the patch notes yet; they'll come from the in-game text export.",
+   "s9": {
+    "why": "Both damage blessings stack on the same flight window.",
+    "pri": "In Season 1 mode take Twin Shadow Moon; in Season 4 mode, Gathered Moonlight and Zenith Moon."
+   },
+   "only": 9,
+   "chk": "Season 9 launch notes, Dec 8 2026",
+   "id": "loong-moonburst-flight"
+  },
+  {
+   "h": "loong",
+   "n": "Star Pivot Toss",
+   "m": "Secondary skill",
+   "r": "draft",
+   "asc": [],
+   "wpn": [
+    "Any weapon"
+   ],
+   "scr": [
+    "Spirit Bible",
+    "Double Exhilaration",
+    "Untold Effort"
+   ],
+   "bls": [
+    "Phantom Stars",
+    "Skill Freak",
+    "Overconsumption"
+   ],
+   "core": 0,
+   "ascnote": "Regular ascensions aren't in the patch notes yet; they'll come from the in-game text export.",
+   "s9": {
+    "why": "Each toss can hit a pivot several times, and every hit stacks the bonus.",
+    "pri": "In Season 1 mode take Starry Surge; in Season 4 mode, Nebula Convergence."
+   },
+   "only": 9,
+   "chk": "Season 9 launch notes, Dec 8 2026",
+   "id": "loong-star-pivot-toss"
+  },
+  {
+   "h": "loong",
+   "n": "Moonlit Launcher",
+   "m": "Weapon",
+   "r": "draft",
+   "asc": [],
+   "wpn": [
+    "Dragon Breath",
+    "Tiger Cannon",
+    "Shrieker",
+    "Fire Tower"
+   ],
+   "scr": [
+    "Hawkeye Sight",
+    "Bluff",
+    "Arms Dealer"
+   ],
+   "bls": [
+    "Clear Shadow Radiance",
+    "Field Proficiency",
+    "Overconsumption"
+   ],
+   "core": 0,
+   "ascnote": "Regular ascensions aren't in the patch notes yet; they'll come from the in-game text export.",
+   "s9": {
+    "why": "Her talents are written for launchers.",
+    "pri": "In Season 4 mode take Spirit Moon Blessing (+8% Lucky Shot per 1m explosion range); in Season 1 mode, Dark Moon Glow."
+   },
+   "only": 9,
+   "chk": "Season 9 launch notes, Dec 8 2026",
+   "id": "loong-moonlit-launcher"
   }
  ],
  "scrolls": [
@@ -10121,23 +10247,24 @@
   "name": "Season 9: Wonder Sigils + Lunar Melody DLC",
   "date": "2026-12-08",
   "facts": [
-   "New heroes (paid DLC): Lang Yao fires piercing notes from finger snaps, claps out note bubbles, and has a rhythm mechanic that syncs with charged weapons ('on the beat'). Loong rides a cloud, throws earrings that become falling moons, and calls down shooting stars.",
-   "New weapons: Firefly (laser ejector; charged hits fill a meter, then summon a firefly net), Red Prime (sniper and hover cannon fire together and fuse into one artillery piece at full charge), Wolfbrush (staff; summons a Grey Wolf General that buffs other summons), Meltpaint (SMG; each shot paints the magazine, and reloading makes it explode into projectiles).",
-   "Season 9 (free): pair Sigil Arts with Cloud Scripts to trigger effects, buy them from a new mid-run Sigil Merchant, and take timed room challenges for mystery rewards.",
-   "Act 5 Ancient Emberreach: a lava wasteland past Hyperborean Jokul, with rock-armored enemies and a golden dragon boss.",
-   "No numbers or patch notes have been published yet. I'll draft broken builds once the launch data is out."
+   "Live December 8. Season 8 (Myriad Souls) ended; older seasons are still playable from the Season panel in the Ready room.",
+   "Wonder Sigils is only on Nightmare and Reincarnation. Collect Sigil Arts and Cloud Scripts during the run and pair them for effects, while fighting enhanced Special enemies.",
+   "Lunar Melody DLC: Lang Yao (Ensemble, Chord Strike; charged weapons and Note Bubbles) and Loong (Wind Rider flight, Star Toss; launchers and explosion range).",
+   "New weapons: Firefly (charged laser ejector, dual-wield), Red Prime (sniper; Artillery Form always crits), Wolfbrush (staff; General Wolf buffs all summons), Meltpaint (SMG, dual-wield; reload throws an exploding magazine).",
+   "Act 5 Ancient Emberreach opens after the Act 4 boss. Enemy and terrain damage stacks Scorch; clearing Act 5 ends the run (no more Endless Journey or Boundless Dream). Final boss: Zhulong.",
+   "Fixed: the \"Projectiles +1, Ammo Consumption +100%\" inscription gave the wrong projectile bonus. Builds that relied on it may be weaker."
   ],
   "watch": [
-   "Wolfbrush: its General buffs other summons, so it fits Yoyo's Leaf Spirits, Nona's Iron Wing and Momo's Weapon Skill build.",
-   "Meltpaint: the magazine explodes on reload. Check it with Ao Bai's Overloading, Explosive Magazine and Explosion Enhancement.",
-   "Red Prime: two barrels fusing into artillery. Check it with Xing Zhe's Soul Strike (base damage) and Lei Luo's Fatal Current.",
-   "Lang Yao and charged weapons: check Golden Bow, Firefly and Red Prime against Merciless Combo-style per-hit scaling."
+   "Sigil Arts and Cloud Scripts: the patch notes only point to the in-game guide. The game text export will list them.",
+   "Wolfbrush on summon heroes: Yoyo's Leaf Spirits, Nona's Iron Wing, Momo's weapon skill.",
+   "Lang Yao with any charge weapon: Firefly, Golden Bow, Red Prime.",
+   "Loong with launchers: +2m explosion range and better launcher inscription odds."
   ],
   "drafts": [
    {
     "n": "Sigil Arts + Cloud Scripts combos",
     "h": "Any",
-    "t": "Sigil Arts unlock extra effects when combined, and Cloud Scripts add effects to them. This works like Season 5 talismans with gems and the Season 4 links: first find one Sigil Art that triggers on every hit, then stack Cloud Scripts on it."
+    "t": "Only on Nightmare and Reincarnation. Find one Sigil Art that triggers on every hit, then stack Cloud Scripts on it. The combo list comes from the in-game guide."
    }
   ]
  },
@@ -12313,7 +12440,26 @@
   "manaoverflow": "Every 2 casts of [Spirit Summon]: +1 [Leaf Spirit] summons next cast (Hero talent.)",
   "photosynthesis": "Gain 4 Weapon skill resources when using [Spirit Summon]. Gain 2 Weapon skill resources when a seed is converted into a [Leaf Spirit] (Hero talent.)",
   "verdantheart": "+2% skill DMG per [Leaf Spirit] or seed on field (Hero talent.)",
-  "corrosionaffinity": "+50% chance to inflict Corrosive abnormal status (Hero talent.)"
+  "corrosionaffinity": "+50% chance to inflict Corrosive abnormal status (Hero talent.)",
+  "lingeringecho": "Each [Chain Blast] stack: +5% [Note Bubble] Final DMG (up to 300%) for 5s. Every 16 stacks gives 1 [Chord]. Bubbles have a 15% chance to reappear (+1% per 100 bubble explosions, up to +20%).",
+  "unbiddennotes": "Each note fired: +8% note DMG (up to 1000%) for 5s. At 4+ count, [Ensemble] enters [Rhapsody]: you can't shoot, but auto-fire (count/4) notes per second at the nearest enemy. 1 [Chord] per 15 notes.",
+  "prestorain": "During [Ensemble], -40% weapon charge time and +1 max charge level (each level fires 1 extra shot). Each charged shot shortens [Ensemble] by 15%. +2% Lucky Shot Chance per 1% charge speed bonus.",
+  "sustainedpresto": "[Chord]'s charge speed bonus +30%. [Ensemble] duration and CD +100%. Each [Chord] consumed cuts [Ensemble] CD by 0.5s.",
+  "clearshadowradiance": "During Flight, a shot that costs [Scattered Radiance] deals +100% Final DMG with a 20% chance for +50% Projectiles. With no Radiance, 20% chance to gain 1 stack.",
+  "phantomstars": "+1 [Star Pivot] cap (+1 more after 200 activations). Activated Pivots leave a zone for 3s. Each activation: +20% Final DMG to [Star Toss] and [Star Pivot] (up to 200%) for 8s.",
+  "moondetonation": "Flight duration +50%; [Moonburst] and [Phantom Moon] Final DMG +150%. Each [Moonburst] adds a stack (+10% range, up to 5); at 5 stacks Moonburst leaves a 3s Burn zone dealing 20% of the hit every 0.5s.",
+  "moonfall": "While flying with 50+ [Moon Radiance], cast the Primary Skill to enter [Moonfall]: [Phantom Moon] +1 Projectile, +100% attack speed, +100 DMG and 3m splash. Every 4s: +100% Final DMG and +1 Projectile (up to 4 stacks), more Radiance drain.",
+  "goldenecho": "Season 1 ascension. Each enemy hit by a charged shot: +10% Weapon DMG for 5s (up to +100%). Fully charged shots add 1 True DMG hit equal to 100% of Weapon DMG and a 4m explosion.",
+  "wildchord": "Season 1 ascension. Each [Chord Strike] cast: +30% Chord Strike Final DMG (up to 150%) for 5s. At 8 count, [Ensemble] enters [Rhapsody] and fires note waves every 0.5s.",
+  "noteswell": "Season 1 ascension. [Chain Blast] bonus +50%. Every 3 bubbles destroyed spawn a tracking [Resonant Note] that explodes every second for 10s.",
+  "luckyfingers": "Season 4 link. +20% Lucky Shot Chance per weapon charge level.",
+  "tauttuning": "Season 4 link. [Ensemble]'s doubled charge speed bonus also works outside [Ensemble].",
+  "twinshadowmoon": "Season 1 ascension. [Moonburst] leaves a 5s Burn area (30% of the hit per 0.5s). +10% Moonburst Final DMG and range per 100 kills (up to 6 stacks), and it splits into a 50% projectile.",
+  "starrysurge": "Season 1 ascension. Every 2nd [Star Pivot] activation: +300% damage range and +200% Final DMG on the next one.",
+  "darkmoonglow": "Season 1 ascension. Each enemy hit gives a stack (up to 20); the next shot spends them for +10% Final DMG and +5% Explosion Range each. Radiance shots gain +3 Projectiles.",
+  "spiritmoonblessing": "Season 4 link. +8% Lucky Shot Chance per 1m of primary weapon Explosion Range.",
+  "nebulaconvergence": "Season 4 link. +50% base DMG and +3m radius for [Star Pivot] impacts.",
+  "zenithmoon": "Season 4 link. [Phantom Moon] and [Moonburst] +60% DMG."
  },
  "wnames": [
   "Radioactive Gauntlet",
@@ -12321,72 +12467,72 @@
   "Crimson Firescale",
   "Deafening Mortar",
   "Scorching Rounds",
+  "Poisonous Ghost",
   "Lightning Ksana",
   "Lightning Blast",
-  "Poisonous Ghost",
+  "Armillary Sash",
+  "Double Caliber",
   "Concealed Ammo",
   "Frenzied Shark",
   "Piercing Flame",
-  "Armillary Sash",
-  "Double Caliber",
   "Flowing Light",
+  "Thunder Storm",
   "Dragon Breath",
   "Star Devourer",
-  "Thunder Storm",
   "Aura of Venom",
-  "Angelic Aura",
-  "Storm Chaser",
-  "Laser Gloves",
+  "Bloody Drill",
   "Dragonchaser",
+  "Laser Gloves",
+  "Cloud Weaver",
   "Phoenix Roar",
+  "Storm Chaser",
   "Rainbow Arch",
   "Tiger Cannon",
-  "Bloody Drill",
-  "Cloud Weaver",
-  "Jet Octopus",
-  "Strike Wing",
-  "Crane Chant",
+  "Angelic Aura",
   "Fire Dragon",
-  "Drift Shard",
-  "Bone Dragon",
   "Viper Sight",
-  "Woodpecker",
-  "Cloud Edge",
+  "Strike Wing",
+  "Bone Dragon",
+  "Crane Chant",
+  "Drift Shard",
+  "Jet Octopus",
   "Golden Bow",
-  "Glimmering",
+  "Woodpecker",
   "Fire Tower",
-  "Dual Fang",
-  "Wolf Gaze",
+  "Glimmering",
+  "Cloud Edge",
+  "Wheel Saw",
+  "Porcupine",
   "Big Hippo",
   "Clawspray",
-  "Star Ring",
-  "Porcupine",
-  "Icy Spear",
-  "Wild Hunt",
-  "Demonlore",
-  "Wheel Saw",
   "Arc Light",
-  "Purgator",
-  "Illusion",
+  "Demonlore",
+  "Wild Hunt",
+  "Dual Fang",
+  "Star Ring",
+  "Wolf Gaze",
+  "Icy Spear",
   "Revealer",
-  "Talisman",
   "Shrieker",
-  "Rainbow",
-  "Scalpel",
-  "Starfly",
-  "Foundry",
-  "Justice",
-  "Cavalry",
-  "Goshawk",
+  "Purgator",
+  "Talisman",
+  "Illusion",
   "Hexagon",
+  "Rainbow",
   "Tempest",
+  "Foundry",
+  "Goshawk",
+  "Cavalry",
+  "Starfly",
+  "Justice",
   "Tracker",
   "Jackpot",
+  "Scalpel",
   "Sunder",
-  "Prism",
-  "Argus",
   "Brick",
   "Pupil",
+  "Prism",
+  "Argus",
   "Sting",
   "Hell"
  ],
@@ -12697,6 +12843,46 @@
    [
     "Corrosion Affinity",
     "+50% chance to inflict Corrosive abnormal status"
+   ]
+  ],
+  "ly": [
+   [
+    "Swift Strings",
+    "During [Ensemble], +50% Movement Speed, and [Note Bubble] DMG +200"
+   ],
+   [
+    "Rhythm Armor",
+    "+20 Max Shield. After defeating an enemy, +20% Shield recovery speed for 8s (up to 3 stacks)"
+   ],
+   [
+    "Echoing Decay",
+    "When [Note Bubble] deals DMG to an enemy, applies 1 stack of [Vulnerable]: +5% DMG taken, -10% Movement Speed (up to 6 stacks)"
+   ],
+   [
+    "Chosen Note",
+    "In Act 2's Ready room, pick 1 of 3: Bass ([Rhythm] converts into [Chord]; charged shots that consume [Chord] inflict [Vulnerable]), Mid Tone (Chord Strike notes pierce 1 more enemy; every 2 notes, [Ensemble] CD -0.2s), High Pitch (Note Bubbles only deal 2 DMG to other bubbles), Endless Echo (a spawning bubble explodes once; 30% chance of 1 [Chord] when it disappears)"
+   ]
+  ],
+  "loong": [
+   [
+    "Mirror Flower, Water Moon",
+    "During Flight, [Moonshadow] picks up nearby drops (+50% pickup range). When Flight ends, enemies within 5m of [Moonshadow] are knocked back"
+   ],
+   [
+    "Riding the Wind",
+    "During Flight, +4m Dash distance, +30% Movement Speed, +50% Ballistic Speed"
+   ],
+   [
+    "Breeze Guard",
+    "Shield capacity +20. During Flight, instantly revive downed teammates at any distance (120s CD; -1s per 20 [Moon Radiance] consumed)"
+   ],
+   [
+    "Moonlit Arms",
+    "Using [Star Toss] cuts [Wind Rider] CD by 1s. Primary Weapon Explosion Range +2m; with no Explosion attribute, Weapon DMG +60% instead"
+   ],
+   [
+    "Waxing Moon",
+    "Per 1500 [Moon Radiance] consumed, +33% chance for Launcher Exclusive Inscriptions and +33% [Moonburst] charge speed (up to 3 stacks)"
    ]
   ]
  }
