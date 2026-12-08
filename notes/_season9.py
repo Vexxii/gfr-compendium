@@ -94,6 +94,33 @@ NEW = [
        'In Season 4 mode take Spirit Moon Blessing (+8% Lucky Shot per 1m explosion range); in Season 1 mode, Dark Moon Glow.',
        scr=['Hawkeye Sight', 'Bluff', 'Arms Dealer']),
 ]
+# Community builds from the Discord launch-day talk (notes/discord-build-discussions.md). Untested, not ours.
+def comm(h, n, m, t, bls, wpn, why, pri, scr=()):
+    b = draft(h, n, m, t, bls, wpn, why, pri, scr)
+    b.update(r='untested', src='Discord', chk='Discord launch day, Dec 8 2026')
+    return b
+
+
+NEW += [
+ comm('loong', 'Meltpaint Crit Flight', 'Weapon',
+      "Meltpaint fills its weapon skill off crits, so every crit buff speeds up the paint bursts. In flight, Cloud Catcher stacks up to +150% Lucky Shot chance and each Scattered Radiance shot deals +150% damage with an extra projectile; Clear Shadow Radiance doubles that shot's damage again. Dual-wield Meltpaint: Weapon Genius halves the dual-wield cooldown, and each reload throws both magazines.",
+      ['Clear Shadow Radiance', 'Weapon Genius', 'Combat Elite'], ['Meltpaint', 'Meltpaint (off-hand)'],
+      'Several Discord players call Meltpaint busted on crit builds; one Loong + Meltpaint run ended at about 15B damage.',
+      "Stack crit chance first, then Lucky Shot. Moonlit Arms adds +2m explosion range to the thrown magazine, which Combat Elite turns into damage while dual-wielding. Flight time is damage time here, so Moonshadow Raiment earns its slot.",
+      scr=['Hawkeye Sight', 'Merciless Strike', 'Glazed Sight']),
+ comm('loong', 'Wolfbrush Thunder Storm', 'Weapon',
+      "Wolfbrush summons General Wolf, and Loong's explosion range buffs (Moonlit Arms, Moonflare) apply to the gun in hand. Swap to Thunder Storm for lightning arcs; Painkiller turns each elemental hit into all three elements. Marked enemies take extra damage from the Wolf.",
+      ['Painkiller', 'Clear Shadow Radiance', 'Field Proficiency'], ['Wolfbrush', 'Thunder Storm'],
+      'Discord: Wolfbrush is "pretty OP" with Loong\'s explosion buffs, and Thunder Storm makes it "a menace", with or without Painkiller.',
+      'Players report stacking Spell Sigil Arts gives Loong a huge projectile barrage, so this plan runs Spell Sigil Arts instead of boons.',
+      scr=['Arms Dealer', 'Bluff', 'Elemental Power']),
+ comm('ly', 'Charged Launcher Bubbles', 'Weapon',
+      'Charged shots pop Note Bubbles, so each charged launcher shot also sets off a bubble chain that String Surge boosts by +600%. Chord Volley adds charge levels and extra shots once Chord reaches 6. Fire Chord Strike on purpose: it builds Chord even when it misses, and Unending Melody gives it more uses.',
+      ['Presto Rain', 'Lingering Echo', 'Field Proficiency'], ['Dragon Breath', 'Deafening Mortar'],
+      'Discord: charge launchers do "absolute bullshit damage" on Lang Yao, and he plays as a weapon-and-bubble hybrid.',
+      'Weak early, strong late once the bubble chain is up. The note-bubble combo caps at 900.',
+      scr=['Arms Dealer', 'Bluff', 'Merciless Combo']),
+]
 B[:] = [b for b in B if b['n'] not in ('Firefly Charged Melody', 'Meteor Caster')]
 have = {b['n'] for b in B}
 B.extend(b for b in NEW if b['n'] not in have)
@@ -121,6 +148,7 @@ s['facts'] = [
  'Fixed: the "Projectiles +1, Ammo Consumption +100%" inscription gave the wrong projectile bonus. Builds that relied on it may be weaker.',
 ]
 s['watch'] = [
+ 'Discord launch day: Meltpaint on crit builds, Wolfbrush with Thunder Storm on Loong, charge launchers on Lang Yao. Both new heroes look weapon-centric.',
  'Sigil Arts and Cloud Scripts: the patch notes only point to the in-game guide. The game text export will list them.',
  "Wolfbrush on summon heroes: Yoyo's Leaf Spirits, Nona's Iron Wing, Momo's weapon skill.",
  'Lang Yao with any charge weapon: Firefly, Golden Bow, Red Prime.',
@@ -140,13 +168,33 @@ for i in list(range(2601, 2619)) + list(range(3901, 3919)):
     if n and ds:
         d['desc'][key(n)] = max(ds, key=len) + ' (Max level.)'
 ASC = {
- 'Presto Charged Shots': (['Chord Volley', 'Chord Rush', 'Crescendo', 'Symphonic Cadenza', 'Endless Chapter', 'Layered Chord', 'Gale Fingers'], 3),
+ 'Presto Charged Shots': (['Chord Volley', 'Chord Rush', 'Crescendo', 'Symphonic Cadenza', 'Layered Chord', 'Gale Fingers', 'Unending Melody'], 3),
  'Rhapsody Notes': (['Power Chord', 'Piercing Note', 'Echo Surge', 'Unending Melody', 'Chord Cascade', 'Layered Chord'], 2),
  'Note Bubble Chain': (['String Surge', 'Hidden Note', 'Dynamic Rhythm', 'Rhythm Tide', 'Echo Surge', 'Gale Fingers'], 2),
- 'Moonburst Flight': (['Moon Impact', 'Moonlit Ascent', 'Moonshadow Raiment', 'Phantom Moon Cycle', 'Phantom Moon Gleam', 'Moonwind Cycle'], 2),
+ 'Moonburst Flight': (['Moon Impact', 'Moonlit Ascent', 'Phantom Moon Cycle', 'Phantom Moon Gleam', 'Star Confluence', 'Moonwind Cycle'], 2),
  'Star Pivot Toss': (['Brilliant Stars', 'Moon Among Stars', 'Interwoven Radiance', 'Nebula Bane', 'Star River Mirage', 'Star Confluence'], 2),
- 'Moonlit Launcher': (['Moonflare', 'Boundless Radiance', 'Refined Radiance', 'Darkmoon Munitions', 'Cloud Catcher', 'Radiant Billow'], 2),
+ 'Moonlit Launcher': (['Moonflare', 'Boundless Radiance', 'Refined Radiance', 'Radiant Billow', 'Cloud Catcher', 'Star Confluence', 'Moonwind Cycle'], 2),
+ 'Meltpaint Crit Flight': (['Boundless Radiance', 'Cloud Catcher', 'Refined Radiance', 'Star Confluence', 'Moonshadow Raiment', 'Moonwind Cycle'], 3),
+ 'Wolfbrush Thunder Storm': (['Moonflare', 'Boundless Radiance', 'Refined Radiance', 'Cloud Catcher', 'Star Confluence', 'Moonwind Cycle'], 2),
+ 'Charged Launcher Bubbles': (['String Surge', 'Chord Volley', 'Hidden Note', 'Layered Chord', 'Crescendo', 'Unending Melody'], 3),
 }
+# Reworks from the Discord launch-day talk.
+RW = {
+ 'Presto Charged Shots': dict(wpn=['Firefly', 'Golden Bow', 'Dragon Breath', 'Red Prime'],
+     add=' Fire Chord Strike on purpose: Discord players found it builds Chord even when it misses, and Unending Melody gives more casts.'),
+ 'Rhapsody Notes': dict(wpn=['Golden Bow', 'Any charged weapon (for charge speed)'],
+     add=' A Discord player ran Unbidden Notes with a bow, popping bubbles to build count.'),
+ 'Moonlit Launcher': dict(wpn=['Dragon Breath', 'Tiger Cannon', 'Red Prime', 'Shrieker', 'Fire Tower'], src='Discord',
+     add=' Discord: a launcher with her launcher talent is "stupid fun", and Red Prime "seems really good" on her (its +2m explosion inscription stacks with Moonlit Arms).'),
+ 'Moonburst Flight': dict(add=' Discord: one player found the moon laser weak at launch; players call both new heroes weapon-centric.'),
+ 'Star Pivot Toss': dict(add=' Discord: players at launch rate her secondary poorly. Kept as a draft to test.'),
+}
+for b in B:
+    r = RW.get(b['n'])
+    if not r: continue
+    if 'wpn' in r: b['wpn'] = r['wpn']
+    b['s9']['why'] += r['add']
+    if r.get('src'): b.update(r='untested', src='Discord', chk='Season 9 launch notes and Discord, Dec 8 2026')
 for b in B:
     if b['n'] in ASC:
         b['asc'], b['core'] = ASC[b['n']]
@@ -163,6 +211,11 @@ PLAN = {
  'Season skill': (['Skill Sigil', 'Inner Force Recovery', 'Meteor Sigil'], ['Spell Enhance', 'Growth Cooldown', 'Rapid Cooldown']),
  'Other': (['Skill Sigil', 'Inner Force Recovery', 'Meteor Sigil'], ['Spell Enhance', 'Growth Cooldown', 'Rapid Cooldown']),
 }
+SIGO = {
+ 'Meltpaint Crit Flight': (['Critical Sigil', 'Crit Damage Talisman', 'Weapon Sigil'], ['Weapon Boon', 'Boon Extension', 'Critical Refund']),
+ 'Wolfbrush Thunder Storm': (['Bullet Rain Sigil', 'Meteor Sigil', 'Spell Surge'], ['Spell Volley', 'Yin-Yang Spell', 'Spell Enhance']),
+ 'Moonlit Launcher': (['Bullet Rain Sigil', 'Meteor Sigil', 'Spell Surge'], ['Spell Volley', 'Yin-Yang Spell', 'Spell Enhance']),
+}
 EL = [('Fire', 'Fire Mastery'), ('Lightning', 'Lightning Mastery'), ('Corrosion', 'Corrosion Mastery')]
 for b in B:
     if b.get('only') == 8: continue
@@ -170,6 +223,7 @@ for b in B:
     txt = b.get('t', '') + ' ' + b['n']
     el = next((m for e, m in EL if re.search(r'\b' + e + r'\b', txt)), None)
     if el: sa[2] = el; cs[2] = 'Elemental Orb'
+    if b['n'] in SIGO: sa, cs = (list(x) for x in SIGO[b['n']])
     assert set(sa) <= SA and set(cs) <= CS, (sa, cs)
     line = f"Sigil Arts: {', '.join(sa)}. Cloud Scripts: {', '.join(cs)}."
     b['sig'] = [sa, cs]
@@ -180,7 +234,7 @@ for b in B:
 # Hover text for every picked Sigil Art and Cloud Script, from the game text (max level).
 def sigtxt(entries):
     out = []
-    for e in entries:
+    for e in [e for e in entries if e.get('intro')]:
         i = e['intro']; t = i[max(i, key=int)]
         t = re.sub(r'\$\w+(\*0\.01)?', 'X', t).replace('\\n', ' ').replace('[', '').replace(']', '')
         out.append(re.sub(r'\s+', ' ', t).strip().rstrip('.') + '.')
@@ -196,12 +250,12 @@ for b in B:
         t = ('Season 9 Sigil Art (level 3): ' if n in SA else 'Season 9 Cloud Script: ') + sigtxt(src)
         d['desc'][k] = t + (' Season 8 Soul Jade: ' + d['desc'][k] if k in d['desc'] else '')
 d['season']['facts'].insert(2, 'The game text lists 60 Sigil Arts and 150 Cloud Scripts. Sigil Arts trigger on a cooldown; Cloud Scripts modify them by family (Spell, Boon, Fury/Rage, Yin-Yang, Freeze) or by slot position (Chain Release, Double Echo, Linked Engine). Full list: notes/season9-sigils.md in the repo.')
-d['season']['watch'][0] = 'Boon Sigil Arts (Weapon Sigil, Skill Sigil, Magic Enhance, Spirit Enhance) stack to 30 and overflow into a second bonus. Boon Extension and Yin-Yang Boon make them last longer.'
+d['season']['watch'][1] = 'Boon Sigil Arts (Weapon Sigil, Skill Sigil, Magic Enhance, Spirit Enhance) stack to 30 and overflow into a second bonus. Boon Extension and Yin-Yang Boon make them last longer.'
 
 # Season 9 is a new season (user, 2026-12-08): known builds (wiki or community) -> untested, since nobody has
 # tested them this season; our own theory builds -> draft.
 for b in B:
-    b['r9'] = 'draft' if b.get('only') == 9 or (b['r'] == 'draft' and not b.get('src')) else 'untested'
+    b['r9'] = 'draft' if (b.get('only') == 9 and not b.get('src')) or (b['r'] == 'draft' and not b.get('src')) else 'untested'
     # Past-season ratings, oldest first. Only Season 8 for now.
     prev = b['r'] if b['r'] in ('broken', 'strong', 'ok', 'bad') else b.get('claim')
     if prev: b['prev'] = [prev]
