@@ -295,7 +295,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "cp",
@@ -407,7 +409,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Fire Mastery. Cloud Scripts: Spirit Reserve, Secondary Arcana, Elemental Orb."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "cp",
@@ -518,7 +522,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "cp",
@@ -639,13 +645,15 @@
     "pri": "Sigil Arts: Skill Sigil, Inner Force Recovery, Meteor Sigil. Cloud Scripts: Spell Enhance, Growth Cooldown, Rapid Cooldown."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "cp",
    "n": "Stunlock",
    "m": "Primary skill",
-   "r": "broken",
+   "r": "strong",
    "asc": [
     "Chained Duration",
     "Energy Bolt",
@@ -754,8 +762,10 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "strong",
-   "prev": "broken"
+   "r9": "untested",
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "cp",
@@ -865,7 +875,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "ab",
@@ -985,13 +997,15 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "ab",
    "n": "Unkillable Infinite Dual-Wield",
    "m": "Weapon",
-   "r": "broken",
+   "r": "strong",
    "asc": [
     "Sharpshooter",
     "Golden Comeback",
@@ -1098,8 +1112,10 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "strong",
-   "prev": "broken"
+   "r9": "untested",
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "ab",
@@ -1219,7 +1235,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "ab",
@@ -1330,7 +1348,9 @@
     "pri": "Sigil Arts: Skill Sigil, Inner Force Recovery, Meteor Sigil. Cloud Scripts: Spell Enhance, Growth Cooldown, Rapid Cooldown."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "ab",
@@ -1440,7 +1460,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "ab",
@@ -1558,7 +1580,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "qy",
@@ -1667,7 +1691,9 @@
     "pri": "Sigil Arts: Skill Sigil, Inner Force Recovery, Meteor Sigil. Cloud Scripts: Spell Enhance, Growth Cooldown, Rapid Cooldown."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "qy",
@@ -1785,7 +1811,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "qy",
@@ -1906,7 +1934,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "qy",
@@ -2014,13 +2044,15 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "qy",
    "n": "All or Nothing Leap Chain",
    "m": "Primary skill",
-   "r": "broken",
+   "r": "strong",
    "asc": [
     "Regen Hit 2",
     "Iron Scud",
@@ -2129,8 +2161,10 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "strong",
-   "prev": "broken"
+   "r9": "untested",
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "ll",
@@ -2257,7 +2291,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "ll",
@@ -2376,7 +2412,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "ll",
@@ -2489,7 +2527,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "ll",
@@ -2599,7 +2639,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Lightning Mastery. Cloud Scripts: Spirit Reserve, Secondary Arcana, Elemental Orb."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "ll",
@@ -2718,7 +2760,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "ll",
@@ -2835,7 +2879,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "ll",
@@ -2956,7 +3002,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "ll",
@@ -3069,7 +3117,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Corrosion Mastery. Cloud Scripts: Weapon Boon, Boon Extension, Elemental Orb."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "tao",
@@ -3187,7 +3237,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "tao",
@@ -3302,7 +3354,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "tao",
@@ -3425,7 +3479,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "tao",
@@ -3533,7 +3589,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "tao",
@@ -3655,7 +3713,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "tao",
@@ -3773,7 +3833,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "qs",
@@ -3895,7 +3957,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "qs",
@@ -4005,7 +4069,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "qs",
@@ -4124,7 +4190,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "qs",
@@ -4240,7 +4308,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "xz",
@@ -4358,7 +4428,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "xz",
@@ -4473,7 +4545,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "xz",
@@ -4590,7 +4664,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "xz",
@@ -4702,7 +4778,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "xz",
@@ -4818,7 +4896,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "li",
@@ -4934,7 +5014,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "li",
@@ -5049,7 +5131,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Fire Mastery. Cloud Scripts: Weapon Boon, Boon Extension, Elemental Orb."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "li",
@@ -5157,7 +5241,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "li",
@@ -5273,7 +5359,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "zx",
@@ -5391,7 +5479,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "zx",
@@ -5503,7 +5593,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "zx",
@@ -5618,7 +5710,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "zx",
@@ -5730,7 +5824,9 @@
     "pri": "Sigil Arts: Skill Sigil, Inner Force Recovery, Meteor Sigil. Cloud Scripts: Spell Enhance, Growth Cooldown, Rapid Cooldown."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "nona",
@@ -5850,7 +5946,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "nona",
@@ -5958,7 +6056,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Fire Mastery. Cloud Scripts: Spirit Reserve, Secondary Arcana, Elemental Orb."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "nona",
@@ -6077,7 +6177,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "nona",
@@ -6197,7 +6299,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "lyn",
@@ -6305,7 +6409,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "lyn",
@@ -6422,7 +6528,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "lyn",
@@ -6542,7 +6650,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "lyn",
@@ -6658,7 +6768,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "lyn",
@@ -6768,7 +6880,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "momo",
@@ -6885,7 +6999,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "momo",
@@ -6992,7 +7108,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "momo",
@@ -7110,7 +7228,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "momo",
@@ -7218,7 +7338,9 @@
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "cj",
@@ -7893,7 +8015,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "ll",
@@ -7990,7 +8114,9 @@
    "id": "ll-wind-god-pendant-secondary-spam",
    "chk": "Season 8, Dec 2026",
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "ll",
@@ -8109,7 +8235,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "cp",
@@ -8433,7 +8561,9 @@
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "cj",
@@ -8553,7 +8683,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "tao",
@@ -8675,7 +8807,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "strong"
+   "prev": [
+    "strong"
+   ]
   },
   {
    "h": "momo",
@@ -8781,7 +8915,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "lyn",
@@ -8899,7 +9035,9 @@
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "r9": "untested",
-   "prev": "ok"
+   "prev": [
+    "ok"
+   ]
   },
   {
    "h": "qy",
@@ -9998,7 +10136,10 @@
    },
    "id": "qy-oppressor-blood-pact-leap",
    "chk": "Season 8, Dec 2026",
-   "r9": "draft"
+   "r9": "untested",
+   "prev": [
+    "bad"
+   ]
   },
   {
    "h": "tao",
@@ -10793,7 +10934,9 @@
    "id": "qs-tornado-slam",
    "chk": "Season 8, Dec 2026",
    "r9": "untested",
-   "prev": "broken"
+   "prev": [
+    "broken"
+   ]
   },
   {
    "h": "cj",
@@ -14015,79 +14158,79 @@
   "Radioactive Gauntlet",
   "Thunderclap Gloves",
   "Crimson Firescale",
-  "Deafening Mortar",
   "Scorching Rounds",
+  "Deafening Mortar",
   "Lightning Ksana",
   "Lightning Blast",
   "Poisonous Ghost",
+  "Piercing Flame",
+  "Frenzied Shark",
   "Concealed Ammo",
   "Double Caliber",
   "Armillary Sash",
-  "Piercing Flame",
-  "Frenzied Shark",
-  "Thunder Storm",
   "Flowing Light",
-  "Dragon Breath",
   "Aura of Venom",
+  "Dragon Breath",
   "Star Devourer",
+  "Thunder Storm",
+  "Phoenix Roar",
+  "Tiger Cannon",
   "Cloud Weaver",
   "Laser Gloves",
-  "Dragonchaser",
-  "Tiger Cannon",
-  "Angelic Aura",
-  "Bloody Drill",
-  "Rainbow Arch",
   "Storm Chaser",
-  "Phoenix Roar",
-  "Crane Chant",
-  "Strike Wing",
-  "Viper Sight",
-  "Fire Dragon",
+  "Dragonchaser",
+  "Angelic Aura",
+  "Rainbow Arch",
+  "Bloody Drill",
   "Drift Shard",
+  "Strike Wing",
+  "Crane Chant",
   "Bone Dragon",
+  "Viper Sight",
   "Jet Octopus",
-  "Woodpecker",
-  "Glimmering",
+  "Fire Dragon",
   "Cloud Edge",
+  "Glimmering",
   "Golden Bow",
+  "Woodpecker",
   "Fire Tower",
-  "Demonlore",
-  "Star Ring",
-  "Wild Hunt",
-  "Wheel Saw",
-  "Porcupine",
+  "Dual Fang",
+  "Wolfbrush",
   "Red Prime",
-  "Icy Spear",
+  "Arc Light",
+  "Wolf Gaze",
   "Meltpaint",
   "Big Hippo",
-  "Wolfbrush",
-  "Dual Fang",
   "Clawspray",
-  "Wolf Gaze",
-  "Arc Light",
+  "Wild Hunt",
+  "Icy Spear",
+  "Porcupine",
+  "Star Ring",
+  "Demonlore",
+  "Wheel Saw",
   "Talisman",
+  "Revealer",
   "Purgator",
   "Illusion",
-  "Revealer",
   "Shrieker",
-  "Goshawk",
-  "Hexagon",
-  "Justice",
   "Foundry",
-  "Rainbow",
+  "Jackpot",
   "Tracker",
-  "Starfly",
+  "Cavalry",
+  "Goshawk",
+  "Firefly",
+  "Justice",
   "Tempest",
   "Scalpel",
-  "Cavalry",
-  "Jackpot",
-  "Firefly",
+  "Rainbow",
+  "Starfly",
+  "Hexagon",
   "Sunder",
-  "Argus",
-  "Prism",
   "Pupil",
   "Sting",
   "Brick",
+  "Argus",
+  "Prism",
   "Hell"
  ],
  "talents": {

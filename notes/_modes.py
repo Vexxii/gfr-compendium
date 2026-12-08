@@ -39,7 +39,8 @@ for b in d['builds']:
         if b['r'] != 'draft': b['claim'] = b['r']
         b['r'] = 'untested'
 # Ratings set by the user (2026-12-03), replacing the draft rating.
-RATE = {'Wind God Pendant Secondary Spam': 'strong', 'Tornado Slam': 'broken'}
+RATE = {'Wind God Pendant Secondary Spam': 'strong', 'Tornado Slam': 'broken',
+        'Stunlock': 'strong', 'Unkillable Infinite Dual-Wield': 'strong', 'All or Nothing Leap Chain': 'strong', 'Oppressor Blood Pact Leap': 'bad'}
 assert set(RATE) <= have, set(RATE) - have
 for b in d['builds']:
     if b['n'] in RATE: b['r'] = RATE[b['n']]

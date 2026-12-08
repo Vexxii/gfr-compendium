@@ -202,13 +202,9 @@ d['season']['watch'][0] = 'Boon Sigil Arts (Weapon Sigil, Skill Sigil, Magic Enh
 # tested them this season; our own theory builds -> draft.
 for b in B:
     b['r9'] = 'draft' if b.get('only') == 9 or (b['r'] == 'draft' and not b.get('src')) else 'untested'
-    prev = b['r'] if b['r'] in ('broken', 'strong', 'ok') else b.get('claim')
-    if prev: b['prev'] = prev
-# Season 9 ratings from our own play.
-R9 = {'Stunlock': 'strong', 'Unkillable Infinite Dual-Wield': 'strong', 'All or Nothing Leap Chain': 'strong', 'Oppressor Blood Pact Leap': 'bad'}
-for b in B:
-    if b['n'] in R9: b['r' if b.get('only') == 8 else 'r9'] = R9.pop(b['n'])
-assert not R9, R9
+    # Past-season ratings, oldest first. Only Season 8 for now.
+    prev = b['r'] if b['r'] in ('broken', 'strong', 'ok', 'bad') else b.get('claim')
+    if prev: b['prev'] = [prev]
 # Season 9 view only: drop notes about replaying older seasons (user doesn't care about them, 2026-12-08).
 for b in B:
     if b.get('s9'):

@@ -62,7 +62,8 @@ input[type=search]{font:16px Barlow,sans-serif;padding:8px 12px;border:1px solid
 .ch h3{font-size:24px}
 .who{font-size:14px;color:var(--mute)}
 .tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;border:1px solid var(--c);color:var(--c);white-space:nowrap}
-.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.pbar{display:inline-flex;gap:2px}.pbar i{width:9px;height:7px;border-radius:2px;background:var(--mute);opacity:.25}.pbar i.on{background:var(--c);opacity:1}
 .card p{margin:0;font-size:15px}
 dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:4px 10px;font-size:14px}
 dt{color:var(--mute);font-weight:600}
@@ -143,7 +144,7 @@ a{color:var(--rare)}
       <span><i class="pip" style="--c:var(--leg)"></i>Broken</span>
       <span><i class="pip" style="--c:var(--rare)"></i>Strong</span>
       <span><i class="pip" style="--c:var(--norm)"></i>Solid</span>
-      <span title="Known builds (wiki or community) we have not tested this season. The S8 tag shows how it rated last season"><i class="pip" style="--c:var(--unt)"></i>Untested</span>
+      <span title="Known builds (wiki or community) we have not tested this season. The 4-segment bar shows its average rating in past seasons (Bad 1 to Broken 4)"><i class="pip" style="--c:var(--unt)"></i>Untested</span>
       <span title="Tested this season and underperforms"><i class="pip" style="--c:var(--bad)"></i>Bad</span>
       <span title="Theory builds we are working out"><i class="pip" style="--c:var(--draft)"></i>Draft</span>
     </div>
@@ -206,7 +207,8 @@ const JCOL={'Weapon':'#ff6a3d','Primary skill':'#e35ae3','Secondary skill':'#3fd
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const RC={broken:'var(--leg)',strong:'var(--rare)',ok:'var(--norm)',untested:'var(--unt)',draft:'var(--draft)',bad:'var(--bad)'};
 const RL={broken:'Broken',strong:'Strong',ok:'Solid',untested:'Untested',draft:'Draft',bad:'Bad'};
-const ORD={broken:0,strong:1,ok:2,bad:3,untested:4,draft:5};const pv=b=>b.r==='untested'&&b.prev?ORD[b.prev]:9;const PWO={S:0,'S/A':1,A:2,'B+':3,B:4,C:5},pwo=b=>b.pw?PWO[b.pw[0]]??6:7;
+const ORD={broken:0,strong:1,ok:2,bad:3,untested:4,draft:5};const LV={bad:1,ok:2,strong:3,broken:4},LR=['','bad','ok','strong','broken'],pavg=b=>{const v=(b.prev||[]).map(r=>LV[r]).filter(Boolean);return v.length?v.reduce((x,y)=>x+y)/v.length:0},pv=b=>b.r==='untested'?4-pavg(b):9;
+const pbar=b=>{const a=pavg(b);if(!a)return '';const n=Math.round(a),c=RC[LR[n]];return `<span class="pbar" style="--c:${c}" title="Previous seasons: ${b.prev.map((r,i)=>'S'+(8-b.prev.length+1+i)+' '+RL[r]).join(', ')}${b.claim?' (community rating)':''}" aria-label="Previous seasons average: ${RL[LR[n]]}">${[1,2,3,4].map(i=>`<i${i<=n?' class="on"':''}></i>`).join('')}</span>`};const PWO={S:0,'S/A':1,A:2,'B+':3,B:4,C:5},pwo=b=>b.pw?PWO[b.pw[0]]??6:7;
 const st={hero:null,m:'All',r:'All',e:'Any mode',q:'',season:'Season 8'};
 const inS=b=>!b.only||('Season '+b.only)===st.season;
 const heroOn=h=>h.dlc!=='Lunar Melody'||st.season==='Season 9';
@@ -260,7 +262,7 @@ function render(){
   if(st.jump!=null&&list.indexOf(D.builds[st.jump])>=9)st.all=true;
   const shown=st.all?list:list.slice(0,9),moreBtn=list.length>9?`<button type="button" class="seemore" id="seemore">${st.all?'Show fewer ▴':`See all ${list.length} builds ▾`}</button>`:'';
   g.innerHTML=list.length?shown.map(b=>{const id=D.builds.indexOf(b),o=open.has(id),s8=b.s8,pic=[...(b.asc||[]),...(b.bls||[])].filter(iurl);
-  return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span>${st.season==='Season 9'&&b.r==='untested'&&b.prev?`<span class="tag" style="--c:${RC[b.prev]}" title="${b.claim?'Season 8 community rating, not tested by us':'Our Season 8 rating'}">S8 ${RL[b.prev]}</span>`:''}<span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.mode?`<span class="tag" style="--c:${b.mode==='Endless'?'var(--leg)':'var(--norm)'}" title="${esc(b.mnote)}">${b.mode==='Endless'?'Endless':'R10'} only</span>`:''}${b.pw?`<span class="tag" style="--c:var(--rare)" title="Estimated from the creator's claim: ${esc(b.pw[1])}">Power ${esc(b.pw[0])}</span>`:''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
+  return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span>${st.season==='Season 9'&&b.r==='untested'?pbar(b):''}<span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.mode?`<span class="tag" style="--c:${b.mode==='Endless'?'var(--leg)':'var(--norm)'}" title="${esc(b.mnote)}">${b.mode==='Endless'?'Endless':'R10'} only</span>`:''}${b.pw?`<span class="tag" style="--c:var(--rare)" title="Estimated from the creator's claim: ${esc(b.pw[1])}">Power ${esc(b.pw[0])}</span>`:''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
   <div class="strip" title="Ascensions and blessings">${pic.map(n=>ico(n)).join('')}</div>
   <div class="det">
    <div><h4>Ascensions, in pick order</h4>${b.asc&&b.asc.length?chips(b.asc,b.core,1)+(b.ascnote?`<p class="note" style="margin-top:8px">${esc(b.ascnote)}</p>`:'')+(b.core?`<p class="note" style="margin-top:8px">Gold outline = core: take ${b.core>1?'these':'this'} the moment ${b.core>1?'they show':'it shows'} up. The rest are in the wiki's suggested order.</p>`:'<p class="note" style="margin-top:8px">Not ranked yet: the source gives no priority.</p>'):'<p class="note">None listed.</p>'}</div>
