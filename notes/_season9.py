@@ -180,9 +180,10 @@ for b in B:
 d['season']['facts'].insert(2, 'The game text lists 60 Sigil Arts and 150 Cloud Scripts. Sigil Arts trigger on a cooldown; Cloud Scripts modify them by family (Spell, Boon, Fury/Rage, Yin-Yang, Freeze) or by slot position (Chain Release, Double Echo, Linked Engine). Full list: notes/season9-sigils.md in the repo.')
 d['season']['watch'][0] = 'Boon Sigil Arts (Weapon Sigil, Skill Sigil, Magic Enhance, Spirit Enhance) stack to 30 and overflow into a second bonus. Boon Extension and Yin-Yang Boon make them last longer.'
 
-# Season 9 is a new season: nothing is tested yet. Community builds -> untested, everything else -> draft (user, 2026-12-08).
+# Season 9 is a new season (user, 2026-12-08): known builds (wiki or community) -> untested, since nobody has
+# tested them this season; our own theory builds -> draft.
 for b in B:
-    b['r9'] = 'untested' if b.get('src') else 'draft'
+    b['r9'] = 'draft' if b.get('only') == 9 or (b['r'] == 'draft' and not b.get('src')) else 'untested'
 for b in B:
     if 'id' not in b:
         b['id'] = re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', (b['h'] + '-' + b['n']).lower())).strip('-')
