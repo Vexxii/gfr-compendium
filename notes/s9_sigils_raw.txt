@@ -1,0 +1,596 @@
+# s9seal 300 ids; fields ['intro', 'name']
+52401 name: Rapid Cooldown
+52401_1 intro: Sigil Art CD reduced by $ChangeColdTime*0.01%\n$Gallery(per [Cloud Script] of this type, an extra -5% CD)
+52402 name: Furious Reload
+52402_1 intro: During [Fury], weapon Reload Time is reduced by $SwitchBulletReduceRate%\n$Gallery (for each duplicate [Cloud Script], Reload Time is additionally reduced by 30%)
+52404 name: Spell Buildup
+52404_1 intro: For each non-[Spell] Sigil Art carried, the leftmost [Spell] Sigil Art's DMG increases by $PerDamAdd*0.01*Ascension Level\n$Gallery(+50 DMG per copy of this [Cloud Script])
+52405 name: Spell Enhance
+52405_1 intro: All [Spell] Sigil Arts equally share a $DamAddRatio% DMG Bonus\n$Gallery(per [Cloud Script] of this type, an extra +50% DMG)
+52406 name: Element Conversion
+52406_1 intro: Non-attribute Primary and Secondary Skills' DMG Type is converted to match the leftmost [Element] Sigil Art, and that DMG Type's Element counter effect increases by $ElementRestraint*0.01%\n$Gallery(+20% Element counter effect per copy of this [Cloud Script])
+52412 name: Spell Core
+52412_1 intro: After a [Spell] Sigil Art hits the same enemy 3 times, imprisons it for $ControlTime seconds; if the enemy is already under a control effect (Imprison, Launch, Stagger), deals $AddDam*0.01% Sigil Art DMG\n$Gallery(Each [Cloud Script] of this kind grants an extra 100% Sigil Art DMG)
+52414 name: Fury Blast
+52414_1 intro: During [Fury], the primary weapon's Magazine is replaced with a Special Ammo Magazine (excluding charge weapons, Melee Weapons, Ejectors, Staffs, etc.); firing shoots out all bullets in the Special Ammo Magazine, and weapon Final DMG -40%. The Special Ammo Magazine holds $BulletNum bullets\n$Gallery(Each of this [Cloud Script] grants 2 extra bullets)
+52418 name: Critical Refund
+52418_1 intro: On Critical hit, a random Sigil Art [Refund]s $ColdTimeMul*0.01s of CD (CD 1s)\n$Gallery(For each of this [Cloud Script], additionally [Refund] 1s)
+52419 name: Weapon Boon
+52419_1 intro: Per active [boon] Sigil Art, +$PrecisionAndStabilityAdd*0.01% Weapon Accuracy and Stability, +$DamAdd*0.01% Final DMG of Weapon DMG\n$Gallery(per copy of this [Cloud Script], +10% Weapon Accuracy and Stability, +2% Final DMG)
+52420 name: Spell Volley
+52420_1 intro: [Spell] Sigil Art Projectiles +$PerAddNumRatio%\n$Gallery(Each [Cloud Script] of this kind grants an extra 10% Projectiles)
+52422 name: Spirit Reserve
+52422_1 intro: Per 3 [Cloud Scripts] carried, Secondary Skill capacity +$ExtraAdd\n$Gallery(per copy of this [Cloud Script], Secondary Skill capacity +1)
+52423 name: Boon Extension
+52423_1 intro: +$Extension% duration for [boon] Sigil Arts\n$Gallery(per copy of this [Cloud Script], +10% duration)
+52424 name: Boon Enhance
+52426 name: Primary Enhance
+52426_1 intro: Each time 1 Sigil Art is [Refunded] or [Hasted], Primary Skill DMG +$DamAdd%, lasting 5s (up to $MaxLimit%)\n$Gallery(+2.5% Primary Skill DMG and +50% bonus limit per copy of this [Cloud Script])
+52427 name: Multiple Spells
+52427_1 intro: When carrying only 1 [Spell] Sigil Art, that Sigil Art gains 2 stacks of [Multiple Release]
+52428 name: Survival Enhance
+52428_1 intro: +$AddRatio% base value for all [General] Sigil Arts\n$Gallery(For each identical [Cloud Script], +50% additional base value)
+52429 name: Elemental Haste
+52430 name: Elemental Orb
+52430_1 intro: When inflicting an Elemental Effect, triggers $BallCount Elemental Orbs of the same Element, with a 5s CD; after triggering an [Element] Sigil Art, the CD is immediately Reset\n$Gallery(per copy of this [Cloud Script], +1 Elemental Orb generated on trigger)
+52431 name: Fury Extension
+52431_1 intro: During [Fury], Refunds $EnergyAdd [Rage] per second\n$Gallery(For each of this [Cloud Script], additionally Refunds 2 [Rage] per second)
+52432 name: Elemental Effect
+52432_1 intro: Elemental Effect Chance increased by ($AddRatio%+$ExtraRatio%*number of Sigil Arts with [Haste])\n$Gallery (each copy of this [Cloud Script] additionally increases Elemental Effect Chance by (20%+5%*number of Sigil Arts with [Haste]))
+52433 name: Furious Volley
+52433_1 intro: During [Fury], actively using a Secondary Skill will consume 1 [Rage] and additionally cast 1 Secondary Skill dealing $DamRatio*0.01% Final DMG (up to 5 extra casts per single use). For every 5 Secondary Skills actively used, the [Rage] cost of subsequent casts doubles\n$Gallery (for each of this [Cloud Script], the Final DMG of additionally cast Secondary Skills +50%)
+52434 name: Fury Duration
+52434_1 intro: After [Fury] ends, the bonus effect of [Fury] lasts for an additional $ExtraTime*0.01s\n$Gallery(Per 1 of this [Cloud Script], the bonus effect lasts 4s longer)
+52438 name: Boon Execute
+52438_1 intro: Each time a [boon] Sigil Art is triggered, gain 1 stack of [Execute] lasting as long as that Sigil Art's effect (up to 20 stacks). Final DMG dealt to Bosses increases by (10 x [Execute] stacks)%; when dealing DMG to Normal enemies/Elites, if their HP is below ([Execute] stacks)%, finish them off. Default $BaseCnt stacks of [Execute]\n$Gallery(per copy of this [Cloud Script], +5 default [Execute] stacks)
+52440 name: Yin-Yang Boon
+52440_1 intro: [boon] Sigil Arts are granted [Yin-Yang]:\nYin: switches to [Yang] after triggering;\nYang: buff duration +$AddStateTimeRate*0.01%\n$Gallery(Each of this [Cloud Script] additionally increases buff duration by 40%)
+52441 name: Freeze Refund
+52441_1 intro: When a Sigil Art enters [Freeze], CD [Refund] $SubCDTime*0.01%\n$Gallery(Per 1 of this [Cloud Script], CD [Refund] an extra 20%)
+52442 name: Fury Core
+52442_1 intro: During [Fury], Sigil Art CD additionally -15%, and [Rage] can be recovered
+52444 name: Yin-Yang Switch
+52444_1 intro: After a Sigil Art enters [Yin], has a $Prob*0.01% chance to immediately switch to [Yang]\n$Gallery(per copy of this [Cloud Script], +10% switch chance)
+52445 name: Freeze Weapon
+52446 name: Weapon Resources
+52446_1 intro: Per [Cloud Script] carried, Weapon Skill resource cap -$PerCount% (up to -60%)\n$Gallery(per copy of this [Cloud Script], Weapon resource cap -1% additionally)
+52448 name: Boon Core
+52448_1 intro: Every 6 [Boon] Sigil Arts triggered, the 2 Sigil Arts with the longest remaining CD [Refund] 100% of their CD
+52449 name: Slot Expansion
+52449_1 intro: Obtain 1 Sigil Art slot
+52450 name: Freeze Release
+52451 name: Freeze Boon
+52451_1 intro: When a Sigil Art enters or exits [Freeze], all DMG dealt by the player +$DamAdd% (up to $DamMax%), lasting 5s\n$Gallery (For each of this [Cloud Script], DMG Bonus additionally increased by 10%, and the bonus cap increased by 100%)
+52452 name: Freeze Weapon
+52453 name: Rage Recovery
+52453_1 intro: [Rage] cap +50; when a Sigil Art triggers, gain 3 [Rage]
+52455 name: Furious Haste
+52455_1 intro: Upon entering [Fury], all Sigil Arts gain [Haste] for $EnterAccel*0.01s; per 10 [Rage] consumed, all Sigil Arts gain [Haste] for $PerCostAccel*0.01s\n$Gallery (for each of this [Cloud Script], the [Haste] duration increases by 4s/1s respectively)
+52456 name: Primary Haste
+52456_1 intro: Per [Cloud Script] carried, Primary Skill CD -$PerReduceRate% (up to 60%)\n$Gallery(Each [Cloud Script] of this kind grants an extra 1% CD reduction)
+52459 name: Chain Release II
+52459_1 intro: When the Sigil Art in slot 2 triggers, the Sigil Art in slot 1 [ Refund ]s 100% of its CD
+52460 name: Chain Release III
+52460_1 intro: When the Sigil Art in slot 3 triggers, the Sigil Art in slot 2 [ Refund ]s 100% of its CD
+52461 name: Chain Release IV
+52461_1 intro: When the Sigil Art in slot 4 triggers, the Sigil Art in slot 3 [Refund]s 100% of its CD
+52462 name: Chain Release V
+52462_1 intro: When the Sigil Art in slot 5 triggers, the Sigil Art in slot 4 [Refund]s 100% of its CD
+52463 name: Multiple Release
+52463_1 intro: After a Sigil Art triggers, there is a $Rate*0.01% chance to gain 1 stack of temporary [Multiple Release] and gain [Freeze] lasting 80% of its own CD\n$Gallery(For each of this [Cloud Script], chance +50%)
+52464 name: High Velocity Combo
+52464_1 intro: Sigil Arts with a base CD of 6s or less have a $Prob% chance to gain 1 temporary stack of [Multiple Release] when triggered\n$Gallery (per copy of this [Cloud Script], the chance to gain a temporary [Multiple Release] is additionally increased by 35%)
+52465 name: Slow Refund
+52465_1 intro: For Sigil Arts with a base CD of no less than 12s, after triggering, has a $Prob% chance to [Refund] 50% of the CD\n$Gallery (for each of this [Cloud Script], the [Refund] chance increases by an additional 35%)
+52466 name: Double Echo I
+52466_1 intro: When the Sigil Art in slot 1 triggers, has a $Prob% chance to gain 1 stack of temporary [Multiple Release]\n$Gallery(+50% chance per 1 of this [Cloud Script])
+52467 name: Double Echo II
+52467_1 intro: When the Sigil Art in slot 2 triggers, has a $Prob% chance to gain 1 temporary stack of [Multiple Release]\n$Gallery (for each of this [Cloud Script], the chance increases by 50%)
+52468 name: Double Echo III
+52468_1 intro: When the Sigil Art in slot 3 triggers, there is a $Prob% chance to gain 1 temporary stack of [Multiple Release]\n$Gallery (per copy of this [Cloud Script], the chance increases by 50%)
+52469 name: Double Echo IV
+52469_1 intro: When the Sigil Art in slot 4 is triggered, $Prob% chance to gain 1 temporary stack of [Multiple Release]\n$Gallery(For each of this [Cloud Script], chance +50%)
+52470 name: Double Echo V
+52470_1 intro: When the Sigil Art in slot 5 triggers, $Prob% chance to Obtain 1 temporary [Multiple Release] stack\n$Gallery (per 1 of this [Cloud Script], +50% chance)
+52471 name: Linked Engine I
+52471_1 intro: When the slot 1 Sigil Art triggers, other Sigil Arts [Refund] $ReduceCDRatio*0.01% of CD\n$Gallery (For each of this [Cloud Script], additionally [Refund] 10% of CD)
+52472 name: Linked Engine II
+52472_1 intro: When the slot 2 Sigil Art triggers, other Sigil Arts [Refund] $ReduceCDRatio*0.01% of CD\n$Gallery (For each of this [Cloud Script], additionally [Refund] 10% of CD)
+52473 name: Linked Engine III
+52473_1 intro: When the slot 3 Sigil Art triggers, other Sigil Arts [Refund] $ReduceCDRatio*0.01% of CD\n$Gallery(For each of this [Cloud Script], additionally [Refund] 10% of CD)
+52474 name: Linked Engine IV
+52474_1 intro: When the slot 4 Sigil Art triggers, other Sigil Arts [Refund] $ReduceCDRatio*0.01% of CD\n$Gallery(For each of this [Cloud Script], additionally [Refund] 10% of CD)
+52475 name: Linked Engine V
+52475_1 intro: When the Sigil Art in slot 5 triggers, other Sigil Arts [ Refund] $ReduceCDRatio*0.01% of their CD\n$Gallery (for each copy of this [Cloud Script], additionally [ Refund] 10% of CD)
+52476 name: Freeze Reduction
+52476_1 intro: Reduces the [Freeze] duration gained by Sigil Arts by $ReduceTimeRate*0.01%\n$Gallery (for each of this [Cloud Script], additionally reduces Freeze duration by 15%)
+52477 name: Charging Bullet
+52477_1 intro: If no Sigil Art is triggered within 1s, gain 1 stack of [Momentum] (up to 40 stacks), Reset when switching stages
+52478 name: Copper Firepower
+52478_1 intro: For every 200 Copper Coins, Final DMG +$HarmRaido*0.01%\n$Gallery(Final DMG additionally +0.1% for each [Cloud Script])
+52479 name: Slot Activation I
+52479_1 intro: Sigil Art in slot 1 gains 1 stack of [Multiple Release]
+52480 name: Slot Activation II
+52480_1 intro: Sigil Art in slot 2 gains 1 stack of [Multiple Release]
+52481 name: Slot Activation III
+52481_1 intro: Sigil Art in slot 3 gains 1 stack of [Multiple Release]
+52482 name: Slot Activation IV
+52482_1 intro: Sigil Art in slot 4 gains 1 stack of [Multiple Release]
+52483 name: Slot Activation V
+52483_1 intro: Sigil Art in slot 5 gains 1 stack of [Multiple Release]
+52484 name: Lucky Seven
+52484_1 intro: When a Sigil Art triggers, there is a 7% chance to obtain 7 stacks of temporary [ Multiple Release ]
+52485 name: Sigil Chest
+52485_1 intro: Discarded immediately upon obtainment, and randomly obtain 3 different Sigil Arts
+52486 name: Cloud Script Copy
+52486_1 intro: Immediately discarded after obtaining, and Obtain 5 copies of Owned [Cloud Scripts] that have not reached their quantity cap
+52487 name: Cloud Script Pouch
+52487_1 intro: Immediately discarded upon Obtaining, while randomly Obtaining 3 different [Cloud Scripts] of random quality. High chance of Obtaining high-quality [Cloud Scripts]
+52488 name: Cloud Script Gift Box
+52488_1 intro: Immediately discarded upon Obtaining, while randomly Obtaining 3 different [Cloud Scripts] of random quality. Low chance of Obtaining high-quality [Cloud Scripts]
+52489 name: Occult Firepower
+52489_1 intro: For each Normal/Rare/Legendary Occult Scroll owned, all DMG dealt increases by $ComHarmRaido*0.01%/$RareHarmRaido*0.01%/$TaleHarmRaido*0.01%\n$Gallery(all DMG dealt additionally +0.5%/1%/2% for each [Cloud Script])
+52490 name: Life Firepower
+52490_1 intro: For each 1 point of HP owned, all DMG dealt increases by $HarmRaido*0.01%\n$Gallery(all DMG dealt +0.3% for each [Cloud Script])
+52491 name: Thaw Nexus
+52491_1 intro: When a Sigil Art gains [Freeze], there is a $UnColdRaido% chance to unfreeze immediately\n$Gallery(Per 1 of this [Cloud Script], unfreeze chance +10%)
+52492 name: Freeze Boon
+52493 name: Freeze Haste
+52493_1 intro: After a Sigil Art unfreezes, gain [Haste] for $Time*0.01s\n$Gallery (for each identical [Cloud Script], the [Haste] duration increases by 3s)
+52495 name: Freeze Release
+52495_1 intro: Sigil Arts gain 1/3 points of count on trigger/unfreeze respectively. After reaching 10 points of count, the next Sigil Art to trigger gains $TriggerTimes stacks of temporary [Multiple Release]
+52496 name: Extreme Yin
+52496_1 intro: When a Sigil Art enters [Yin], there is a $Prob% chance to [Refund] $Ratio*0.01% of its own CD\n$Gallery(For each of this [Cloud Script], additionally gain a 30% chance)
+52497 name: Yin-Yang Refund
+52498 name: Extreme Yin Release
+52498_1 intro: When a Sigil Art is in [Yang], it has a $Rate*0.01% chance to Obtain 1 stack of temporary [Multiple Release] when triggered\n$Gallery(chance of obtaining temporary [Multiple Release] +50% per 1 of this [Cloud Script])
+52499 name: Spell Expansion
+52499_1 intro: [Spell] Sigil Art gains an additional enhancement effect
+52500 name: Boon Enhance
+52500_1 intro: [Boon] Sigil Arts' base values +$BaseAttMul*0.01%, and additionally +$AttMul*0.01% during [Fury]\n$Gallery(per copy of this [Cloud Script], base values +10%/10% additionally)
+52501 name: Yin-Yang Haste
+52501_1 intro: When a Sigil Art enters [Yin], gain $YangTime*0.01s of Haste; when a Sigil Art enters [Yang], gain $YinTime*0.01s of Haste\n$Gallery(additionally gain 1/3s of Haste when entering [Yin]/[Yang] per copy of this [Cloud Script] owned)
+52502 name: Extreme Yang
+52502_1 intro: Per 1 Sigil Art in [Yang], all DMG dealt +$PerDamRatio%\n$Gallery(Per 1 of this [Cloud Script], DMG dealt +20%)
+52503 name: Yin-Yang Release
+52503_1 intro: All Sigil Arts are granted [Yin-Yang]:\nYin: Switches to [Yang] after taking effect\nYang: 40% chance to gain 1 temporary [Multiple Release] stack when triggered
+52504 name: Trigger Thaw
+52504_1 intro: If the Sigil Art is triggered while [Freeze], it immediately thaws
+52505 name: Haste Core
+52505_1 intro: +50% [Haste] effect. For every 5s of [Haste] a Sigil Art has, additionally lose 1s of [Haste] per second, while the [Haste] effect is additionally increased by 10%
+52506 name: Multiple Boons
+52506_1 intro: When a [Boon] Sigil Art's state stacks are below $StateCount, Obtain $TriggerAdd stacks of [Multiple Release]\n$Gallery (For each of this [Cloud Script], stack cap +5, and additionally Obtain 1 stack of [Multiple Release])
+52507 name: Yin-Yang Spell
+52507_1 intro: [Spell] Sigil Arts are granted Yin-Yang:\nYin: switches to [Yang] after taking effect\nYang: [Spell] Sigil Arts' projectile count +$AddCount*0.01%\n$Gallery(+25% projectile count per copy of this [Cloud Script] owned)
+52508 name: Fury Enhance
+52508_1 intro: Per 1 [Fury] Cloud Script (up to 8 counted), during [Fury], Final DMG dealt additionally increased by $ResDamAdd*0.01% and Movement Speed additionally increased by $ResSpeedAdd*0.01%\n$Gallery(+2.5% Final DMG and +2% Movement Speed per 1 of this [Cloud Script])
+52509 name: Fury Spell
+52509_1 intro: [Spell] Sigil Arts' DMG +$BaseAttMul*0.01%; during [Fury], DMG additionally +$AttMul*0.01%\n$Gallery (For each of this [Cloud Script], DMG additionally +10%/10%)
+52510 name: Chain Refund II
+52510_1 intro: When the Sigil Art in slot 2 triggers, the Sigil Art in slot 1 [Refund]s 50% of its CD
+52511 name: Chain Refund III
+52511_1 intro: When the Sigil Art in slot 3 triggers, the Sigil Art in slot 2 [Refund]s 50% of its CD
+52512 name: Chain Refund IV
+52512_1 intro: When the Sigil Art in slot 4 triggers, the Sigil Art in slot 3 [Refund]s 50% of its CD
+52513 name: Chain Refund V
+52513_1 intro: When the Sigil Art in slot 5 triggers, the Sigil Art in slot 4 [Refund]s 50% of its CD
+52514_1 intro: +$Time% to [Haste] effect\n$Gallery(+50% additional [Haste] effect for each identical [Cloud Script])
+52515 name: Rage Boon
+52515_1 intro: [Boon] Sigil Arts' base value increases by $BaseAttMul*0.01%. For every 10 [Rage] consumed, the base value additionally increases by $AttMul*0.01% for 1s $Gallery (for each of this [Cloud Script], the base value additionally increases by 10%/5%)
+52516 name: Haste Engine I
+52516_1 intro: [Haste] effect obtained by the Sigil Art in slot 1 increased by $Time%\n$Gallery (each copy of this [Cloud Script] additionally increases [Haste] effect by 100%)
+52517 name: Turbo Engine II
+52517_1 intro: The [Haste] effect gained by the slot 2 Sigil Art is increased by $Time%\n$Gallery(Per this [Cloud Script], [Haste] effect is additionally increased by 100%)
+52518 name: Turbo Engine III
+52518_1 intro: The [Haste] effect obtained by the Sigil Art in slot 3 is increased by $Time%\n$Gallery (for each copy of this [Cloud Script], the [Haste] effect is additionally increased by 100%)
+52519 name: Turbo Engine IV
+52519_1 intro: The [Haste] effect obtained by the Sigil Art in slot 4 increases by $Time%\n$Gallery (for each of this [Cloud Script], the [Haste] effect additionally increases by 100%)
+52520 name: Turbo Engine V
+52520_1 intro: [Haste] effect obtained by the Sigil Art in slot 5 +$Time%\n$Gallery(for each of this [Cloud Script], [Haste] effect additionally +100%)
+52521 name: Dual-Shot Freeze I
+52521_1 intro: The slot 1 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD
+52522 name: Dual-Shot Freeze II
+52522_1 intro: The slot 2 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD
+52523 name: Dual-Shot Freeze III
+52523_1 intro: The slot 3 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD
+52524 name: Dual-Shot Freeze IV
+52524_1 intro: The slot 4 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD
+52525 name: Dual-Shot Freeze V
+52525_1 intro: The slot 5 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD
+52526 name: Dual Yin-Yang I
+52526_1 intro: The slot 1 Sigil Art is granted [Yin-Yang]:\nYin: Switches to [Yang] after triggering;\nYang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered
+52527 name: Dual Yin-Yang II
+52527_1 intro: The slot 2 Sigil Art is granted [Yin-Yang]:\nYin: Switches to [Yang] after triggering;\nYang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered
+52528 name: Dual Yin-Yang III
+52528_1 intro: The slot 3 Sigil Art is granted [Yin-Yang]:\nYin: Switches to [Yang] after triggering;\nYang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered
+52529 name: Dual Yin-Yang IV
+52529_1 intro: The slot 4 Sigil Art is granted [Yin-Yang]:\nYin: Switches to [Yang] after triggering;\nYang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered
+52530 name: Dual Yin-Yang V
+52530_1 intro: The slot 5 Sigil Art is granted [Yin-Yang]:\nYin: Switches to [Yang] after triggering;\nYang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered
+52531 name: Aggressive Boost
+52531_1 intro: [boon] Sigil Art's base value +$BaseAddProb*0.01%, but this bonus is reduced by 2% per stack on itself (down to a minimum of $MinAddProb*0.01%)\n$Gallery(For each of this [Cloud Script] owned, base value additionally +70%, minimum value +10%)
+52532 name: Discard Ritual
+52532_1 intro: Obtain 5 random [discard] Sigil Arts, and gain 5 stacks of [One More Time]. When the stacks are exhausted, discard this Cloud Script
+52533 name: Multiple Arcana
+52533_1 intro: All Sigil Arts lose all sources of CD reduction effects. For every 1% lost by each Sigil Art, there is a $Prob% chance to Obtain 1 stack of temporary [Multiple Release] when triggered\n$Gallery(Per 1 of this [Cloud Script], chance +2%)
+52534 name: Rare Transmutation
+52534_1 intro: Discarded immediately after obtaining, then obtain 1 random Rare [Cloud Script]
+52535 name: Legendary Transmutation
+52535_1 intro: Discarded immediately after obtaining, then obtain 1 random Legendary [Cloud Script]
+52536 name: Mythic Transmutation
+52536_1 intro: Discarded immediately after obtaining, then obtain 1 random Mythic [Cloud Script]
+52540 name: Combo Rhythm I
+52540_1 intro: When participating in defeating an enemy, the Sigil Art in slot 1 [Refund] 100% of its CD (CD 1s)
+52541 name: Combo Rhythm II
+52541_1 intro: When participating in defeating an enemy, the Sigil Art in slot 2 [ Refund ]s 100% of its CD (1s cooldown)
+52542 name: Combo Rhythm III
+52542_1 intro: When participating in defeating an enemy, the Sigil Art in slot 3 [ Refund ]s 100% of its CD (1s cooldown)
+52543 name: Combo Rhythm IV
+52543_1 intro: When participating in defeating an enemy, the Sigil Art in slot 4 [ Refund ]s 100% of its CD (1s cooldown)
+52544 name: Combo Rhythm V
+52544_1 intro: When participating in defeating an enemy, the Sigil Art in slot 5 [ Refund ]s 100% of its CD (1s cooldown)
+52545 name: Seal Arcana
+52545_1 intro: Sigil Art slots -1; all Sigil Arts have a 50% chance to Obtain 1 stack of temporary [Multiple Release] on trigger
+52546 name: Dash Arcana I
+52546_1 intro: On every 3rd Dash, the Sigil Art in slot 1 [Refunds] 100% of its CD
+52547 name: Dash Arcana II
+52547_1 intro: On every 3rd Dash, the Sigil Art in slot 3 [Refunds] 100% of its CD
+52548 name: Dash Arcana III
+52548_1 intro: On every 3rd Dash, the Sigil Art in slot 4 [Refunds] 100% of its CD
+52549 name: Dash Arcana IV
+52549_1 intro: On every 3rd Dash, the Sigil Art in slot 4 [Refunds] 100% of its CD
+52550 name: Dash Arcana V
+52550_1 intro: On every 3rd Dash, the Sigil Art in slot 5 [Refunds] 100% of its CD
+52551 name: Speed Firepower
+52551_1 intro: For each 1% Movement Speed bonus, Final DMG increases by $AddValue*0.01%\n$Gallery(Final DMG additionally +0.1% for each [Cloud Script])
+52552 name: Focus Refund I
+52552_1 intro: When Sigil Arts other than the slot 1 Sigil Art are triggered, the slot 1 Sigil Art [Refund]s 10% of its CD
+52553 name: Focus Refund II
+52553_1 intro: When a Sigil Art other than the one in slot 2 is triggered, the Sigil Art in slot 2 [Refund] 10% of its CD
+52554 name: Focus Refund III
+52554_1 intro: When a Sigil Art other than the one in slot 3 is triggered, the Sigil Art in slot 3 [Refund] 10% of its CD
+52555 name: Focus Refund IV
+52555_1 intro: When a Sigil Art other than the slot 4 Sigil Art triggers, the slot 4 Sigil Art [Refund]s 10% of its CD
+52556 name: Focus Refund V
+52556_1 intro: When a Sigil Art other than the one in slot 5 triggers, the Sigil Art in slot 5 Refunds 10% of its CD
+52557 name: All Haste
+52557_1 intro: [Haste] effect of all Sigil Arts +100%, and Obtain 2s of [Haste] when triggered
+52558 name: Primary Arcana
+52558_1 intro: When using the Primary Skill, all Sigil Arts gain $ACCTime*0.01s of [Haste] (Cooldown 5s)\n$Gallery([Haste] duration +10s for each [Cloud Script])
+52559 name: Secondary Arcana
+52559_1 intro: When using the Secondary Skill, all Sigil Arts gain $ACCTime*0.01s of [Haste] (Cooldown 1s)\n$Gallery([Haste] duration +2s for each [Cloud Script])
+52560 name: Magazine Arcana
+52560_1 intro: Per 200% Magazine Ammo cost, all Sigil Arts gain $Time*0.01s of [Haste] (CD 1s)\n$Gallery(Per 1 of this [Cloud Script], [Haste] duration +2s)
+52561 name: Dash Arcana
+52561_1 intro: When Dashing, all Sigil Arts gain $Time*0.01s of [Haste] (CD 1s)\n$Gallery(Per 1 of this [Cloud Script], [Haste] duration +2s)
+52562 name: Growth Cooldown
+52562_1 intro: All Sigil Arts' CD -15%, an extra -0.1% per Sigil Art triggered (up to an extra -10%), Reset when switching stages
+52563 name: Slot Cooldown I
+52563_1 intro: Sigil Art in slot 1 CD -$ChangeColdTime*0.01%
+52564 name: Slot Cooldown II
+52564_1 intro: Sigil Art in slot 2 CD -$ChangeColdTime*0.01%
+52565 name: Slot Cooldown III
+52565_1 intro: Sigil Art in slot 3 CD -$ChangeColdTime*0.01%
+52566 name: Slot Cooldown IV
+52566_1 intro: Sigil Art in slot 4 CD -$ChangeColdTime*0.01%
+52567 name: Slot Cooldown V
+52567_1 intro: Sigil Art in slot 5 CD -$ChangeColdTime*0.01%
+52651 name: Chain Release · X
+52651_1 intro: When the Sigil Art in slot X triggers, the Sigil Art in slot X-1 gains a [Refund] of 100% Cooldown (X=2/3/4/5)
+52652 name: Slot Activation · X
+52652_1 intro: The Sigil Art in slot X gains 1 stack of [Multiple Release] (X=1/2/3/4/5)
+52653 name: Dash Arcana · X
+52653_1 intro: Every 3rd dash, the Sigil Art in slot X gains a [Refund] of 100% Cooldown (X=1/2/3/4/5)
+52654 name: Double Echo Barrage · X
+52654_1 intro: When the Sigil Art in slot X triggers, there is a $Prob% chance to temporarily gain 1 stack of [Multiple Release] (X=1/2/3/4/5)\n$Gallery(chance +50% for each duplicate [Cloud Script])
+52655 name: Linked Engine · X
+52655_1 intro: When the Sigil Art in slot X triggers, other Sigil Arts gain a [Refund] of $ReduceCDRatio*0.01% Cooldown (X=1/2/3/4/5)\n$Gallery(additionally [Refund] 10% Cooldown for each duplicate [Cloud Script])
+52656 name: Chain Refund · X
+52656_1 intro: When the Sigil Art in slot X triggers, the Sigil Art in slot X-1 gains a [Refund] of 50% Cooldown (X=2/3/4/5)
+52657 name: Breakthrough Rhythm · X
+52657_1 intro: When participating in defeating an enemy, the Sigil Art in slot X gains a [Refund] of 100% Cooldown (Cooldown 1s, X=1/2/3/4/5)
+52658 name: Haste Engine · X
+52658_1 intro: The [Haste] effect gained by the Sigil Art in slot X increases by $Time% (X=1/2/3/4/5)\n$Gallery([Haste] effect additionally +100% for each duplicate [Cloud Script])
+52659 name: Double Echo Freeze · X
+52659_1 intro: The Sigil Art in slot X gains 1 stack of [Multiple Release]. After the Sigil Art triggers, it gains [Freeze] for 120% of its own Cooldown (X=1/2/3/4/5)
+52660 name: Double Echo Yin-Yang · X
+52660_1 intro: The Sigil Art in slot X is granted [Yin-Yang]: (X=1/2/3/4/5)\nYin: switches to [Yang] after taking effect\nYang: 40% chance to gain 1 temporary stack of [Multiple Release] when triggered
+52661 name: Focus Refund X
+52661_1 intro: When a Sigil Art other than the one in slot X triggers, the slot X Sigil Art [Refunds] 10% of its CD (X=1/2/3/4/5)
+52662 name: Slot Cooldown · X
+52662_1 intro: Sigil Art in slot X CD -$ChangeColdTime*0.01% (X=1/2/3/4/5)
+# s9talisman 280 ids; fields ['herodesc', 'intro', 'name']
+52201 name: Rage Talisman
+52202 name: Lightning Sigil
+52202_1 intro: Fires 1 [Lightning] projectile at the nearest enemy, dealing (320+96*Ascension Level) Lightning DMG
+52202_1_1 herodesc: With Cloud Script [Spell Expansion]: each time another [Spell] Sigil Art triggers, immediately trigger 1 [Lightning] dealing 50% Final DMG
+52202_2 intro: Fires 1 [Lightning] projectile at the nearest enemy, dealing (480+144*Ascension Level) Lightning DMG
+52202_2_1 herodesc: With Cloud Script [Spell Expansion]: each time another [Spell] Sigil Art triggers, immediately trigger 1 [Lightning] dealing 50% Final DMG
+52202_3 intro: Fires 1 [Lightning] projectile at the nearest enemy, dealing (800+240*Ascension Level) Lightning DMG
+52202_3_1 herodesc: With Cloud Script [Spell Expansion]: each time another [Spell] Sigil Art triggers, immediately trigger 1 [Lightning] dealing 50% Final DMG
+52203 name: Weapon Sigil
+52203_1 intro: +20% Weapon DMG, +0.2x CritX, +12% Lucky Shot Chance for 12s
+52203_2 intro: +30% Weapon DMG, +0.3x CritX, +18% Lucky Shot Chance for 12s
+52203_3 intro: +50% Weapon DMG, +0.5x CritX, +30% Lucky Shot Chance for 12s
+52204 name: Skill Sigil
+52204_1 intro: +32% Skill DMG for 12s
+52204_2 intro: +48% Skill DMG for 12s
+52204_3 intro: +80% Skill DMG for 12s
+52205 name: Damage Talisman
+52206 name: Lucky Talisman
+52207 name: Impact Sigil
+52207_1 intro: Releases 1 [Shock Ring] within a 12m radius centered on self, dealing (960+288*Ascension Level) normal DMG
+52207_1_1 herodesc: With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, immediately trigger 1 [Shock Ring] with halved range dealing 50% Final DMG
+52207_2 intro: Releases 1 [Shock Ring] within a 12m radius centered on self, dealing (1440+432*Ascension Level) normal DMG
+52207_2_1 herodesc: With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, immediately trigger 1 [Shock Ring] with halved range dealing 50% Final DMG
+52207_3 intro: Releases 1 [Shock Ring] within a 12m radius centered on self, dealing (2400+720*Ascension Level) normal DMG
+52207_3_1 herodesc: With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, immediately trigger 1 [Shock Ring] with halved range dealing 50% Final DMG
+52210 name: Spike Sigil
+52210_1 intro: Stores 2 [Corrosive Spikes] (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (360+108*Ascension Level) Corrosion DMG.
+52210_1_1 herodesc: With Cloud Script [Spell Expansion]: [Corrosive Spike] instead fires 60% of the current count. Each time another [Spell] Sigil Art triggers, generate 1 [Corrosive Spike]
+52210_2 intro: Stores 2 [Corrosive Spikes] (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (540+162*Ascension Level) Corrosion DMG.
+52210_2_1 herodesc: With Cloud Script [Spell Expansion]: [Corrosive Spike] instead fires 60% of the current count. Each time another [Spell] Sigil Art triggers, generate 1 [Corrosive Spike]
+52210_3 intro: Stores 2 [Corrosive Spikes] (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (900+270*Ascension Level) Corrosion DMG.
+52210_3_1 herodesc: With Cloud Script [Spell Expansion]: [Corrosive Spike] instead fires 60% of the current count. Each time another [Spell] Sigil Art triggers, generate 1 [Corrosive Spike]
+52211 name: Glaze Sigil
+52211_1 intro: Obtain 1 stack of [Crystal Shield] (capacity up to 1 stack)
+52211_2 intro: Obtain 1 stack of [Crystal Shield] (capacity up to 2 stacks)
+52211_3 intro: Obtain 1 stack of [Crystal Shield] (capacity up to 3 stacks)
+52214 name: Full Refund
+52214_1 intro: Self Obtains 9s of [Freeze], and all Sigil Arts on the left [Refund] 6% of their CD
+52214_2 intro: Self Obtains 9s of [Freeze], and all Sigil Arts on the left [Refund] 9% of their CD
+52214_3 intro: Self gains [Freeze] for 9s, and all Sigil Arts on the left [Refund] 15% of their CD
+52216 name: Meteor Sigil
+52216_1 intro: Summons 1 [Meteor] projectile, which explodes on hitting an enemy, dealing (720+216*Ascension Level) Fire DMG to enemies within 4m
+52216_1_1 herodesc: With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, the next [Meteor Sigil] activation additionally summons 1 meteor dealing 50% Final DMG (up to 10)
+52216_2 intro: Summons 1 [Meteor] projectile, which explodes on hitting an enemy, dealing (1080+324*Ascension Level) Fire DMG to enemies within 4m
+52216_2_1 herodesc: With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, the next [Meteor Sigil] activation additionally summons 1 meteor dealing 50% Final DMG (up to 10)
+52216_3 intro: Summons 1 [Meteor] projectile, which explodes on hitting an enemy, dealing (1800+540*Ascension Level) Fire DMG to enemies within 4m
+52216_3_1 herodesc: With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, the next [Meteor Sigil] activation additionally summons 1 meteor dealing 50% Final DMG (up to 10)
+52217 name: Copy Sigil
+52217_3 intro: Randomly activates 1 equipped non-[Special] Sigil Art
+52217_4 intro: Randomly activates 2 equipped non-[Special] Sigil Arts
+52219 name: Bullet Rain Sigil
+52219_1 intro: Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 80% primary Weapon DMG
+52219_1_1 herodesc: With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, the next [Bullet Rain Sigil] activation's projectile count +30% (up to 300%)
+52219_2 intro: Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 120% primary Weapon DMG
+52219_2_1 herodesc: With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, the next [Bullet Rain Sigil] activation's projectile count +30% (up to 300%)
+52219_3 intro: Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 200% primary Weapon DMG
+52219_3_1 herodesc: With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, the next [Bullet Rain Sigil] activation's projectile count +30% (up to 300%)
+52220 name: Spirit Sigil
+52220_1 intro: Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 32% Final DMG
+52220_1_1 herodesc: With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, the next [Spirit Sigil] activation's projectile count +30% (up to 300%)
+52220_2 intro: Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 48% Final DMG
+52220_2_1 herodesc: With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, the next [Spirit Sigil] activation's projectile count +30% (up to 300%)
+52220_3 intro: Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 80% Final DMG
+52220_3_1 herodesc: With Cloud Script [Spell Expansion]: each time another Sigil Art triggers, the next [Spirit Sigil] activation's projectile count +30% (up to 300%)
+52221 name: Mana Haste
+52221_1 intro: Yin: -16% Primary Skill CD, 40% chance to switch to [Yang] after triggering\nYang: Obtain 1 temporary use of the Primary Skill (up to 1)
+52221_2 intro: Yin: -24% Primary Skill CD, 60% chance to switch to [Yang] after triggering\nYang: Obtain 1 temporary use of the Primary Skill (up to 2)
+52221_3 intro: Yin: -40% Primary Skill CD, 100% chance to switch to [Yang] after triggering\nYang: Obtain 2 temporary uses of the Primary Skill (up to 2)
+52222 name: Magic Enhance
+52222_1 intro: +8% Primary Skill DMG for 8s\nYin: Switches to [Yang] after triggering\nYang: +8s to the bonus effect duration
+52222_2 intro: +12% Primary Skill DMG for 8s\nYin: Switches to [Yang] after triggering\nYang: +8s to the bonus effect duration
+52222_3 intro: +20% Primary Skill DMG for 8s\nYin: Switches to [Yang] after triggering\nYang: +8s to the bonus effect duration
+52223 name: Yin-Yang Refund
+52226 name: Inner Force Recovery
+52226_1 intro: Recover Hero Skill resources based on current [Yin-Yang] state (applicable Heroes: Li, Momo, Cang Jue, Xing Zhe, Qian Sui, Tao, Loong, Lang Yao)\nYin: recover 8%, with a 40% chance to switch to [Yang] after triggering\nYang: recover 100%
+52226_2 intro: Restores Hero Skill resources based on the current [Yin-Yang] state (Compatible Heroes: Li, Momo, Cang Jue, Xing Zhe, Qian Sui, Tao, Loong, Lang Yao)\nYin: Restores 12%, with a 60% chance to switch to [Yang] after triggering\nYang: Restores 100%
+52226_3 intro: Restores Hero Skill resources based on the current [Yin-Yang] state (Compatible Heroes: Li, Momo, Cang Jue, Xing Zhe, Qian Sui, Tao, Loong, Lang Yao)\nYin: Restores 20%, with a 100% chance to switch to [Yang] after triggering\nYang: Restores 100%
+52227 name: Quick Charge
+52228 name: Fire Mastery
+52228_1 intro: +20% Fire DMG for 12s
+52228_2 intro: +30% Fire DMG for 12s
+52228_3 intro: +50% Fire DMG for 12s
+52229 name: Lightning Mastery
+52229_1 intro: +20% Lightning DMG for 12s
+52229_2 intro: +30% Lightning DMG for 12s
+52229_3 intro: +50% Lightning DMG for 12s
+52230 name: Corrosion Mastery
+52230_1 intro: +20% Corrosion DMG for 12s
+52230_2 intro: +30% Corrosion DMG for 12s
+52230_3 intro: +50% Corrosion DMG for 12s
+52231 name: Spirit Enhance
+52231_1 intro: +8% Secondary Skill DMG for 12s. Gain [Freeze] for 12s
+52231_2 intro: +12% Secondary Skill DMG for 12s. Gains 12s of [Freeze]
+52231_3 intro: +20% Secondary Skill DMG for 12s. Gain 12s of [Freeze]
+52232 name: Critical Sigil
+52234 name: Thaw Sigil
+52234_1 intro: All Sigil Arts under [Freeze] have their Freeze duration -4s. Each time a Sigil Art enters [Freeze], this Sigil Art [Refund] 1s of CD
+52234_2 intro: Reduces the Freeze duration by 6s for all Sigil Arts in [Freeze]. Each time a Sigil Art enters [Freeze], this Sigil Art [Refunds] 1s of its CD
+52234_3 intro: All Sigil Arts under [Freeze] have their Freeze time reduced by 10s. Each time a Sigil Art enters [Freeze], this Sigil Art gets a 1s CD [Refund]
+52235 name: Freeze Copy
+52235_3 intro: Triggers the Sigil Art on the left 1 time, and self gains [Freeze] for 10s
+52235_4 intro: Triggers the Sigil Art on the left 2 times, and self gains [Freeze] for 10s
+52236 name: Spirit Expansion
+52237 name: Weapon Level
+52237_1 intro: +1 temporary Weapon Level for 12s
+52237_2 intro: +2 temporary Weapon Level for 12s
+52237_3 intro: +3 temporary Weapon Level for 12s
+52238 name: Fire Rate Sigil
+52238_1 intro: +6% RoF for 12s
+52238_2 intro: +9% RoF for 12s
+52238_3 intro: +15% RoF for 12s
+52239 name: Critical Sigil
+52239_1 intro: (Non-stackable) Weapon DMG has a 12% chance to Critical, lasts 12s
+52239_2 intro: (Non-stackable) Weapon DMG has an 18% chance to Critical, lasts 12s
+52239_3 intro: (Non-stackable) Weapon DMG has a 30% chance to Critical, lasts 12s
+52240 name: Spell Combo
+52240_1 intro: 12% chance (non-stackable) for Skills and [Spell] Sigil Arts to deal 1 extra instance of DMG for 12s
+52240_2 intro: 18% chance (non-stackable) for Skills and [Spell] Sigil Arts to deal 1 extra instance of DMG for 12s
+52240_3 intro: 30% chance (non-stackable) for Skills and [Spell] Sigil Arts to deal 1 extra instance of DMG for 12s
+52241 name: Melee Master
+52241_1 intro: +16% Final DMG dealt to enemies within 8m (non-stackable) for 12s
+52241_2 intro: +24% Final DMG dealt to enemies within 8m (non-stackable) for 12s
+52241_3 intro: +40% Final DMG dealt to enemies within 8m (not stackable) for 12s
+52242 name: Ammo Sigil
+52242_1 intro: Restores 2% Magazine ammo per second for 8s
+52242_2 intro: Restores 3% Magazine ammo per second for 8s
+52242_3 intro: Restores 5% Magazine ammo per second for 8s
+52243 name: Weapon Recharge
+52243_1 intro: Restores 4% weapon skill resource per second for 8s
+52243_2 intro: Restores 6% weapon skill resource per second for 8s
+52243_3 intro: Restores 10% weapon skill resource per second for 8s
+52244 name: Spirit Recovery
+52244_1 intro: (Non-stackable) Restores 1 Secondary Skill use every 5s for 10s. Gain [Freeze] for 12s
+52244_2 intro: (Not stackable) Restores 1 Secondary Skill use every 3s for 10s. Gain [Freeze] for 12s
+52244_3 intro: (Non-stackable) Recovers 1 Secondary Skill use every 2s for 10s. Gains [Freeze] for 12s
+52245 name: Sigil Combo
+52245_1 intro: The next 1 other Sigil Art triggered gains 1 stack of temporary [Multiple Release] (capacity up to 6)
+52245_2 intro: The next 1 other Sigil Art triggered gains 2 stacks of temporary [Multiple Release] (capacity up to 6)
+52246 name: Copper Sigil
+52246_1 intro: Obtain 35 Copper; discarded after 60 total triggers. When discarded, Obtain the Cloud Script [Copper Firepower]
+52246_2 intro: Obtain 50 Copper, discard after being triggered 60 times in total. Upon discard, obtain the Cloud Script [Copper Firepower]
+52247 name: Life Bloom
+52247_1 intro: Max HP +12, restore 6 HP per second for 6s
+52247_2 intro: Max HP +18, restore 9 HP per second for 6s
+52247_3 intro: Max HP +30, restore 15 HP per second for 6s
+52248 name: Qi Armor
+52248_1 intro: Max Shield/Armor +8, restore 8 Shield/Armor per second for 6s
+52248_2 intro: Max Shield/Armor +12, restore 12 Shield/Armor per second for 6s
+52248_3 intro: Max Shield/Armor +20, restore 20 Shield/Armor per second for 6s
+52249 name: Void Sigil
+52249_1 intro: Deals damage equal to 1% of current Total HP to self
+52250 name: Occult Scroll Sigil
+52250_1 intro: Discarded after triggering 60 times in total. When discarded, obtain 1 [Curiosity Box] and Cloud Script [Occult Firepower]
+52251 name: Life Sigil
+52251_1 intro: Restore 15 HP, discard after triggering 60 times in total. When discarded, Obtain the Cloud Script [Life Firepower]
+52251_2 intro: Recovers 30 HP, discarded after 60 total triggers. Obtain [Cloud Script] [Life Firepower] after being discarded
+52252 name: Yin-Yang Combo
+52252_1 intro: 1 Sigil Art on the left is granted [Yin-Yang]. Switch 1 Sigil Art on the left to [Yang] and gain the effect:\nYang: Gain 1 temporary stack of [Multiple Release]
+52252_2 intro: The 2 Sigil Arts on the left are granted [Yin-Yang]. Switch the 2 Sigil Arts on the left to [Yang] and gain the effect:\nYang: Gain 1 temporary stack of [Multiple Release]
+52253 name: All Haste
+52253_1 intro: Grants all Sigil Arts [Yin-Yang].\nYin: adjacent Sigil Arts gain [Haste] for 1s, and itself and adjacent Sigil Arts switch to [Yang];\nYang: all other Sigil Arts switch to [Yang] and gain [Haste] for 2s
+52253_2 intro: Grants [Yin-Yang] to all Sigil Arts.\nYin: adjacent Sigil Arts gain [Haste] for 2s, self and adjacent Sigil Arts switch to [Yang];\nYang: all other Sigil Arts switch to [Yang] and gain [Haste] for 4s
+52253_3 intro: Grants all Sigil Arts [ Yin-Yang ].\nYin: Adjacent Sigil Arts gain [ Haste ] for 4s, and itself and adjacent Sigil Arts switch to [Yang];\nYang: All other Sigil Arts switch to [Yang] and gain [ Haste ] for 8s
+52254 name: Rage Refund
+52254_1 intro: [Refund] 24% of the CD for the Sigil Art with the highest remaining CD; while [Fury] lasts, [Refund] 40% of the CD
+52254_2 intro: [Refund] 36% CD for the Sigil Art with the most remaining CD; during [Fury], [Refund] 60% CD
+52254_3 intro: [Refund] 60% of CD for the Sigil Art with the highest remaining CD; during [Fury], [Refund] 100% of CD
+52255 name: Spell Surge
+52255_1 intro: +16% Sigil Art DMG, +4% Projectiles, lasting 12s
+52255_2 intro: +24% Sigil Art DMG, +6% Projectiles, lasting 12s
+52255_3 intro: +40% Sigil Art DMG, +10% Projectiles, lasting 12s
+52256 name: Rage Talisman
+52256_1 intro: Recover 1 [Rage] per second (up to 30 stacks), lasts 8s. Every 5 overflow stacks increase [Rage] cap by +2 (up to +80)
+52256_2 intro: Recover 2 [Rage] per second (up to 30 stacks), lasts 8s. Every 3 overflow stacks increase [Rage] cap by +2 (up to +120)
+52256_3 intro: Recover 3 [Rage] per second (up to 30 stacks), lasts 8s. Each overflow stack increases [Rage] cap by +1 (up to +200)
+52257 name: Spirit-Burn Arcana
+52257_1 intro: Costs 1 Secondary Skill use and gains 1 stack (up to 20 stacks). Actively using the Secondary Skill consumes all stacks, each stack grants +8% Secondary Skill DMG for 2s
+52257_2 intro: Costs 1 Secondary Skill use and gains 1 stack (up to 20 stacks). Actively using the Secondary Skill consumes all stacks, each stack grants +12% Secondary Skill DMG for 2s
+52257_3 intro: Costs 1 Secondary Skill use and gains 1 stack (up to 20 stacks). Actively using the Secondary Skill consumes all stacks, each stack grants +20% Secondary Skill DMG for 2s
+52258 name: Spell Extension
+52258_1 intro: (Non-stackable) When casting the Primary Skill, Primary Skill duration +8%, lasts 12s.\nYin: Switches to [Yang] after triggering;\nYang: Bonus effect base value +100%
+52258_2 intro: (Non-stackable) When casting the Primary Skill, Primary Skill duration +12%, lasts 12s.\nYin: Switches to [Yang] after triggering;\nYang: Bonus effect base value +100%
+52258_3 intro: (Non-stackable) When casting the Primary Skill, Primary Skill duration +20%, lasts 12s.\nYin: Switches to [Yang] after triggering;\nYang: Bonus effect base value +100%
+52259 name: Spell Refresh
+52259_1 intro: When casting the Primary Skill, has a 2% chance to reset the Primary Skill cooldown, lasting 8s.\nYin: Switches to [Yang] after triggering;\nYang: +8s to the enhancement effect duration
+52259_2 intro: When casting the Primary Skill, has a 3% chance to reset the Primary Skill cooldown, lasting 8s.\nYin: Switches to [Yang] after triggering;\nYang: +8s to the enhancement effect duration
+52259_3 intro: When casting the Primary Skill, has a 5% chance to reset the Primary Skill cooldown, lasting 8s.\nYin: Switches to [Yang] after triggering;\nYang: +8s to the enhancement effect duration
+52260 name: Left Refund
+52260_1 intro: The 2 Sigil Arts on the left [Refund] 12% of their CD and are [Freeze] for 1s. Gains [Freeze] for 9s.
+52260_2 intro: The 2 leftmost Sigil Arts get an 18% CD [Refund] and are [Frozen] for 1s. Obtain [Freeze] for 9s.
+52260_3 intro: The 2 Sigil Arts on the left [Refund] 30% of their CD and are [Freeze] for 1s. Obtain [Freeze] for 9s.
+52261 name: Spirit Focus
+52261_1 intro: Secondary Skill DMG +2% for 12s. Obtain [Freeze] for 12s
+52261_2 intro: Secondary Skill DMG +3% for 12s. Gain [Freeze] lasting 12s
+52261_3 intro: +5% Secondary Skill DMG for 12s. Obtain [Freeze] for 12s
+52262 name: Spirit Refund
+52262_1 intro: When a Secondary Skill use is consumed, 4% chance to Refund that use for 12s. Obtain [Freeze] for 12s
+52262_2 intro: When a Secondary Skill use is consumed, 6% chance to Refund that use, lasting 12s. Gains [Freeze] for 12s
+52262_3 intro: When a Secondary Skill Use is Cost, there is a 10% chance to Refund that Use, lasting 12s. Gain [Freeze] for 12s
+52263 name: Weapon Sigil
+52263_1 intro: +20% Weapon DMG (up to 30 stacks) for 12s. Every 1 excess stack grants a fixed +1% Lucky Shot Chance
+52263_2 intro: +30% Weapon DMG (up to 30 stacks) for 12s. Every 1 excess stack grants a fixed +2% Lucky Shot Chance
+52263_3 intro: +50% Weapon DMG (up to 30 stacks) for 12s. Every 1 excess stack grants a fixed +3% Lucky Shot Chance
+52264 name: Crit Damage Talisman
+52264_1 intro: +0.1x CritX (up to 30 stacks) for 12s. Every 7 overflow stacks grant a fixed 1% chance to Crit on shot
+52264_2 intro: +0.2x CritX (up to 30 stacks) for 12s. Every 4 overflow stacks grant a fixed 1% chance to Crit on shot
+52264_3 intro: +0.4x CritX (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed 1% chance to Crit on shot
+52265 name: Lucky Talisman
+52266 name: Fire Rate Sigil
+52266_1 intro: +1% RoF (up to 30 stacks) for 12s. Every 5 excess stacks grant a fixed +0.02 Projectiles (up to +2)
+52266_2 intro: +2% RoF (up to 30 stacks) for 12s. Every 3 excess stacks grant a fixed +0.02 Projectiles (up to +2)
+52266_3 intro: +3% RoF (up to 30 stacks) for 12s. Every 1 excess stack grants a fixed +0.01 Projectiles (up to +2)
+52267 name: Level Talisman
+52267_1 intro: +1 temporary Weapon Level (up to 30 stacks) for 12s. Each overflow stack grants a fixed +1% Weapon DMG
+52267_2 intro: +2 temporary Weapon Levels (up to 30 stacks) for 12s. Each overflow stack grants a fixed +3% Weapon DMG
+52267_3 intro: +3 temporary Weapon Levels (up to 30 stacks) for 12s. Each overflow stack grants a fixed +5% Weapon DMG
+52268 name: Minion Summon
+52269 name: Forged Fortune
+52270 name: Ammo Sigil
+52270_1 intro: Restore 1.2% Magazine Ammo per second (up to 30 stacks) for 8s. Every 5 overflow stacks grant a fixed +1% Magazine Capacity
+52270_2 intro: Restore 1.8% Magazine Ammo per second (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed +1% Magazine Capacity
+52270_3 intro: Restore 3% Magazine Ammo per second (up to 30 stacks) for 8s. Every 2 overflow stacks grant a fixed +1% Magazine Capacity
+52271 name: Weapon Recharge
+52271_1 intro: Restore 1% Weapon Skill resources per second (up to 30 stacks) for 8s. Each overflow stack grants a fixed +0.8% Weapon Skill DMG
+52271_2 intro: Restore 2% Weapon Skill resources per second (up to 30 stacks) for 8s. Each overflow stack grants a fixed +1.2% Weapon Skill DMG
+52271_3 intro: Restore 3% Weapon Skill resources per second (up to 30 stacks) for 8s. Each overflow stack grants a fixed +2% Weapon Skill DMG
+52272 name: Skill Sigil
+52272_1 intro: +20% Skill DMG (up to 30 stacks) for 12s. Every 3 stacks of overflow stacks grant a fixed +1% Spell Combo chance
+52272_2 intro: +30% skill DMG (up to 30 stacks), lasting 12s. Every 2 excess stacks grant a fixed +1% Spell Combo chance
+52272_3 intro: +50% Skill DMG (up to 30 stacks) for 12s. Every 1 stack of overflow stacks grants a fixed +1% Spell Combo chance
+52273 name: Spirit Enhance
+52273_1 intro: Secondary Skill DMG +4.8% (up to 30 stacks) for 12s. Every 8 stacks of overflow grants a fixed 1% chance to Refund the Cost when casting the Secondary Skill (up to 70%)
+52273_2 intro: +7.2% Secondary Skill DMG (up to 30 stacks) for 12s. Every 5 overflow stacks grant a fixed 1% chance to Refund the cost when casting a Secondary Skill (up to 70%)
+52273_3 intro: Secondary Skill DMG +12% (up to 30 stacks), lasting 12s. Every 3 overflow stacks grant a fixed 1% chance to Refund the cost when casting a Secondary Skill (up to 70%)
+52274 name: Magic Enhance
+52274_1 intro: +4.8% Primary Skill DMG (up to 30 stacks) for 8s. Every 8 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)
+52274_2 intro: +7.2% Primary Skill DMG (up to 30 stacks) for 8s. Every 5 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)
+52274_3 intro: +12% Primary Skill DMG (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)
+52275 name: Spell Refresh
+52275_1 intro: 1.2% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 8 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 1)
+52275_2 intro: 1.8% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 5 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 2)
+52275_3 intro: 3% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 3)
+52276 name: Fire Mastery
+52276_1 intro: +20% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed +0.2% Fire Element counter effect
+52276_2 intro: +30% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed +0.3% Fire Element counter effect
+52276_3 intro: +50% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Fire Element counter effect
+52277 name: Lightning Mastery
+52277_1 intro: +20% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.2% Lightning Element counter effect
+52277_2 intro: +30% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.3% Lightning Element counter effect
+52277_3 intro: +50% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Lightning Element counter effect
+52278 name: Corrosion Mastery
+52278_1 intro: +20% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.2% Corrosive Element counter effect
+52278_2 intro: +30% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.3% Corrosive Element counter effect
+52278_3 intro: +50% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Corrosive Element counter effect
+52279 name: Inner Force Recovery
+52279_1 intro: Restores 1% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +3.2% skill DMG
+52279_2 intro: Restores 2% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +4.8% skill DMG
+52279_3 intro: Restores 3% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +8% skill DMG
+52280 name: Quick Reload
+52280_1 intro: +8% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed -1% Reload Time (up to 50%)
+52280_2 intro: +12% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed -1% Reload Time (up to 50%)
+52280_3 intro: +20% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed -1% Reload Time (up to 50%)
+52281 name: Spell Surge
+52281_1 intro: +16% [Spell] Sigil Art DMG (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed +1% [Spell] Sigil Art Projectiles
+52281_2 intro: +24% [Spell] Sigil Art DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +1% [Spell] Sigil Art Projectiles
+52281_3 intro: +40% [Spell] Sigil Art DMG (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed +1% [Spell] Sigil Art Projectiles
+52282 name: Swiftstep
+52282_1 intro: +0.8% Movement Speed (up to 30 stacks) for 12s. Every 8 overflow stacks grants a fixed 1% chance while this Sigil Art is active to Obtain 1 temporary Dash charge (capacity up to 1)
+52282_2 intro: +1.2% Movement Speed (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed 1% chance while this Sigil Art is active to Obtain 1 temporary Dash charge (capacity up to 1)
+52282_3 intro: +2% Movement Speed (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed 1% chance while this Sigil Art is active to Obtain 1 temporary Dash charge (capacity up to 2)
+52283 name: Speed Talisman
+52283_1 intro: Discarded after being triggered 60 times in total. Upon discard, Obtain Cloud Script [Speed Firepower]
+52284 name: Spirit Expansion
+52284_1 intro: +1.2% Secondary Skill range and target count (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed +1% DMG per enemy hit by that Secondary Skill cast
+52284_2 intro: +1.8% Secondary Skill range and target count (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +1% DMG per enemy hit by that Secondary Skill cast
+52284_3 intro: +3% Secondary Skill range and target count (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed +1% DMG per enemy hit by that Secondary Skill cast
+52285 name: Weakness Talisman
+52285_1 intro: Movement Speed -1% (up to 20 stacks), lasts 12s
+52287 name: Deceit Talisman
+52287_1 intro: -1% Final DMG dealt (up to 20 stacks) for 12s
+# s9monsterseal 6 ids; fields ['desc', 'name']
+52801 desc: Evil Empower: Mystic Stele trigger time reduced by {0}% || name: Evil Empower
+52802 desc: Bizarre Armor: {0}% of Mystic Stele's max HP is converted into double the Armor || name: Bizarre Armor
+52803 desc: Undead Legion: While the Mystic Stele exists, Monsters within {0} m of it have a minimum HP of 1 || name: Undead Legion
+52804 desc: Comeback: the Mystic Stele restores {1}% of Total HP within {0}s after moving || name: Comeback
+52805 desc: Cowardly Bully: Immune to DMG from beyond 16m for {0}s after the Mystic Stele appears || name: Cowardly Bully
+52806 desc: Giant Hex: Mystic Stele's Total HP and size increased by {0}%, effect range increased by {1}% || name: Giant Hex
+# s9monstertalisman 6 ids; fields ['desc', 'name']
+14619 desc: Nearby Monsters gain [Glazed Barrier]. Monsters with [Glazed Barrier] gain +30% Movement Speed || name: Swift Shade
+14620 desc: Generates a fog near the Mystic Stele that lasts for 8s. The Mystic Stele snipes at the player; after its attack hits, 1 Monster will spawn in the fog || name: Evil Mist
+14621 desc: Curses the 3 Monsters with the lowest HP ratio, shrouding them in black mist; when defeated, they trigger [Thunder Strike] or [Meteor] || name: Morph Curse
+14622 desc: Monsters hurl Elemental Orbs to attack || name: Elemental Grimoire
+14623 desc: Nearby Monsters trigger 1 chain lightning on the nearest Monster, restoring 10% of its Shield/Armor || name: Frostbound Bolt
+14624 desc: Freeze the Monster for 3s. While frozen, the Monster cannot attack or take damage, and continuously restores 30% of its lost HP || name: Frozen Tomb

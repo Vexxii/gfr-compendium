@@ -1,0 +1,215 @@
+# Season 9 Sigil Arts and Cloud Scripts
+From the game text export, 2026-12-08 (highest-quality text shown). Numbers with $ are filled in by the game.
+
+## Sigil Arts (60)
+- **Lightning Sigil**: Fires 1 [Lightning] projectile at the nearest enemy, dealing (800+240*Ascension Level) Lightning DMG
+- **Weapon Sigil**: +50% Weapon DMG (up to 30 stacks) for 12s. Every 1 excess stack grants a fixed +3% Lucky Shot Chance
+- **Skill Sigil**: +50% Skill DMG (up to 30 stacks) for 12s. Every 1 stack of overflow stacks grants a fixed +1% Spell Combo chance
+- **Impact Sigil**: Releases 1 [Shock Ring] within a 12m radius centered on self, dealing (2400+720*Ascension Level) normal DMG
+- **Spike Sigil**: Stores 2 [Corrosive Spikes] (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (900+270*Ascension Level) Corrosion DMG.
+- **Glaze Sigil**: Obtain 1 stack of [Crystal Shield] (capacity up to 3 stacks)
+- **Full Refund**: Self gains [Freeze] for 9s, and all Sigil Arts on the left [Refund] 15% of their CD
+- **Meteor Sigil**: Summons 1 [Meteor] projectile, which explodes on hitting an enemy, dealing (1800+540*Ascension Level) Fire DMG to enemies within 4m
+- **Copy Sigil**: Randomly activates 2 equipped non-[Special] Sigil Arts
+- **Bullet Rain Sigil**: Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 200% primary Weapon DMG
+- **Spirit Sigil**: Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 80% Final DMG
+- **Mana Haste**: Yin: -40% Primary Skill CD, 100% chance to switch to [Yang] after triggering Yang: Obtain 2 temporary uses of the Primary Skill (up to 2)
+- **Magic Enhance**: +12% Primary Skill DMG (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)
+- **Inner Force Recovery**: Restores 3% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +8% skill DMG
+- **Fire Mastery**: +50% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Fire Element counter effect
+- **Lightning Mastery**: +50% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Lightning Element counter effect
+- **Corrosion Mastery**: +50% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Corrosive Element counter effect
+- **Spirit Enhance**: Secondary Skill DMG +12% (up to 30 stacks), lasting 12s. Every 3 overflow stacks grant a fixed 1% chance to Refund the cost when casting a Secondary Skill (up to 70%)
+- **Thaw Sigil**: All Sigil Arts under [Freeze] have their Freeze time reduced by 10s. Each time a Sigil Art enters [Freeze], this Sigil Art gets a 1s CD [Refund]
+- **Freeze Copy**: Triggers the Sigil Art on the left 2 times, and self gains [Freeze] for 10s
+- **Weapon Level**: +3 temporary Weapon Level for 12s
+- **Fire Rate Sigil**: +3% RoF (up to 30 stacks) for 12s. Every 1 excess stack grants a fixed +0.01 Projectiles (up to +2)
+- **Critical Sigil**: (no text in the export)
+- **Spell Combo**: 30% chance (non-stackable) for Skills and [Spell] Sigil Arts to deal 1 extra instance of DMG for 12s
+- **Melee Master**: +40% Final DMG dealt to enemies within 8m (not stackable) for 12s
+- **Ammo Sigil**: Restore 3% Magazine Ammo per second (up to 30 stacks) for 8s. Every 2 overflow stacks grant a fixed +1% Magazine Capacity
+- **Weapon Recharge**: Restore 3% Weapon Skill resources per second (up to 30 stacks) for 8s. Each overflow stack grants a fixed +2% Weapon Skill DMG
+- **Spirit Recovery**: (Non-stackable) Recovers 1 Secondary Skill use every 2s for 10s. Gains [Freeze] for 12s
+- **Sigil Combo**: The next 1 other Sigil Art triggered gains 2 stacks of temporary [Multiple Release] (capacity up to 6)
+- **Copper Sigil**: Obtain 50 Copper, discard after being triggered 60 times in total. Upon discard, obtain the Cloud Script [Copper Firepower]
+- **Life Bloom**: Max HP +30, restore 15 HP per second for 6s
+- **Qi Armor**: Max Shield/Armor +20, restore 20 Shield/Armor per second for 6s
+- **Void Sigil**: Deals damage equal to 1% of current Total HP to self
+- **Occult Scroll Sigil**: Discarded after triggering 60 times in total. When discarded, obtain 1 [Curiosity Box] and Cloud Script [Occult Firepower]
+- **Life Sigil**: Recovers 30 HP, discarded after 60 total triggers. Obtain [Cloud Script] [Life Firepower] after being discarded
+- **Yin-Yang Combo**: The 2 Sigil Arts on the left are granted [Yin-Yang]. Switch the 2 Sigil Arts on the left to [Yang] and gain the effect: Yang: Gain 1 temporary stack of [Multiple Release]
+- **All Haste**: Grants all Sigil Arts [ Yin-Yang ]. Yin: Adjacent Sigil Arts gain [ Haste ] for 4s, and itself and adjacent Sigil Arts switch to [Yang]; Yang: All other Sigil Arts switch to [Yang] and gain [ Haste ] for 8s
+- **Rage Refund**: [Refund] 60% of CD for the Sigil Art with the highest remaining CD; during [Fury], [Refund] 100% of CD
+- **Spell Surge**: +40% [Spell] Sigil Art DMG (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed +1% [Spell] Sigil Art Projectiles
+- **Rage Talisman**: (no text in the export)
+- **Spirit-Burn Arcana**: Costs 1 Secondary Skill use and gains 1 stack (up to 20 stacks). Actively using the Secondary Skill consumes all stacks, each stack grants +20% Secondary Skill DMG for 2s
+- **Spell Extension**: (Non-stackable) When casting the Primary Skill, Primary Skill duration +20%, lasts 12s. Yin: Switches to [Yang] after triggering; Yang: Bonus effect base value +100%
+- **Spell Refresh**: 3% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 3)
+- **Left Refund**: The 2 Sigil Arts on the left [Refund] 30% of their CD and are [Freeze] for 1s. Obtain [Freeze] for 9s.
+- **Spirit Focus**: +5% Secondary Skill DMG for 12s. Obtain [Freeze] for 12s
+- **Spirit Refund**: When a Secondary Skill Use is Cost, there is a 10% chance to Refund that Use, lasting 12s. Gain [Freeze] for 12s
+- **Crit Damage Talisman**: +0.4x CritX (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed 1% chance to Crit on shot
+- **Level Talisman**: +3 temporary Weapon Levels (up to 30 stacks) for 12s. Each overflow stack grants a fixed +5% Weapon DMG
+- **Quick Reload**: +20% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed -1% Reload Time (up to 50%)
+- **Swiftstep**: +2% Movement Speed (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed 1% chance while this Sigil Art is active to Obtain 1 temporary Dash charge (capacity up to 2)
+- **Speed Talisman**: Discarded after being triggered 60 times in total. Upon discard, Obtain Cloud Script [Speed Firepower]
+- **Spirit Expansion**: (no text in the export)
+- **Weakness Talisman**: Movement Speed -1% (up to 20 stacks), lasts 12s
+- **Deceit Talisman**: -1% Final DMG dealt (up to 20 stacks) for 12s
+- **Damage Talisman**: (no text in the export)
+- **Lucky Talisman**: (no text in the export)
+- **Yin-Yang Refund**: (no text in the export)
+- **Quick Charge**: (no text in the export)
+- **Minion Summon**: (no text in the export)
+- **Forged Fortune**: (no text in the export)
+
+## Cloud Scripts (150)
+- **Rapid Cooldown**: Sigil Art CD reduced by $ChangeColdTime*0.01% (per [Cloud Script] of this type, an extra -5% CD)
+- **Furious Reload**: During [Fury], weapon Reload Time is reduced by $SwitchBulletReduceRate%  (for each duplicate [Cloud Script], Reload Time is additionally reduced by 30%)
+- **Spell Buildup**: For each non-[Spell] Sigil Art carried, the leftmost [Spell] Sigil Art's DMG increases by $PerDamAdd*0.01*Ascension Level (+50 DMG per copy of this [Cloud Script])
+- **Spell Enhance**: All [Spell] Sigil Arts equally share a $DamAddRatio% DMG Bonus (per [Cloud Script] of this type, an extra +50% DMG)
+- **Element Conversion**: Non-attribute Primary and Secondary Skills' DMG Type is converted to match the leftmost [Element] Sigil Art, and that DMG Type's Element counter effect increases by $ElementRestraint*0.01% (+20% Element counter effect per copy of this [Cloud Script])
+- **Spell Core**: After a [Spell] Sigil Art hits the same enemy 3 times, imprisons it for $ControlTime seconds; if the enemy is already under a control effect (Imprison, Launch, Stagger), deals $AddDam*0.01% Sigil Art DMG (Each [Cloud Script] of this kind grants an extra 100% Sigil Art DMG)
+- **Fury Blast**: During [Fury], the primary weapon's Magazine is replaced with a Special Ammo Magazine (excluding charge weapons, Melee Weapons, Ejectors, Staffs, etc.); firing shoots out all bullets in the Special Ammo Magazine, and weapon Final DMG -40%. The Special Ammo Magazine holds $BulletNum bullets (Each of this [Cloud Script] grants 2 extra bullets)
+- **Critical Refund**: On Critical hit, a random Sigil Art [Refund]s $ColdTimeMul*0.01s of CD (CD 1s) (For each of this [Cloud Script], additionally [Refund] 1s)
+- **Weapon Boon**: Per active [boon] Sigil Art, +$PrecisionAndStabilityAdd*0.01% Weapon Accuracy and Stability, +$DamAdd*0.01% Final DMG of Weapon DMG (per copy of this [Cloud Script], +10% Weapon Accuracy and Stability, +2% Final DMG)
+- **Spell Volley**: [Spell] Sigil Art Projectiles +$PerAddNumRatio% (Each [Cloud Script] of this kind grants an extra 10% Projectiles)
+- **Spirit Reserve**: Per 3 [Cloud Scripts] carried, Secondary Skill capacity +$ExtraAdd (per copy of this [Cloud Script], Secondary Skill capacity +1)
+- **Boon Extension**: +$Extension% duration for [boon] Sigil Arts (per copy of this [Cloud Script], +10% duration)
+- **Primary Enhance**: Each time 1 Sigil Art is [Refunded] or [Hasted], Primary Skill DMG +$DamAdd%, lasting 5s (up to $MaxLimit%) (+2.5% Primary Skill DMG and +50% bonus limit per copy of this [Cloud Script])
+- **Multiple Spells**: When carrying only 1 [Spell] Sigil Art, that Sigil Art gains 2 stacks of [Multiple Release]
+- **Survival Enhance**: +$AddRatio% base value for all [General] Sigil Arts (For each identical [Cloud Script], +50% additional base value)
+- **Elemental Orb**: When inflicting an Elemental Effect, triggers $BallCount Elemental Orbs of the same Element, with a 5s CD; after triggering an [Element] Sigil Art, the CD is immediately Reset (per copy of this [Cloud Script], +1 Elemental Orb generated on trigger)
+- **Fury Extension**: During [Fury], Refunds $EnergyAdd [Rage] per second (For each of this [Cloud Script], additionally Refunds 2 [Rage] per second)
+- **Elemental Effect**: Elemental Effect Chance increased by ($AddRatio%+$ExtraRatio%*number of Sigil Arts with [Haste])  (each copy of this [Cloud Script] additionally increases Elemental Effect Chance by (20%+5%*number of Sigil Arts with [Haste]))
+- **Furious Volley**: During [Fury], actively using a Secondary Skill will consume 1 [Rage] and additionally cast 1 Secondary Skill dealing $DamRatio*0.01% Final DMG (up to 5 extra casts per single use). For every 5 Secondary Skills actively used, the [Rage] cost of subsequent casts doubles  (for each of this [Cloud Script], the Final DMG of additionally cast Secondary Skills +50%)
+- **Fury Duration**: After [Fury] ends, the bonus effect of [Fury] lasts for an additional $ExtraTime*0.01s (Per 1 of this [Cloud Script], the bonus effect lasts 4s longer)
+- **Boon Execute**: Each time a [boon] Sigil Art is triggered, gain 1 stack of [Execute] lasting as long as that Sigil Art's effect (up to 20 stacks). Final DMG dealt to Bosses increases by (10 x [Execute] stacks)%; when dealing DMG to Normal enemies/Elites, if their HP is below ([Execute] stacks)%, finish them off. Default $BaseCnt stacks of [Execute] (per copy of this [Cloud Script], +5 default [Execute] stacks)
+- **Yin-Yang Boon**: [boon] Sigil Arts are granted [Yin-Yang]: Yin: switches to [Yang] after triggering; Yang: buff duration +$AddStateTimeRate*0.01% (Each of this [Cloud Script] additionally increases buff duration by 40%)
+- **Freeze Refund**: When a Sigil Art enters [Freeze], CD [Refund] $SubCDTime*0.01% (Per 1 of this [Cloud Script], CD [Refund] an extra 20%)
+- **Fury Core**: During [Fury], Sigil Art CD additionally -15%, and [Rage] can be recovered
+- **Yin-Yang Switch**: After a Sigil Art enters [Yin], has a $Prob*0.01% chance to immediately switch to [Yang] (per copy of this [Cloud Script], +10% switch chance)
+- **Weapon Resources**: Per [Cloud Script] carried, Weapon Skill resource cap -$PerCount% (up to -60%) (per copy of this [Cloud Script], Weapon resource cap -1% additionally)
+- **Boon Core**: Every 6 [Boon] Sigil Arts triggered, the 2 Sigil Arts with the longest remaining CD [Refund] 100% of their CD
+- **Slot Expansion**: Obtain 1 Sigil Art slot
+- **Freeze Boon**: (no text in the export)
+- **Rage Recovery**: [Rage] cap +50; when a Sigil Art triggers, gain 3 [Rage]
+- **Furious Haste**: Upon entering [Fury], all Sigil Arts gain [Haste] for $EnterAccel*0.01s; per 10 [Rage] consumed, all Sigil Arts gain [Haste] for $PerCostAccel*0.01s  (for each of this [Cloud Script], the [Haste] duration increases by 4s/1s respectively)
+- **Primary Haste**: Per [Cloud Script] carried, Primary Skill CD -$PerReduceRate% (up to 60%) (Each [Cloud Script] of this kind grants an extra 1% CD reduction)
+- **Chain Release II**: When the Sigil Art in slot 2 triggers, the Sigil Art in slot 1 [ Refund ]s 100% of its CD
+- **Chain Release III**: When the Sigil Art in slot 3 triggers, the Sigil Art in slot 2 [ Refund ]s 100% of its CD
+- **Chain Release IV**: When the Sigil Art in slot 4 triggers, the Sigil Art in slot 3 [Refund]s 100% of its CD
+- **Chain Release V**: When the Sigil Art in slot 5 triggers, the Sigil Art in slot 4 [Refund]s 100% of its CD
+- **Multiple Release**: After a Sigil Art triggers, there is a $Rate*0.01% chance to gain 1 stack of temporary [Multiple Release] and gain [Freeze] lasting 80% of its own CD (For each of this [Cloud Script], chance +50%)
+- **High Velocity Combo**: Sigil Arts with a base CD of 6s or less have a $Prob% chance to gain 1 temporary stack of [Multiple Release] when triggered  (per copy of this [Cloud Script], the chance to gain a temporary [Multiple Release] is additionally increased by 35%)
+- **Slow Refund**: For Sigil Arts with a base CD of no less than 12s, after triggering, has a $Prob% chance to [Refund] 50% of the CD  (for each of this [Cloud Script], the [Refund] chance increases by an additional 35%)
+- **Double Echo I**: When the Sigil Art in slot 1 triggers, has a $Prob% chance to gain 1 stack of temporary [Multiple Release] (+50% chance per 1 of this [Cloud Script])
+- **Double Echo II**: When the Sigil Art in slot 2 triggers, has a $Prob% chance to gain 1 temporary stack of [Multiple Release]  (for each of this [Cloud Script], the chance increases by 50%)
+- **Double Echo III**: When the Sigil Art in slot 3 triggers, there is a $Prob% chance to gain 1 temporary stack of [Multiple Release]  (per copy of this [Cloud Script], the chance increases by 50%)
+- **Double Echo IV**: When the Sigil Art in slot 4 is triggered, $Prob% chance to gain 1 temporary stack of [Multiple Release] (For each of this [Cloud Script], chance +50%)
+- **Double Echo V**: When the Sigil Art in slot 5 triggers, $Prob% chance to Obtain 1 temporary [Multiple Release] stack  (per 1 of this [Cloud Script], +50% chance)
+- **Linked Engine I**: When the slot 1 Sigil Art triggers, other Sigil Arts [Refund] $ReduceCDRatio*0.01% of CD  (For each of this [Cloud Script], additionally [Refund] 10% of CD)
+- **Linked Engine II**: When the slot 2 Sigil Art triggers, other Sigil Arts [Refund] $ReduceCDRatio*0.01% of CD  (For each of this [Cloud Script], additionally [Refund] 10% of CD)
+- **Linked Engine III**: When the slot 3 Sigil Art triggers, other Sigil Arts [Refund] $ReduceCDRatio*0.01% of CD (For each of this [Cloud Script], additionally [Refund] 10% of CD)
+- **Linked Engine IV**: When the slot 4 Sigil Art triggers, other Sigil Arts [Refund] $ReduceCDRatio*0.01% of CD (For each of this [Cloud Script], additionally [Refund] 10% of CD)
+- **Linked Engine V**: When the Sigil Art in slot 5 triggers, other Sigil Arts [ Refund] $ReduceCDRatio*0.01% of their CD  (for each copy of this [Cloud Script], additionally [ Refund] 10% of CD)
+- **Freeze Reduction**: Reduces the [Freeze] duration gained by Sigil Arts by $ReduceTimeRate*0.01%  (for each of this [Cloud Script], additionally reduces Freeze duration by 15%)
+- **Charging Bullet**: If no Sigil Art is triggered within 1s, gain 1 stack of [Momentum] (up to 40 stacks), Reset when switching stages
+- **Copper Firepower**: For every 200 Copper Coins, Final DMG +$HarmRaido*0.01% (Final DMG additionally +0.1% for each [Cloud Script])
+- **Slot Activation I**: Sigil Art in slot 1 gains 1 stack of [Multiple Release]
+- **Slot Activation II**: Sigil Art in slot 2 gains 1 stack of [Multiple Release]
+- **Slot Activation III**: Sigil Art in slot 3 gains 1 stack of [Multiple Release]
+- **Slot Activation IV**: Sigil Art in slot 4 gains 1 stack of [Multiple Release]
+- **Slot Activation V**: Sigil Art in slot 5 gains 1 stack of [Multiple Release]
+- **Lucky Seven**: When a Sigil Art triggers, there is a 7% chance to obtain 7 stacks of temporary [ Multiple Release ]
+- **Sigil Chest**: Discarded immediately upon obtainment, and randomly obtain 3 different Sigil Arts
+- **Cloud Script Copy**: Immediately discarded after obtaining, and Obtain 5 copies of Owned [Cloud Scripts] that have not reached their quantity cap
+- **Cloud Script Pouch**: Immediately discarded upon Obtaining, while randomly Obtaining 3 different [Cloud Scripts] of random quality. High chance of Obtaining high-quality [Cloud Scripts]
+- **Cloud Script Gift Box**: Immediately discarded upon Obtaining, while randomly Obtaining 3 different [Cloud Scripts] of random quality. Low chance of Obtaining high-quality [Cloud Scripts]
+- **Occult Firepower**: For each Normal/Rare/Legendary Occult Scroll owned, all DMG dealt increases by $ComHarmRaido*0.01%/$RareHarmRaido*0.01%/$TaleHarmRaido*0.01% (all DMG dealt additionally +0.5%/1%/2% for each [Cloud Script])
+- **Life Firepower**: For each 1 point of HP owned, all DMG dealt increases by $HarmRaido*0.01% (all DMG dealt +0.3% for each [Cloud Script])
+- **Thaw Nexus**: When a Sigil Art gains [Freeze], there is a $UnColdRaido% chance to unfreeze immediately (Per 1 of this [Cloud Script], unfreeze chance +10%)
+- **Freeze Haste**: After a Sigil Art unfreezes, gain [Haste] for $Time*0.01s  (for each identical [Cloud Script], the [Haste] duration increases by 3s)
+- **Freeze Release**: (no text in the export)
+- **Extreme Yin**: When a Sigil Art enters [Yin], there is a $Prob% chance to [Refund] $Ratio*0.01% of its own CD (For each of this [Cloud Script], additionally gain a 30% chance)
+- **Extreme Yin Release**: When a Sigil Art is in [Yang], it has a $Rate*0.01% chance to Obtain 1 stack of temporary [Multiple Release] when triggered (chance of obtaining temporary [Multiple Release] +50% per 1 of this [Cloud Script])
+- **Spell Expansion**: [Spell] Sigil Art gains an additional enhancement effect
+- **Boon Enhance**: (no text in the export)
+- **Yin-Yang Haste**: When a Sigil Art enters [Yin], gain $YangTime*0.01s of Haste; when a Sigil Art enters [Yang], gain $YinTime*0.01s of Haste (additionally gain 1/3s of Haste when entering [Yin]/[Yang] per copy of this [Cloud Script] owned)
+- **Extreme Yang**: Per 1 Sigil Art in [Yang], all DMG dealt +$PerDamRatio% (Per 1 of this [Cloud Script], DMG dealt +20%)
+- **Yin-Yang Release**: All Sigil Arts are granted [Yin-Yang]: Yin: Switches to [Yang] after taking effect Yang: 40% chance to gain 1 temporary [Multiple Release] stack when triggered
+- **Trigger Thaw**: If the Sigil Art is triggered while [Freeze], it immediately thaws
+- **Haste Core**: +50% [Haste] effect. For every 5s of [Haste] a Sigil Art has, additionally lose 1s of [Haste] per second, while the [Haste] effect is additionally increased by 10%
+- **Multiple Boons**: When a [Boon] Sigil Art's state stacks are below $StateCount, Obtain $TriggerAdd stacks of [Multiple Release]  (For each of this [Cloud Script], stack cap +5, and additionally Obtain 1 stack of [Multiple Release])
+- **Yin-Yang Spell**: [Spell] Sigil Arts are granted Yin-Yang: Yin: switches to [Yang] after taking effect Yang: [Spell] Sigil Arts' projectile count +$AddCount*0.01% (+25% projectile count per copy of this [Cloud Script] owned)
+- **Fury Enhance**: Per 1 [Fury] Cloud Script (up to 8 counted), during [Fury], Final DMG dealt additionally increased by $ResDamAdd*0.01% and Movement Speed additionally increased by $ResSpeedAdd*0.01% (+2.5% Final DMG and +2% Movement Speed per 1 of this [Cloud Script])
+- **Fury Spell**: [Spell] Sigil Arts' DMG +$BaseAttMul*0.01%; during [Fury], DMG additionally +$AttMul*0.01%  (For each of this [Cloud Script], DMG additionally +10%/10%)
+- **Chain Refund II**: When the Sigil Art in slot 2 triggers, the Sigil Art in slot 1 [Refund]s 50% of its CD
+- **Chain Refund III**: When the Sigil Art in slot 3 triggers, the Sigil Art in slot 2 [Refund]s 50% of its CD
+- **Chain Refund IV**: When the Sigil Art in slot 4 triggers, the Sigil Art in slot 3 [Refund]s 50% of its CD
+- **Chain Refund V**: When the Sigil Art in slot 5 triggers, the Sigil Art in slot 4 [Refund]s 50% of its CD
+- **Rage Boon**: [Boon] Sigil Arts' base value increases by $BaseAttMul*0.01%. For every 10 [Rage] consumed, the base value additionally increases by $AttMul*0.01% for 1s (for each of this [Cloud Script], the base value additionally increases by 10%/5%)
+- **Haste Engine I**: [Haste] effect obtained by the Sigil Art in slot 1 increased by $Time%  (each copy of this [Cloud Script] additionally increases [Haste] effect by 100%)
+- **Turbo Engine II**: The [Haste] effect gained by the slot 2 Sigil Art is increased by $Time% (Per this [Cloud Script], [Haste] effect is additionally increased by 100%)
+- **Turbo Engine III**: The [Haste] effect obtained by the Sigil Art in slot 3 is increased by $Time%  (for each copy of this [Cloud Script], the [Haste] effect is additionally increased by 100%)
+- **Turbo Engine IV**: The [Haste] effect obtained by the Sigil Art in slot 4 increases by $Time%  (for each of this [Cloud Script], the [Haste] effect additionally increases by 100%)
+- **Turbo Engine V**: [Haste] effect obtained by the Sigil Art in slot 5 +$Time% (for each of this [Cloud Script], [Haste] effect additionally +100%)
+- **Dual-Shot Freeze I**: The slot 1 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD
+- **Dual-Shot Freeze II**: The slot 2 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD
+- **Dual-Shot Freeze III**: The slot 3 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD
+- **Dual-Shot Freeze IV**: The slot 4 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD
+- **Dual-Shot Freeze V**: The slot 5 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD
+- **Dual Yin-Yang I**: The slot 1 Sigil Art is granted [Yin-Yang]: Yin: Switches to [Yang] after triggering; Yang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered
+- **Dual Yin-Yang II**: The slot 2 Sigil Art is granted [Yin-Yang]: Yin: Switches to [Yang] after triggering; Yang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered
+- **Dual Yin-Yang III**: The slot 3 Sigil Art is granted [Yin-Yang]: Yin: Switches to [Yang] after triggering; Yang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered
+- **Dual Yin-Yang IV**: The slot 4 Sigil Art is granted [Yin-Yang]: Yin: Switches to [Yang] after triggering; Yang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered
+- **Dual Yin-Yang V**: The slot 5 Sigil Art is granted [Yin-Yang]: Yin: Switches to [Yang] after triggering; Yang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered
+- **Aggressive Boost**: [boon] Sigil Art's base value +$BaseAddProb*0.01%, but this bonus is reduced by 2% per stack on itself (down to a minimum of $MinAddProb*0.01%) (For each of this [Cloud Script] owned, base value additionally +70%, minimum value +10%)
+- **Discard Ritual**: Obtain 5 random [discard] Sigil Arts, and gain 5 stacks of [One More Time]. When the stacks are exhausted, discard this Cloud Script
+- **Multiple Arcana**: All Sigil Arts lose all sources of CD reduction effects. For every 1% lost by each Sigil Art, there is a $Prob% chance to Obtain 1 stack of temporary [Multiple Release] when triggered (Per 1 of this [Cloud Script], chance +2%)
+- **Rare Transmutation**: Discarded immediately after obtaining, then obtain 1 random Rare [Cloud Script]
+- **Legendary Transmutation**: Discarded immediately after obtaining, then obtain 1 random Legendary [Cloud Script]
+- **Mythic Transmutation**: Discarded immediately after obtaining, then obtain 1 random Mythic [Cloud Script]
+- **Combo Rhythm I**: When participating in defeating an enemy, the Sigil Art in slot 1 [Refund] 100% of its CD (CD 1s)
+- **Combo Rhythm II**: When participating in defeating an enemy, the Sigil Art in slot 2 [ Refund ]s 100% of its CD (1s cooldown)
+- **Combo Rhythm III**: When participating in defeating an enemy, the Sigil Art in slot 3 [ Refund ]s 100% of its CD (1s cooldown)
+- **Combo Rhythm IV**: When participating in defeating an enemy, the Sigil Art in slot 4 [ Refund ]s 100% of its CD (1s cooldown)
+- **Combo Rhythm V**: When participating in defeating an enemy, the Sigil Art in slot 5 [ Refund ]s 100% of its CD (1s cooldown)
+- **Seal Arcana**: Sigil Art slots -1; all Sigil Arts have a 50% chance to Obtain 1 stack of temporary [Multiple Release] on trigger
+- **Dash Arcana I**: On every 3rd Dash, the Sigil Art in slot 1 [Refunds] 100% of its CD
+- **Dash Arcana II**: On every 3rd Dash, the Sigil Art in slot 3 [Refunds] 100% of its CD
+- **Dash Arcana III**: On every 3rd Dash, the Sigil Art in slot 4 [Refunds] 100% of its CD
+- **Dash Arcana IV**: On every 3rd Dash, the Sigil Art in slot 4 [Refunds] 100% of its CD
+- **Dash Arcana V**: On every 3rd Dash, the Sigil Art in slot 5 [Refunds] 100% of its CD
+- **Speed Firepower**: For each 1% Movement Speed bonus, Final DMG increases by $AddValue*0.01% (Final DMG additionally +0.1% for each [Cloud Script])
+- **Focus Refund I**: When Sigil Arts other than the slot 1 Sigil Art are triggered, the slot 1 Sigil Art [Refund]s 10% of its CD
+- **Focus Refund II**: When a Sigil Art other than the one in slot 2 is triggered, the Sigil Art in slot 2 [Refund] 10% of its CD
+- **Focus Refund III**: When a Sigil Art other than the one in slot 3 is triggered, the Sigil Art in slot 3 [Refund] 10% of its CD
+- **Focus Refund IV**: When a Sigil Art other than the slot 4 Sigil Art triggers, the slot 4 Sigil Art [Refund]s 10% of its CD
+- **Focus Refund V**: When a Sigil Art other than the one in slot 5 triggers, the Sigil Art in slot 5 Refunds 10% of its CD
+- **All Haste**: [Haste] effect of all Sigil Arts +100%, and Obtain 2s of [Haste] when triggered
+- **Primary Arcana**: When using the Primary Skill, all Sigil Arts gain $ACCTime*0.01s of [Haste] (Cooldown 5s) ([Haste] duration +10s for each [Cloud Script])
+- **Secondary Arcana**: When using the Secondary Skill, all Sigil Arts gain $ACCTime*0.01s of [Haste] (Cooldown 1s) ([Haste] duration +2s for each [Cloud Script])
+- **Magazine Arcana**: Per 200% Magazine Ammo cost, all Sigil Arts gain $Time*0.01s of [Haste] (CD 1s) (Per 1 of this [Cloud Script], [Haste] duration +2s)
+- **Dash Arcana**: When Dashing, all Sigil Arts gain $Time*0.01s of [Haste] (CD 1s) (Per 1 of this [Cloud Script], [Haste] duration +2s)
+- **Growth Cooldown**: All Sigil Arts' CD -15%, an extra -0.1% per Sigil Art triggered (up to an extra -10%), Reset when switching stages
+- **Slot Cooldown I**: Sigil Art in slot 1 CD -$ChangeColdTime*0.01%
+- **Slot Cooldown II**: Sigil Art in slot 2 CD -$ChangeColdTime*0.01%
+- **Slot Cooldown III**: Sigil Art in slot 3 CD -$ChangeColdTime*0.01%
+- **Slot Cooldown IV**: Sigil Art in slot 4 CD -$ChangeColdTime*0.01%
+- **Slot Cooldown V**: Sigil Art in slot 5 CD -$ChangeColdTime*0.01%
+- **Chain Release · X**: When the Sigil Art in slot X triggers, the Sigil Art in slot X-1 gains a [Refund] of 100% Cooldown (X=2/3/4/5)
+- **Slot Activation · X**: The Sigil Art in slot X gains 1 stack of [Multiple Release] (X=1/2/3/4/5)
+- **Dash Arcana · X**: Every 3rd dash, the Sigil Art in slot X gains a [Refund] of 100% Cooldown (X=1/2/3/4/5)
+- **Double Echo Barrage · X**: When the Sigil Art in slot X triggers, there is a $Prob% chance to temporarily gain 1 stack of [Multiple Release] (X=1/2/3/4/5) (chance +50% for each duplicate [Cloud Script])
+- **Linked Engine · X**: When the Sigil Art in slot X triggers, other Sigil Arts gain a [Refund] of $ReduceCDRatio*0.01% Cooldown (X=1/2/3/4/5) (additionally [Refund] 10% Cooldown for each duplicate [Cloud Script])
+- **Chain Refund · X**: When the Sigil Art in slot X triggers, the Sigil Art in slot X-1 gains a [Refund] of 50% Cooldown (X=2/3/4/5)
+- **Breakthrough Rhythm · X**: When participating in defeating an enemy, the Sigil Art in slot X gains a [Refund] of 100% Cooldown (Cooldown 1s, X=1/2/3/4/5)
+- **Haste Engine · X**: The [Haste] effect gained by the Sigil Art in slot X increases by $Time% (X=1/2/3/4/5) ([Haste] effect additionally +100% for each duplicate [Cloud Script])
+- **Double Echo Freeze · X**: The Sigil Art in slot X gains 1 stack of [Multiple Release]. After the Sigil Art triggers, it gains [Freeze] for 120% of its own Cooldown (X=1/2/3/4/5)
+- **Double Echo Yin-Yang · X**: The Sigil Art in slot X is granted [Yin-Yang]: (X=1/2/3/4/5) Yin: switches to [Yang] after taking effect Yang: 40% chance to gain 1 temporary stack of [Multiple Release] when triggered
+- **Focus Refund X**: When a Sigil Art other than the one in slot X triggers, the slot X Sigil Art [Refunds] 10% of its CD (X=1/2/3/4/5)
+- **Slot Cooldown · X**: Sigil Art in slot X CD -$ChangeColdTime*0.01% (X=1/2/3/4/5)
+- **Elemental Haste**: (no text in the export)
+- **Freeze Weapon**: (no text in the export)
+- **Yin-Yang Refund**: (no text in the export)

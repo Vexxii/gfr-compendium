@@ -277,7 +277,23 @@
    },
    "core": 1,
    "id": "cp-energy-blade",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "cp",
@@ -371,7 +387,23 @@
    },
    "core": 1,
    "id": "cp-pyrodominance",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Fire Mastery"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Elemental Orb"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Fire Mastery. Cloud Scripts: Spirit Reserve, Secondary Arcana, Elemental Orb."
+   }
   },
   {
    "h": "cp",
@@ -464,7 +496,23 @@
    },
    "core": 1,
    "id": "cp-smoke-grenade",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "cp",
@@ -567,7 +615,23 @@
    "mode": "R10",
    "mnote": "A co-op support build; it adds little damage in deep Endless.",
    "id": "cp-support",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Skill Sigil",
+     "Inner Force Recovery",
+     "Meteor Sigil"
+    ],
+    [
+     "Spell Enhance",
+     "Growth Cooldown",
+     "Rapid Cooldown"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Skill Sigil, Inner Force Recovery, Meteor Sigil. Cloud Scripts: Spell Enhance, Growth Cooldown, Rapid Cooldown."
+   }
   },
   {
    "h": "cp",
@@ -665,7 +729,23 @@
    "mode": "R10",
    "mnote": "Crowd control, not damage; Endless enemies outscale it.",
    "id": "cp-stunlock",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "cp",
@@ -757,7 +837,23 @@
    },
    "core": 1,
    "id": "cp-painkiller",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "ab",
@@ -859,7 +955,23 @@
    },
    "core": 2,
    "id": "ab-dual-wield",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "ab",
@@ -955,7 +1067,23 @@
    },
    "core": 3,
    "id": "ab-unkillable-infinite-dual-wield",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "ab",
@@ -1057,7 +1185,23 @@
    },
    "core": 1,
    "id": "ab-explosive-weapon",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "ab",
@@ -1150,7 +1294,23 @@
    "mode": "R10",
    "mnote": "A survival build: it clears R10 safely but lacks the damage scaling for deep Endless.",
    "id": "ab-high-health",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Skill Sigil",
+     "Inner Force Recovery",
+     "Meteor Sigil"
+    ],
+    [
+     "Spell Enhance",
+     "Growth Cooldown",
+     "Rapid Cooldown"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Skill Sigil, Inner Force Recovery, Meteor Sigil. Cloud Scripts: Spell Enhance, Growth Cooldown, Rapid Cooldown."
+   }
   },
   {
    "h": "ab",
@@ -1242,7 +1402,23 @@
    },
    "core": 2,
    "id": "ab-atomic-bomb",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "ab",
@@ -1342,7 +1518,23 @@
    "mode": "R10",
    "mnote": "A survival build: it clears R10 safely but lacks the damage scaling for deep Endless.",
    "id": "ab-strive-to-survive",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "qy",
@@ -1433,7 +1625,23 @@
    "mode": "R10",
    "mnote": "A survival build: it clears R10 safely but lacks the damage scaling for deep Endless.",
    "id": "qy-durable-leap",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Skill Sigil",
+     "Inner Force Recovery",
+     "Meteor Sigil"
+    ],
+    [
+     "Spell Enhance",
+     "Growth Cooldown",
+     "Rapid Cooldown"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Skill Sigil, Inner Force Recovery, Meteor Sigil. Cloud Scripts: Spell Enhance, Growth Cooldown, Rapid Cooldown."
+   }
   },
   {
    "h": "qy",
@@ -1533,7 +1741,23 @@
    },
    "core": 1,
    "id": "qy-shotgun-double-tap",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "qy",
@@ -1636,7 +1860,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "qy-hail-of-bullets",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "qy",
@@ -1726,7 +1966,23 @@
    },
    "core": 1,
    "id": "qy-cleave",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "qy",
@@ -1824,7 +2080,23 @@
    },
    "core": 2,
    "id": "qy-all-or-nothing-leap-chain",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "ll",
@@ -1933,7 +2205,23 @@
    "core": 2,
    "ascnote": "A Lei Luo main's R10 guide calls these 7 must-haves; Super Charge with Lightning from Void is the main survival tool. It rates Voltage Surge, Fulminous Zap, Eye of the Storm and Shadow Knight low for snipers. Best sniper: Bloody Drill (bleed spreads on crit).",
    "id": "ll-powerful-weapon-sniper",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "ll",
@@ -2034,7 +2322,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "ll-rapid-sniper",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "ll",
@@ -2129,7 +2433,23 @@
    },
    "core": 3,
    "id": "ll-thunderbolt",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "ll",
@@ -2221,7 +2541,23 @@
    },
    "core": 1,
    "id": "ll-chain-lightning",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Lightning Mastery"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Elemental Orb"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Lightning Mastery. Cloud Scripts: Spirit Reserve, Secondary Arcana, Elemental Orb."
+   }
   },
   {
    "h": "ll",
@@ -2322,7 +2658,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "ll-melee",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "ll",
@@ -2421,7 +2773,23 @@
    "core": 2,
    "ascnote": "The wiki's Counterviolence build lists no ascensions. These come from Lei Luo's Powerful Weapon build, since forced crits make Fatal Current and crit scaling apply to launchers.",
    "id": "ll-counterviolence-explosive",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "ll",
@@ -2524,7 +2892,23 @@
    "core": 1,
    "ascnote": "The wiki names only Eye of the Storm for this build; the rest come from Lei Luo's Rapid Sniper build.",
    "id": "ll-low-critx-gradual-improvement",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "ll",
@@ -2619,7 +3003,23 @@
    "core": 1,
    "ascnote": "The wiki lists no ascensions here. Voltaic Aegis is Lei Luo's always-take defensive pick; the rest come from his weapon builds.",
    "id": "ll-miasma-spam",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Corrosion Mastery"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Elemental Orb"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Corrosion Mastery. Cloud Scripts: Weapon Boon, Boon Extension, Elemental Orb."
+   }
   },
   {
    "h": "tao",
@@ -2719,7 +3119,23 @@
    },
    "core": 1,
    "id": "tao-warlike-blade",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "tao",
@@ -2816,7 +3232,23 @@
    },
    "core": 2,
    "id": "tao-fatal-bloom",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "tao",
@@ -2921,7 +3353,23 @@
    },
    "core": 1,
    "id": "tao-swords-out",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "tao",
@@ -3011,7 +3459,23 @@
    },
    "core": 1,
    "id": "tao-blade-of-bloom",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "tao",
@@ -3115,7 +3579,23 @@
    "mode": "Endless",
    "mnote": "Scales exponentially with cooldown reduction, so it needs a long run to come online.",
    "id": "tao-swords-out-spam",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "tao",
@@ -3215,7 +3695,23 @@
    "mode": "R10",
    "mnote": "Percent-HP true damage is capped against elites and bosses, which is what deep Endless is made of.",
    "id": "tao-ice-blade-true-damage",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "qs",
@@ -3319,7 +3815,23 @@
    },
    "core": 2,
    "id": "qs-aspis-slam",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "qs",
@@ -3411,7 +3923,23 @@
    },
    "core": 3,
    "id": "qs-striking-punch",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "qs",
@@ -3512,7 +4040,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "qs-fierce-charge",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "qs",
@@ -3610,7 +4154,23 @@
    },
    "core": 1,
    "id": "qs-libra-warrior",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "xz",
@@ -3710,7 +4270,23 @@
    },
    "core": 2,
    "id": "xz-sniper-soul-strike",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "xz",
@@ -3807,7 +4383,23 @@
    },
    "core": 2,
    "id": "xz-want-them-all-shrieker",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "xz",
@@ -3906,7 +4498,23 @@
    },
    "core": 2,
    "id": "xz-launcher-soul-strike",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "xz",
@@ -4000,7 +4608,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "xz-essence-chain",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "xz",
@@ -4098,7 +4722,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "xz-weapon-boosting-qi",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "li",
@@ -4196,7 +4836,23 @@
    },
    "core": 1,
    "id": "li-energy-draining",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "li",
@@ -4293,7 +4949,23 @@
    },
    "core": 1,
    "id": "li-fire-weapon",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Fire Mastery"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Elemental Orb"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Fire Mastery. Cloud Scripts: Weapon Boon, Boon Extension, Elemental Orb."
+   }
   },
   {
    "h": "li",
@@ -4383,7 +5055,23 @@
    },
    "core": 2,
    "id": "li-blazing-meteor",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "li",
@@ -4481,7 +5169,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "li-spiritual-flame",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "zx",
@@ -4581,7 +5285,23 @@
    },
    "core": 1,
    "id": "zx-falling-star-curse-stack",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "zx",
@@ -4675,7 +5395,23 @@
    },
    "core": 2,
    "id": "zx-twisted-fate-cards",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "zx",
@@ -4772,7 +5508,23 @@
    },
    "core": 1,
    "id": "zx-one-shot-last-star",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "zx",
@@ -4866,7 +5618,23 @@
    },
    "core": 1,
    "id": "zx-enhanced-scroll",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Skill Sigil",
+     "Inner Force Recovery",
+     "Meteor Sigil"
+    ],
+    [
+     "Spell Enhance",
+     "Growth Cooldown",
+     "Rapid Cooldown"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Skill Sigil, Inner Force Recovery, Meteor Sigil. Cloud Scripts: Spell Enhance, Growth Cooldown, Rapid Cooldown."
+   }
   },
   {
    "h": "nona",
@@ -4968,7 +5736,23 @@
    },
    "core": 1,
    "id": "nona-pistol-crit",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "nona",
@@ -5058,7 +5842,23 @@
    },
    "core": 1,
    "id": "nona-hardwood-missile",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Fire Mastery"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Elemental Orb"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Fire Mastery. Cloud Scripts: Spirit Reserve, Secondary Arcana, Elemental Orb."
+   }
   },
   {
    "h": "nona",
@@ -5159,7 +5959,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "nona-strike-mode",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "nona",
@@ -5261,7 +6077,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "nona-mecha-drop",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "lyn",
@@ -5351,7 +6183,23 @@
    },
    "core": 2,
    "id": "lyn-endless-frozen-explosion",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "lyn",
@@ -5450,7 +6298,23 @@
    },
    "core": 3,
    "id": "lyn-frost-burial-reset",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "lyn",
@@ -5552,7 +6416,23 @@
    "mode": "R10",
    "mnote": "The simpler all-difficulty version; the Reset build is the one that scales.",
    "id": "lyn-frost-burial",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "lyn",
@@ -5650,7 +6530,23 @@
    },
    "core": 1,
    "id": "lyn-weapon-weak-spot",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "lyn",
@@ -5742,7 +6638,23 @@
    "mode": "R10",
    "mnote": "A stepping stone to Endless Frozen Explosion.",
    "id": "lyn-frozen-grenade",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "momo",
@@ -5841,7 +6753,23 @@
    },
    "core": 2,
    "id": "momo-ink-domain-speed",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "momo",
@@ -5930,7 +6858,23 @@
    },
    "core": 1,
    "id": "momo-weapon-skill",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "momo",
@@ -6030,7 +6974,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "momo-ink-splash",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "momo",
@@ -6120,7 +7080,23 @@
    },
    "core": 1,
    "id": "momo-drawing-come-true",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   }
   },
   {
    "h": "cj",
@@ -6217,7 +7193,23 @@
    "core": 0,
    "ascnote": "Picked from the Cang Jue ascensions we could read in the game (Vigour Burn, Vigour Stride, Profound Shadow, Celestial Embodiment, Eternal Cloud, Spirit Flow, Versatile Fighter); not a confirmed order.",
    "id": "cj-vigour-immolation-gunner",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "cj",
@@ -6316,7 +7308,23 @@
    "core": 0,
    "ascnote": "Picked from the Cang Jue ascensions we could read in the game (Vigour Burn, Vigour Stride, Profound Shadow, Celestial Embodiment, Eternal Cloud, Spirit Flow, Versatile Fighter); not a confirmed order.",
    "id": "cj-shadow-merge-rage",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "yoyo",
@@ -6417,7 +7425,23 @@
    "mode": "Endless",
    "mnote": "Corrosive Wither stacks permanently, so it keeps growing in a long run.",
    "id": "yoyo-corrosion-staff",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Corrosion Mastery"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Elemental Orb"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Corrosion Mastery. Cloud Scripts: Primary Haste, Primary Enhance, Elemental Orb."
+   }
   },
   {
    "h": "yoyo",
@@ -6516,7 +7540,23 @@
    "mode": "Endless",
    "mnote": "Needs 250 summons before Forest Spirits fuse; slow start.",
    "id": "yoyo-forest-spirit-swarm",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "xz",
@@ -6708,7 +7748,23 @@
    "core": 1,
    "claim": "broken",
    "id": "xz-qi-shotgun-1-mag",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "ll",
@@ -6904,7 +7960,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "ll-drift-shard-sniper",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "cp",
@@ -7208,7 +8280,23 @@
    "ascnote": "Picked from the Cang Jue ascensions we could read in the game (Vigour Burn, Vigour Stride, Profound Shadow, Celestial Embodiment, Eternal Cloud, Spirit Flow, Versatile Fighter); not a confirmed order.",
    "claim": "strong",
    "id": "cj-rage-morph-punch",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   }
   },
   {
    "h": "cj",
@@ -7310,7 +8398,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "cj-shadowbind-shotgun",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "tao",
@@ -7414,7 +8518,23 @@
    "mode": "R10",
    "mnote": "Built for Reincarnation 10 clears.",
    "id": "tao-r10-high-rof-tao",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "momo",
@@ -7502,7 +8622,23 @@
    "core": 1,
    "claim": "broken",
    "id": "momo-tempest-momo",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "lyn",
@@ -7602,7 +8738,23 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "lyn-purgator-weak-spot",
-   "chk": "Season 8, Dec 2026"
+   "chk": "Season 8, Dec 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   }
   },
   {
    "h": "qy",
@@ -8284,11 +9436,23 @@
    "core": 0,
    "s9": {
     "why": "Official: marks and the Enhanced buff cover all summons within 25m.",
-    "pri": "The exclusive inscription refunds energy per summon hit, so more Leaf Spirits means more Enhanced uptime."
+    "pri": "The exclusive inscription refunds energy per summon hit, so more Leaf Spirits means more Enhanced uptime. Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "only": 9,
    "id": "yoyo-wolfbrush-summon-army",
-   "chk": "Season 9 launch notes, Dec 8 2026"
+   "chk": "Season 9 launch notes, Dec 8 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ]
   },
   {
    "h": "xz",
@@ -8319,11 +9483,23 @@
    "core": 2,
    "s9": {
     "why": "Official: Artillery Form always crits and deals AoE damage.",
-    "pri": "Check whether Soul Strike copies Artillery Form hits. The CritX inscription stacks +1.0x per crit (up to +3.0x)."
+    "pri": "Check whether Soul Strike copies Artillery Form hits. The CritX inscription stacks +1.0x per crit (up to +3.0x). Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "only": 9,
    "id": "xz-red-prime-soul-strike",
-   "chk": "Season 9 launch notes, Dec 8 2026"
+   "chk": "Season 9 launch notes, Dec 8 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ]
   },
   {
    "h": "ab",
@@ -8355,11 +9531,23 @@
    "core": 1,
    "s9": {
     "why": "Official: magazine size and reload speed scale the paint burst.",
-    "pri": "Take the -50% Reload Time inscription. Test whether the burst counts as an explosion for Ao Bai's ascensions."
+    "pri": "Take the -50% Reload Time inscription. Test whether the burst counts as an explosion for Ao Bai's ascensions. Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "only": 9,
    "id": "ab-meltpaint-reload-bombs",
-   "chk": "Season 9 launch notes, Dec 8 2026"
+   "chk": "Season 9 launch notes, Dec 8 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ]
   },
   {
    "h": "li",
@@ -9989,8 +11177,17 @@
    "h": "ly",
    "n": "Presto Charged Shots",
    "m": "Weapon",
+   "t": "During Ensemble, Presto Rain cuts charge time 40% and adds a charge level, and every level fires an extra shot. Charge speed also turns into Lucky Shot chance (+2% per 1%). Firefly's full charge summons Glow Sprites that shoot with you.",
    "r": "draft",
-   "asc": [],
+   "asc": [
+    "Chord Volley",
+    "Chord Rush",
+    "Crescendo",
+    "Symphonic Cadenza",
+    "Endless Chapter",
+    "Layered Chord",
+    "Fermata"
+   ],
    "wpn": [
     "Firefly",
     "Golden Bow",
@@ -10006,22 +11203,42 @@
     "Sustained Presto",
     "Field Proficiency"
    ],
-   "core": 0,
-   "ascnote": "Regular ascensions aren't in the patch notes yet; they'll come from the in-game text export.",
+   "core": 3,
+   "ascnote": "From the 12/8 game text. Our pick order, untested.",
    "s9": {
     "why": "Lang Yao is built around charged weapons, and Presto Rain multiplies shots per charge.",
-    "pri": "Take the Bass talent (charged shots that spend Chord inflict Vulnerable). In Season 1 mode take Golden Echo; in Season 4 mode, Lucky Fingers and Taut Tuning."
+    "pri": "Take the Bass talent (charged shots that spend Chord inflict Vulnerable). In Season 1 mode take Golden Echo; in Season 4 mode, Lucky Fingers and Taut Tuning. Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "only": 9,
    "chk": "Season 9 launch notes, Dec 8 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
    "id": "ly-presto-charged-shots"
   },
   {
    "h": "ly",
    "n": "Rhapsody Notes",
    "m": "Secondary skill",
+   "t": "Unbidden Notes stacks note damage up to +1000%. Once you have 4 count, Ensemble enters Rhapsody and auto-fires notes at the nearest enemy, faster the more charge speed you have.",
    "r": "draft",
-   "asc": [],
+   "asc": [
+    "Power Chord",
+    "Piercing Note",
+    "Echo Surge",
+    "Unending Melody",
+    "Chord Cascade",
+    "Layered Chord"
+   ],
    "wpn": [
     "Any charged weapon (for charge speed)"
    ],
@@ -10035,22 +11252,42 @@
     "Lingering Echo",
     "Skill Freak"
    ],
-   "core": 0,
-   "ascnote": "Regular ascensions aren't in the patch notes yet; they'll come from the in-game text export.",
+   "core": 2,
+   "ascnote": "From the 12/8 game text. Our pick order, untested.",
    "s9": {
     "why": "Auto-firing notes with a +1000% ramp is a hands-free skill engine.",
-    "pri": "Take Mid Tone (extra pierce, Ensemble CD cut). In Season 1 mode take Wild Chord."
+    "pri": "Take Mid Tone (extra pierce, Ensemble CD cut). In Season 1 mode take Wild Chord. Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "only": 9,
    "chk": "Season 9 launch notes, Dec 8 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
    "id": "ly-rhapsody-notes"
   },
   {
    "h": "ly",
    "n": "Note Bubble Chain",
    "m": "Primary skill",
+   "t": "Ensemble spawns Note Bubbles that explode into each other. Lingering Echo adds up to +300% bubble damage and respawns bubbles; Echoing Decay stacks Vulnerable on everything they touch.",
    "r": "draft",
-   "asc": [],
+   "asc": [
+    "String Surge",
+    "Hidden Note",
+    "Dynamic Rhythm",
+    "Rhythm Tide",
+    "Warding Note",
+    "Gale Fingers"
+   ],
    "wpn": [
     "Any weapon"
    ],
@@ -10064,22 +11301,42 @@
     "Sustained Presto",
     "Skill Freak"
    ],
-   "core": 0,
-   "ascnote": "Regular ascensions aren't in the patch notes yet; they'll come from the in-game text export.",
+   "core": 2,
+   "ascnote": "From the 12/8 game text. Our pick order, untested.",
    "s9": {
     "why": "Chain explosions scale with enemy density, like the old smoke and grenade builds.",
-    "pri": "Take Endless Echo (each new bubble explodes). In Season 1 mode take Note Swell."
+    "pri": "Take Endless Echo (each new bubble explodes). In Season 1 mode take Note Swell. Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "only": 9,
    "chk": "Season 9 launch notes, Dec 8 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
    "id": "ly-note-bubble-chain"
   },
   {
    "h": "loong",
    "n": "Moonburst Flight",
    "m": "Primary skill",
+   "t": "Fly with Wind Rider and cast Moonburst from Moon Radiance. Moon Detonation adds +50% flight time and +150% Moonburst damage and leaves Burn zones at 5 stacks; Moonfall turns flight into a Phantom Moon barrage.",
    "r": "draft",
-   "asc": [],
+   "asc": [
+    "Moon Impact",
+    "Moonlit Ascent",
+    "Moonshadow Raiment",
+    "Phantom Moon Cycle",
+    "Phantom Moon Gleam",
+    "Moonwind Cycle"
+   ],
    "wpn": [
     "Any weapon"
    ],
@@ -10093,22 +11350,42 @@
     "Moonfall",
     "Skill Freak"
    ],
-   "core": 0,
-   "ascnote": "Regular ascensions aren't in the patch notes yet; they'll come from the in-game text export.",
+   "core": 2,
+   "ascnote": "From the 12/8 game text. Our pick order, untested.",
    "s9": {
     "why": "Both damage blessings stack on the same flight window.",
-    "pri": "In Season 1 mode take Twin Shadow Moon; in Season 4 mode, Gathered Moonlight and Zenith Moon."
+    "pri": "In Season 1 mode take Twin Shadow Moon; in Season 4 mode, Gathered Moonlight and Zenith Moon. Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "only": 9,
    "chk": "Season 9 launch notes, Dec 8 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
    "id": "loong-moonburst-flight"
   },
   {
    "h": "loong",
    "n": "Star Pivot Toss",
    "m": "Secondary skill",
+   "t": "Star Toss activates Star Pivots. Phantom Stars adds pivots, leaves zones that re-activate for 3s, and stacks up to +200% damage per activation.",
    "r": "draft",
-   "asc": [],
+   "asc": [
+    "Brilliant Stars",
+    "Moon Among Stars",
+    "Interwoven Radiance",
+    "Nebula Bane",
+    "Star River Mirage",
+    "Star Confluence"
+   ],
    "wpn": [
     "Any weapon"
    ],
@@ -10122,22 +11399,42 @@
     "Skill Freak",
     "Overconsumption"
    ],
-   "core": 0,
-   "ascnote": "Regular ascensions aren't in the patch notes yet; they'll come from the in-game text export.",
+   "core": 2,
+   "ascnote": "From the 12/8 game text. Our pick order, untested.",
    "s9": {
     "why": "Each toss can hit a pivot several times, and every hit stacks the bonus.",
-    "pri": "In Season 1 mode take Starry Surge; in Season 4 mode, Nebula Convergence."
+    "pri": "In Season 1 mode take Starry Surge; in Season 4 mode, Nebula Convergence. Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
    "only": 9,
    "chk": "Season 9 launch notes, Dec 8 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
    "id": "loong-star-pivot-toss"
   },
   {
    "h": "loong",
    "n": "Moonlit Launcher",
    "m": "Weapon",
+   "t": "Moonlit Arms gives the primary weapon +2m explosion range, and Waxing Moon raises the odds of launcher exclusive inscriptions. Clear Shadow Radiance doubles Radiance shots while flying.",
    "r": "draft",
-   "asc": [],
+   "asc": [
+    "Moonflare",
+    "Boundless Radiance",
+    "Refined Radiance",
+    "Darkmoon Munitions",
+    "Cloud Catcher",
+    "Radiant Billow"
+   ],
    "wpn": [
     "Dragon Breath",
     "Tiger Cannon",
@@ -10154,14 +11451,26 @@
     "Field Proficiency",
     "Overconsumption"
    ],
-   "core": 0,
-   "ascnote": "Regular ascensions aren't in the patch notes yet; they'll come from the in-game text export.",
+   "core": 2,
+   "ascnote": "From the 12/8 game text. Our pick order, untested.",
    "s9": {
     "why": "Her talents are written for launchers.",
-    "pri": "In Season 4 mode take Spirit Moon Blessing (+8% Lucky Shot per 1m explosion range); in Season 1 mode, Dark Moon Glow."
+    "pri": "In Season 4 mode take Spirit Moon Blessing (+8% Lucky Shot per 1m explosion range); in Season 1 mode, Dark Moon Glow. Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "only": 9,
    "chk": "Season 9 launch notes, Dec 8 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
    "id": "loong-moonlit-launcher"
   }
  ],
@@ -10249,13 +11558,14 @@
   "facts": [
    "Live December 8. Season 8 (Myriad Souls) ended; older seasons are still playable from the Season panel in the Ready room.",
    "Wonder Sigils is only on Nightmare and Reincarnation. Collect Sigil Arts and Cloud Scripts during the run and pair them for effects, while fighting enhanced Special enemies.",
+   "The game text lists 60 Sigil Arts and 150 Cloud Scripts. Sigil Arts trigger on a cooldown; Cloud Scripts modify them by family (Spell, Boon, Fury/Rage, Yin-Yang, Freeze) or by slot position (Chain Release, Double Echo, Linked Engine). Full list: notes/season9-sigils.md in the repo.",
    "Lunar Melody DLC: Lang Yao (Ensemble, Chord Strike; charged weapons and Note Bubbles) and Loong (Wind Rider flight, Star Toss; launchers and explosion range).",
    "New weapons: Firefly (charged laser ejector, dual-wield), Red Prime (sniper; Artillery Form always crits), Wolfbrush (staff; General Wolf buffs all summons), Meltpaint (SMG, dual-wield; reload throws an exploding magazine).",
    "Act 5 Ancient Emberreach opens after the Act 4 boss. Enemy and terrain damage stacks Scorch; clearing Act 5 ends the run (no more Endless Journey or Boundless Dream). Final boss: Zhulong.",
    "Fixed: the \"Projectiles +1, Ammo Consumption +100%\" inscription gave the wrong projectile bonus. Builds that relied on it may be weaker."
   ],
   "watch": [
-   "Sigil Arts and Cloud Scripts: the patch notes only point to the in-game guide. The game text export will list them.",
+   "Boon Sigil Arts (Weapon Sigil, Skill Sigil, Magic Enhance, Spirit Enhance) stack to 30 and overflow into a second bonus. Boon Extension and Yin-Yang Boon make them last longer.",
    "Wolfbrush on summon heroes: Yoyo's Leaf Spirits, Nona's Iron Wing, Momo's weapon skill.",
    "Lang Yao with any charge weapon: Firefly, Golden Bow, Red Prime.",
    "Loong with launchers: +2m explosion range and better launcher inscription odds."
@@ -12372,6 +13682,10 @@
   "armillarysash": "Shots chain to up to 3 enemies. On hit: enemy Obtain 1 Ping stack; on Elemental Effect: enemy Obtain 2 Ping stacks (max 8 stacks)\\nDetonate Ping. More Ping stacks = higher DMG, more hits\\nFire DMG|Corrosion DMG|Lightning DMG",
   "dragonbreath": "Charge to fire a laser that explodes upon hitting enemies. Weapon enters a charging state after firing\\nActivating at the right time will fire a sky laser at enemies hit by this shot",
   "cloudedge": "Quickly cleave enemies, hitting enemies restores Weapon Skill resource. Also restores Weapon Skill resource while moving.\\nResource capacity: $num. After energy is fully charged, enter Enhanced Status to enhance attacks",
+  "firefly": "Charge to fire 1 sustained laser that deals multiple hits, with the last hit dealing the highest DMG\\nResources limit: $num. Hits grant Weapon Recharge. When fully charged, activate the Enhanced state: laser DMG increased, and summons 4 Glow Sprites that attack alongside your shots",
+  "redprime": "On Critical hit, Floating Cannon's next shot gains extra Projectiles. \\nResources limit: $num. Hits and Critical hits charge Red Prime. When fully charged, merge into Artillery Form: shots prioritize reserve ammo, deal AoE DMG and always Critical hit",
+  "wolfbrush": "Summons General Wolf to assist in battle. General Wolf prioritizes attacking enemies hit by Wolfbrush and applies a Ping. When attacking Pinged enemies, General Wolf unleashes Special attacks, and such enemies take increased DMG.\\nResource cap: $num. Attacks landed trigger Weapon Recharge. Once fully charged, General Wolf deals DMG in a large area. General Wolf is then Enhanced for 10s. During this time, the Ping applies to all summons, and other summons within 25m are also Enhanced",
+  "meltpaint": "Shots accumulate paint of different qualities based on hits\\nResources limit: $num. Throws the Magazine to reload; after it explodes, it releases paint projectiles that track enemies. Larger Magazine Capacity means more Projectiles; faster reload means stronger projectile stats",
   "optimizedorb": "Energy Orb cooldown -2s (Hero talent.)",
   "mysticguard": "Max Shield +20 (Hero talent.)",
   "widespreadsmoke": "Smoke Grenade Radius +40% (Hero talent.)",
@@ -12459,81 +13773,121 @@
   "darkmoonglow": "Season 1 ascension. Each enemy hit gives a stack (up to 20); the next shot spends them for +10% Final DMG and +5% Explosion Range each. Radiance shots gain +3 Projectiles.",
   "spiritmoonblessing": "Season 4 link. +8% Lucky Shot Chance per 1m of primary weapon Explosion Range.",
   "nebulaconvergence": "Season 4 link. +50% base DMG and +3m radius for [Star Pivot] impacts.",
-  "zenithmoon": "Season 4 link. [Phantom Moon] and [Moonburst] +60% DMG."
+  "zenithmoon": "Season 4 link. [Phantom Moon] and [Moonburst] +60% DMG.",
+  "stringsurge": "+600% Note Bubble DMG, +50% Explosion Range (Max level.)",
+  "dynamicrhythm": "[Rhythm] generation interval reduced by 60%, [Ensemble] duration +3s. During [Ensemble], each [Note Bubble] generated increases [Note Bubble] DMG by 20% (up to 200%) (Max level.)",
+  "rhythmtide": "+60% DMG per stack of [Rhythm] stack limit. After turning [Ensemble] On, immediately Obtain [Rhythm] stacks equal to the stack limit (Max level.)",
+  "hiddennote": "During Ensemble, each time a Note Bubble is generated, gain 2 extra Note Bubbles. +3 max Rhythm stacks. Outside of Ensemble, gaining 1 Rhythm stack generates 1 Note Bubble (Max level.)",
+  "wardingnote": "Each time a [Note Bubble] is spawned or popped, restores 5 Shield; during [Ensemble], an extra +5 Shield and gains 1 overshield (Max level.)",
+  "galefingers": "Shots from non-fully-charged Weapons deal 2 DMG when hitting [Note Bubbles]. During [Ensemble], [Chord] gains are doubled (Max level.)",
+  "chordvolley": "When [Chord] has at least 6 stacks, Weapon charge time is reduced by 40% and max charge Level is increased by 2. For each charge Level completed, Fire 1 extra shot (Max level.)",
+  "endlesschapter": "[Chord] stacks consumed when firing a charged weapon have a 40% chance to be Refunded. On a successful Refund, the next shot deals 40% increased Final DMG (Max level.)",
+  "chordrush": "While having [Chord], charge speed additionally increases by 15%, and Lucky Shot Chance increases by 20% (Max level.)",
+  "crescendo": "For each [Chord] stack consumed, Weapon DMG dealt increases by 15% (up to 120%) for 5s (Max level.)",
+  "fermata": "While charging, 30% chance to immune the incoming damage; the chance doubles after the charged shot is released, lasting 0.75s (Max level.)",
+  "symphoniccadenza": "During [Ensemble], +100% weapon Stability, and the Final DMG bonus provided by [Chord] to charge weapons is increased to 50% (Max level.)",
+  "powerchord": "[Chord Strike] DMG +600%. When the notes fired by [Chord Strike] hit the same enemy 4 times, deal 1 additional hit of DMG to it. (Max level.)",
+  "chordcascade": "During [Ensemble], when [Chord] stacks are no less than 6, casting [Chord Strike] loses 6 [Chord] stacks instead of gaining them. Additionally, [Chord Strike]'s charge time is reduced by 90%, its Final DMG and note radius are increased by 20%, and it releases 1 extra wave of notes (Max level.)",
+  "piercingnote": "[Chord Strike] +3 notes fired, +3 enemies pierced, +50% Note Range (Max level.)",
+  "echosurge": "For each [Chord] stack obtained, skill DMG increases by 20% (up to 240%) for 6s (Max level.)",
+  "unendingmelody": "Secondary Skill capacity +3. For every 6 stacks of [Chord] change, restore 1 Secondary Skill use (Max level.)",
+  "layeredchord": "Obtain 6 [Chord] stacks when entering [Ensemble]. During [Ensemble], the stack limit of [Chord] is doubled (Max level.)",
+  "refinedradiance": "Gain 4 stacks of [Scattered Radiance] when entering Flight. When [Moon Radiance] is greater than 90, firing will cost 90 [Moon Radiance] and gain 4 stacks of [Scattered Radiance] (Max level.)",
+  "boundlessradiance": "Shot Counts required to obtain [Scattered Radiance] -1. When costing [Scattered Radiance], that shot deals +150% DMG, Projectiles +1 (Max level.)",
+  "cloudcatcher": "During Flight, gain 1 stack per second (up to 15 stacks), +10% Lucky Shot Chance, lasting 15s. At max stacks, Movement Speed +30% (Max level.)",
+  "radiantbillow": "Gain 1 count stack upon obtaining 2 stacks of [Scattered Radiance]. Weapons can consume count stacks to keep firing when the Magazine is empty. Per count stack consumed, Flight duration is extended by 1s (up to 5s) (Max level.)",
+  "darkmoonmunitions": "+100% Ammo capacity. Consuming Ammo of non-primary Weapons also grants 25% [Moon Radiance] (Max level.)",
+  "moonflare": "Primary weapon Explosion Range +40%. If a Monster is within 70% of the explosion radius from the explosion center, +50% DMG dealt to it; if within 30%, +100% DMG dealt to it (Max level.)",
+  "brilliantstars": "[Star Toss] and [Star Pivot] DMG +400%, DMG range +1m (Max level.)",
+  "moonamongstars": "[Star Toss] capacity +6. For every 1 [ Star Pivot ] that dissipates, restore 1 use of [Star Toss] and 5 [Moon Radiance] (Max level.)",
+  "interwovenradiance": "When a [Star Pivot] is activated, it Costs 20 [Moon Radiance], making all [Star Pivots] on the field deal 1 instance of 200% Final DMG. +1 [Star Pivot] count cap (Max level.)",
+  "starrivermirage": "[Star Pivot] pull range +2m. Enemies within the range take +30% DMG and are inflicted with 50% slow. These effects persist for 2s after leaving the range (Max level.)",
+  "starconfluence": "For every 20 [Moon Radiance] consumed or restored, [Star Pivot] CD is reduced by 0.5s, and Weapon and Skill DMG dealt is increased by 20% for 6s (Max level.)",
+  "nebulabane": "Star Pivot's DMG range and spread speed +100%. When its DMG hits an enemy, it applies 1 stack of Ping (up to 5 stacks), each stack increasing the Final DMG [Star Pivot] deals to that enemy by 40% (Max level.)",
+  "moonimpact": "[Phantom Moon] and [Moonburst] deal +450% DMG, with an extra +10% per 10 [Moon Radiance] obtained, lasting 8s (Max level.)",
+  "moonshadowraiment": "Flight duration +20s. Each projectile fired by [Phantom Moon] restores 3 Shield and +3 Shield cap for 6s (Max level.)",
+  "moonlitascent": "Upon entering Flight, immediately gain 50 [Moon Radiance] and perform Level 1 Level Up. During Flight, after accumulating 150/200 [Moon Radiance], perform Level 2/3 Level Up; resets when Flight ends Level 3 Level Up: Level 1 and Level 2 Level Up effects are doubled (Max level.)",
+  "phantommooncycle": "[Phantom Moon] restores 3 [Moon Radiance] when attacking, and additionally restores 4 for every 20 projectiles fired by [Phantom Moon]. After a total of 50 [Moon Radiance] is consumed, [Phantom Moon] immediately performs 1 attack with +100% Projectiles (Max level.)",
+  "phantommoongleam": "During Flight, 10% of DMG dealt is stored. Each projectile fired by [Phantom Moon] additionally deals 1% of the stored DMG. When Flight ends, stored DMG is reduced by 100% (Max level.)",
+  "moonwindcycle": "When [Flight] ends, -15% [Wind Rider] CD per 100 [Moon Radiance] consumed during that [Flight] (up to 60%) (Max level.)"
  },
  "wnames": [
   "Radioactive Gauntlet",
   "Thunderclap Gloves",
   "Crimson Firescale",
-  "Deafening Mortar",
   "Scorching Rounds",
+  "Deafening Mortar",
   "Poisonous Ghost",
   "Lightning Ksana",
   "Lightning Blast",
-  "Armillary Sash",
-  "Double Caliber",
   "Concealed Ammo",
   "Frenzied Shark",
+  "Double Caliber",
+  "Armillary Sash",
   "Piercing Flame",
+  "Aura of Venom",
+  "Star Devourer",
   "Flowing Light",
   "Thunder Storm",
   "Dragon Breath",
-  "Star Devourer",
-  "Aura of Venom",
-  "Bloody Drill",
-  "Dragonchaser",
-  "Laser Gloves",
+  "Storm Chaser",
   "Cloud Weaver",
   "Phoenix Roar",
-  "Storm Chaser",
-  "Rainbow Arch",
-  "Tiger Cannon",
   "Angelic Aura",
+  "Dragonchaser",
+  "Tiger Cannon",
+  "Laser Gloves",
+  "Rainbow Arch",
+  "Bloody Drill",
+  "Jet Octopus",
   "Fire Dragon",
+  "Drift Shard",
   "Viper Sight",
   "Strike Wing",
-  "Bone Dragon",
   "Crane Chant",
-  "Drift Shard",
-  "Jet Octopus",
+  "Bone Dragon",
+  "Cloud Edge",
+  "Fire Tower",
   "Golden Bow",
   "Woodpecker",
-  "Fire Tower",
   "Glimmering",
-  "Cloud Edge",
-  "Wheel Saw",
-  "Porcupine",
-  "Big Hippo",
-  "Clawspray",
-  "Arc Light",
-  "Demonlore",
-  "Wild Hunt",
   "Dual Fang",
-  "Star Ring",
-  "Wolf Gaze",
+  "Wolfbrush",
+  "Clawspray",
   "Icy Spear",
+  "Porcupine",
+  "Arc Light",
+  "Wheel Saw",
+  "Red Prime",
+  "Star Ring",
+  "Meltpaint",
+  "Demonlore",
+  "Big Hippo",
+  "Wild Hunt",
+  "Wolf Gaze",
   "Revealer",
-  "Shrieker",
-  "Purgator",
   "Talisman",
+  "Purgator",
+  "Shrieker",
   "Illusion",
+  "Justice",
+  "Starfly",
+  "Firefly",
   "Hexagon",
-  "Rainbow",
-  "Tempest",
+  "Scalpel",
   "Foundry",
+  "Jackpot",
+  "Rainbow",
+  "Tracker",
+  "Tempest",
   "Goshawk",
   "Cavalry",
-  "Starfly",
-  "Justice",
-  "Tracker",
-  "Jackpot",
-  "Scalpel",
   "Sunder",
-  "Brick",
   "Pupil",
+  "Sting",
+  "Brick",
   "Prism",
   "Argus",
-  "Sting",
   "Hell"
  ],
  "talents": {

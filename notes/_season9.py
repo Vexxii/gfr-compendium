@@ -52,7 +52,7 @@ ASCN = "Regular ascensions aren't in the patch notes yet; they'll come from the 
 
 
 def draft(h, n, m, t, bls, wpn, why, pri, scr=(), core=0):
-    return {'h': h, 'n': n, 'm': m, 'r': 'draft', 'asc': [], 'wpn': list(wpn), 'scr': list(scr), 'bls': list(bls), 'core': core,
+    return {'h': h, 'n': n, 'm': m, 't': t, 'r': 'draft', 'asc': [], 'wpn': list(wpn), 'scr': list(scr), 'bls': list(bls), 'core': core,
             'ascnote': ASCN, 's9': {'why': why, 'pri': pri}, 'only': 9, 'chk': 'Season 9 launch notes, Dec 8 2026'}
 
 
@@ -127,6 +127,59 @@ s['watch'] = [
  'Loong with launchers: +2m explosion range and better launcher inscription odds.',
 ]
 s['drafts'] = [{'n': 'Sigil Arts + Cloud Scripts combos', 'h': 'Any', 't': 'Only on Nightmare and Reincarnation. Find one Sigil Art that triggers on every hit, then stack Cloud Scripts on it. The combo list comes from the in-game guide.'}]
+
+# --- From the 12/8 in-game text export (notes/gametext.json) ---
+g = json.load(open('C:/dev/GFR Compendium/notes/gametext.json', encoding='utf-8'))
+parts = {}
+for k, v in g.items():
+    for q in k.split('|'): parts[q] = v
+cl = lambda x: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', x).replace('\\n', ' ')).strip()
+for i in list(range(2601, 2619)) + list(range(3901, 3919)):
+    n = cl(parts.get(f'talent_name_{i}', ''))
+    ds = [cl(v) for q, v in parts.items() if re.fullmatch(rf'talent_desc_{i}(_\d+)?', q)]
+    if n and ds:
+        d['desc'][key(n)] = max(ds, key=len) + ' (Max level.)'
+ASC = {
+ 'Presto Charged Shots': (['Chord Volley', 'Chord Rush', 'Crescendo', 'Symphonic Cadenza', 'Endless Chapter', 'Layered Chord', 'Fermata'], 3),
+ 'Rhapsody Notes': (['Power Chord', 'Piercing Note', 'Echo Surge', 'Unending Melody', 'Chord Cascade', 'Layered Chord'], 2),
+ 'Note Bubble Chain': (['String Surge', 'Hidden Note', 'Dynamic Rhythm', 'Rhythm Tide', 'Warding Note', 'Gale Fingers'], 2),
+ 'Moonburst Flight': (['Moon Impact', 'Moonlit Ascent', 'Moonshadow Raiment', 'Phantom Moon Cycle', 'Phantom Moon Gleam', 'Moonwind Cycle'], 2),
+ 'Star Pivot Toss': (['Brilliant Stars', 'Moon Among Stars', 'Interwoven Radiance', 'Nebula Bane', 'Star River Mirage', 'Star Confluence'], 2),
+ 'Moonlit Launcher': (['Moonflare', 'Boundless Radiance', 'Refined Radiance', 'Darkmoon Munitions', 'Cloud Catcher', 'Radiant Billow'], 2),
+}
+for b in B:
+    if b['n'] in ASC:
+        b['asc'], b['core'] = ASC[b['n']]
+        b['ascnote'] = 'From the 12/8 game text. Our pick order, untested.'
+        assert all(key(a) in d['desc'] for a in b['asc']), b['n']
+
+# Season 9 plan for every build: boon Sigil Arts for its damage type plus Cloud Scripts that extend or refresh them.
+SIG = json.load(open('C:/dev/GFR Compendium/notes/s9_sigils.json', encoding='utf-8'))
+SA, CS = set(SIG['sigil_arts']), set(SIG['cloud_scripts'])
+PLAN = {
+ 'Weapon': (['Weapon Sigil', 'Crit Damage Talisman', 'Level Talisman'], ['Weapon Boon', 'Boon Extension', 'Magazine Arcana']),
+ 'Primary skill': (['Magic Enhance', 'Mana Haste', 'Spell Refresh'], ['Primary Haste', 'Primary Enhance', 'Primary Arcana']),
+ 'Secondary skill': (['Spirit Enhance', 'Spirit Recovery', 'Spirit-Burn Arcana'], ['Spirit Reserve', 'Secondary Arcana', 'Boon Extension']),
+ 'Season skill': (['Skill Sigil', 'Inner Force Recovery', 'Meteor Sigil'], ['Spell Enhance', 'Growth Cooldown', 'Rapid Cooldown']),
+ 'Other': (['Skill Sigil', 'Inner Force Recovery', 'Meteor Sigil'], ['Spell Enhance', 'Growth Cooldown', 'Rapid Cooldown']),
+}
+EL = [('Fire', 'Fire Mastery'), ('Lightning', 'Lightning Mastery'), ('Corrosion', 'Corrosion Mastery')]
+for b in B:
+    if b.get('only') == 8: continue
+    sa, cs = (list(x) for x in PLAN[b['m']])
+    txt = b.get('t', '') + ' ' + b['n']
+    el = next((m for e, m in EL if re.search(r'\b' + e + r'\b', txt)), None)
+    if el: sa[2] = el; cs[2] = 'Elemental Orb'
+    assert set(sa) <= SA and set(cs) <= CS, (sa, cs)
+    line = f"Sigil Arts: {', '.join(sa)}. Cloud Scripts: {', '.join(cs)}."
+    b['sig'] = [sa, cs]
+    if b.get('s9'):
+        b['s9']['pri'] = b['s9']['pri'].split(' Sigil Arts:')[0] + ' ' + line
+    else:
+        b['s9'] = {'why': 'Our pick from the Season 9 game text, untested: boon Sigil Arts for this build\'s damage type, and Cloud Scripts that extend or refresh them.', 'pri': line}
+d['season']['facts'].insert(2, 'The game text lists 60 Sigil Arts and 150 Cloud Scripts. Sigil Arts trigger on a cooldown; Cloud Scripts modify them by family (Spell, Boon, Fury/Rage, Yin-Yang, Freeze) or by slot position (Chain Release, Double Echo, Linked Engine). Full list: notes/season9-sigils.md in the repo.')
+d['season']['watch'][0] = 'Boon Sigil Arts (Weapon Sigil, Skill Sigil, Magic Enhance, Spirit Enhance) stack to 30 and overflow into a second bonus. Boon Extension and Yin-Yang Boon make them last longer.'
+
 for b in B:
     if 'id' not in b:
         b['id'] = re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', (b['h'] + '-' + b['n']).lower())).strip('-')
