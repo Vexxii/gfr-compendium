@@ -7,8 +7,8 @@ d = json.load(open(P, encoding='utf-8')); B = d['builds']
 key = lambda n: re.sub(r'[^a-z]', '', re.sub(r'\(.*?\)|\s\d+$', '', n.lower()))
 
 H = {h['id']: h for h in d['heroes']}
-H['ly'].update(p='Ensemble', s='Chord Strike', id_="Charged-weapon and note hero. Ensemble spawns Note Bubbles and buffs charged weapons; Chord Strike fires a piercing note that deals AoE damage and makes more bubbles. HP and shield stats aren't in the patch notes.")
-H['loong'].update(p='Wind Rider', s='Star Toss', id_="Flies for 20s and casts Moonburst (1200 damage in 6m) from Moon Radiance; Star Toss hits for 300 in 4m and activates Star Pivots. Talents favour launchers and explosion range. HP and shield stats aren't in the patch notes.")
+H['ly'].update(p='Ensemble', s='Chord Strike', hp='up to 75', **{'def': 'Shield up to 95'}, spd=5.5, id_="Charged-weapon and note hero. Ensemble spawns Note Bubbles and buffs charged weapons; Chord Strike fires a piercing note that deals AoE damage and makes more bubbles. Stats are the in-game Hero screen values with talents (12/8).")
+H['loong'].update(p='Wind Rider', s='Star Toss', hp='up to 105', **{'def': 'Shield up to 115'}, spd=6.5, id_="Flies for 20s and casts Moonburst (1200 damage in 6m) from Moon Radiance; Star Toss hits for 300 in 4m and activates Star Pivots. Talents favour launchers and explosion range. Stats are the in-game Hero screen values with talents (12/8).")
 
 d['talents']['ly'] = [
  ['Swift Strings', 'During [Ensemble], +50% Movement Speed, and [Note Bubble] DMG +200'],
