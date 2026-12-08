@@ -177,6 +177,24 @@ for b in B:
         b['s9']['pri'] = b['s9']['pri'].split(' Sigil Arts:')[0] + ' ' + line
     else:
         b['s9'] = {'why': 'Our pick from the Season 9 game text, untested: boon Sigil Arts for this build\'s damage type, and Cloud Scripts that extend or refresh them.', 'pri': line}
+# Hover text for every picked Sigil Art and Cloud Script, from the game text (max level).
+def sigtxt(entries):
+    out = []
+    for e in entries:
+        i = e['intro']; t = i[max(i, key=int)]
+        t = re.sub(r'\$\w+(\*0\.01)?', 'X', t).replace('\\n', ' ').replace('[', '').replace(']', '')
+        out.append(re.sub(r'\s+', ' ', t).strip().rstrip('.') + '.')
+    if len(out) == 1: return out[0]
+    return out[0] + ' Stacking form: ' + out[1]
+SEEN = set()
+for b in B:
+    for n in sum(b.get('sig', []), []):
+        k = key(n)
+        if k in SEEN: continue
+        SEEN.add(k)
+        src = SIG['sigil_arts'].get(n) or SIG['cloud_scripts'][n]
+        t = ('Season 9 Sigil Art (level 3): ' if n in SA else 'Season 9 Cloud Script: ') + sigtxt(src)
+        d['desc'][k] = t + (' Season 8 Soul Jade: ' + d['desc'][k] if k in d['desc'] else '')
 d['season']['facts'].insert(2, 'The game text lists 60 Sigil Arts and 150 Cloud Scripts. Sigil Arts trigger on a cooldown; Cloud Scripts modify them by family (Spell, Boon, Fury/Rage, Yin-Yang, Freeze) or by slot position (Chain Release, Double Echo, Linked Engine). Full list: notes/season9-sigils.md in the repo.')
 d['season']['watch'][0] = 'Boon Sigil Arts (Weapon Sigil, Skill Sigil, Magic Enhance, Spirit Enhance) stack to 30 and overflow into a second bonus. Boon Extension and Yin-Yang Boon make them last longer.'
 
