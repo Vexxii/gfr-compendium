@@ -184,6 +184,10 @@ d['season']['watch'][0] = 'Boon Sigil Arts (Weapon Sigil, Skill Sigil, Magic Enh
 # tested them this season; our own theory builds -> draft.
 for b in B:
     b['r9'] = 'draft' if b.get('only') == 9 or (b['r'] == 'draft' and not b.get('src')) else 'untested'
+# Season 9 view only: drop notes about replaying older seasons (user doesn't care about them, 2026-12-08).
+for b in B:
+    if b.get('s9'):
+        b['s9']['pri'] = re.sub(r'\s*(In|in) Season [14] mode[^.]*\.', '', b['s9']['pri']).strip()
 for b in B:
     if 'id' not in b:
         b['id'] = re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', (b['h'] + '-' + b['n']).lower())).strip('-')
