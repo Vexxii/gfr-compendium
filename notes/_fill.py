@@ -10,12 +10,12 @@ VAGUE = {'crit + cooldown scrolls', 'cooldown scrolls', 'skill damage', 'weapon 
          'as many scrolls as possible', 'max HP scrolls', 'skill damage scrolls', 'CritX scrolls',
          '(wiki has no ascension list yet)', 'every primary-skill (Rage Morph) ascension', 'weapon / Shadowbind picks'}
 CRIT = ['Hawkeye Sight', 'Glazed Sight', 'Penetration Bullet']
-MOVE = ['Abnormal Speed', 'Strategic Advantage', 'Gold Medal']
+MOVE = ['Abnormal Speed', 'Strategic Advantage', 'Spirit Bible']
 WSK = ['Bluff', 'Arms Dealer', 'Elemental Magazine']
 SCR = {
  'Energy Blade': ['Hawkeye Sight', 'Penetration Bullet'],
  'Pyrodominance': ['Fire Enthusiast', 'Elemental Power', 'Double Exhilaration'],
- 'Support': ['Double Exhilaration', 'Elemental Weave', 'Stone Skin'],
+ 'Support': ['Double Exhilaration', 'Elemental Weave', 'Elemental Power'],
  'Explosive Weapon': ['Surprise Bonus'],
  'Shotgun + Double Tap': ['Arms Dealer', 'Hawkeye Sight'],
  'Hail of Bullets': ['Hawkeye Sight', 'Bluff'],
@@ -46,16 +46,16 @@ SCR = {
  'Vigour Immolation Gunner (draft)': ['Bluff'],
  'Shadow Merge Rage (draft)': ['Enduring Caster'],
  'POLE MONARCH Orb Pendant': ['Hawkeye Sight', 'Merciless Strike', 'Fast-Loader'],
- 'Qi Shotgun (1-mag)': ['Fast-Loader', 'Dormant Bullet', 'Brief Respite'],
+ 'Qi Shotgun (1-mag)': ['Fast-Loader', 'Dormant Bullet', 'Arms Dealer'],
  'Drift Shard Sniper': CRIT, 'Purgator Weak Spot': CRIT,
  'Corrosion Orb Pendant': ['Corrosion Enthusiast', 'Elemental Power', 'Double Exhilaration'],
  'Dragon Pendant Scroll Control': ['Curiosity Box', 'Effective Split', 'Take It All'],
- 'Rage Morph Punch': ['Spirit Bible', 'Enduring Caster', 'Flesh and Bones'],
+ 'Rage Morph Punch': ['Spirit Bible', 'Enduring Caster', 'Surprise Bonus'],
  'Shadowbind Shotgun': ['Arms Dealer', 'Bluff'],
  'R10 High-RoF Tao': ['Arms Dealer'],
  'Gluttony Leap': ['Gold Medal'], 'Oppressor Blood Pact Leap': ['Gold Medal'],
- 'Lu Wu Shield Leaf Spirits': ['Spirit Bible', 'Reinforced Eggshell', 'Paranormality'],
- 'Meltpaint Reload Bombs': ['Brief Respite'],
+ 'Lu Wu Shield Leaf Spirits': ['Spirit Bible', 'Paranormality', 'Surprise Bonus'],
+ 'Meltpaint Reload Bombs': ['Fast-Loader'],
  'Tornado Slam': ['Advanced Joggers', 'Propulsion Device', 'Windrider'],
  'Auto Cards Orb': ['Hawkeye Sight', 'Penetration Bullet', 'Spirit Bible'],
  'Lucky Dragon Farm': ['Corrosion Enthusiast', 'Elemental Power', 'Extra Surprise'],
@@ -72,7 +72,7 @@ ASC = {
  'Enhanced Scroll': ZXW, 'Dragon Pendant Scroll Control': ZXW,
  'Vigour Immolation Gunner (draft)': ['Vigour Burn', 'Vigour Stride', 'Profound Shadow', 'Celestial Embodiment'],
  'Shadow Merge Rage (draft)': ['Celestial Embodiment', 'Eternal Cloud', 'Vigour Burn', 'Vigour Stride'],
- 'Rage Morph Punch': ['Vigour Burn', 'Vigour Stride', 'Eternal Cloud', 'Versatile Fighter'],
+ 'Rage Morph Punch': ['Vigour Burn', 'Vigour Stride', 'Eternal Cloud', 'Celestial Embodiment'],
  'Shadowbind Shotgun': ['Profound Shadow', 'Celestial Embodiment', 'Spirit Flow', 'Versatile Fighter'],
  'Tempest Momo': ['Shade Drawing'], 'Tempest Orb Starter': ['Shade Drawing'],
  'Purgator Weak Spot': ['Crippling Torment'],
