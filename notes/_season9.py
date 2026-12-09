@@ -272,5 +272,42 @@ for b in B:
 for b in B:
     if 'id' not in b:
         b['id'] = re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', (b['h'] + '-' + b['n']).lower())).strip('-')
+# Gemini inscription picks (wiki names g1-g8, Template:InscriptionDesc). Only for builds where the guns matter.
+GEM = {
+ 'Magazine share': 'Both weapons share magazine capacity. +10 stacks per second while firing, +5 on hit, each +0.75% weapon damage for 10s; max stacks = shared magazine.',
+ 'Element share': "Both weapons share their elemental advantages, with a chance to apply the other weapon's elemental effect.",
+ 'CritX share': 'Both weapons share their CritX bonus, but -50% Stability.',
+ 'Spores': "Plant spores on hit, one per projectile of both weapons. At 30 spores, deal extra weapon damage. Spore damage can't crit or Lucky Shot.",
+ 'Kill swap': "Killing an enemy with the held weapon gives the off-hand weapon's next shot +50% base damage (up to 6 shots).",
+ 'One shot magazine': 'Magazine fixed at 1. Reloading gives +50% total weapon damage for 5s (up to 150%). The higher-damage weapon reloads 50% faster; the lower one gets +70% Lucky Shot.',
+ 'Multi explosion': "Explosion range scales with ammo left in the magazine (0.8m minimum). Extra explosions = the other weapon's range / this weapon's range, rounded down.",
+ 'Weapon Skill share': 'Weapon skill resource cap becomes half of both caps combined. Each 5% of resource spent gives a stack of +6% Final Weapon DMG (up to +150%) for 15s.',
+}
+for n, t in GEM.items():
+    d['desc'][key(n)] = 'Gemini inscription (both weapons need it): ' + t
+CX, EL2, SP, MS, OS, MX, WS = 'CritX share', 'Element share', 'Spores', 'Magazine share', 'One shot magazine', 'Multi explosion', 'Weapon Skill share'
+GEMS = {
+ 'Energy Blade': [CX, OS], 'Pyrodominance': [EL2], 'Smoke Grenade': [EL2], 'Support': [EL2],
+ 'Dual-Wield': [MS, CX], 'Unkillable Infinite Dual-Wield': [MS], 'Explosive Weapon': [MX], 'Strive to Survive': [MS],
+ 'Shotgun + Double Tap': [SP, CX], 'Hail of Bullets': [OS],
+ 'Powerful Weapon (Sniper)': [CX], 'Rapid Sniper': [CX, MS], 'Melee': [CX], 'Counterviolence Explosive': [CX, MX],
+ 'Low-CritX Gradual Improvement': [CX], 'Miasma Spam': [EL2], 'Drift Shard Sniper': [CX],
+ 'Warlike Blade': [SP], 'R10 High-RoF Tao': [SP, MS], 'Libra Warrior': [MS],
+ 'Sniper Soul Strike': [CX], 'Want Them All Shrieker': [CX, MX], 'Launcher Soul Strike': [MX], 'Weapon Boosting (Qi)': [OS],
+ 'Qi Shotgun (1-mag)': [OS], 'Red Prime Soul Strike': [CX, WS],
+ 'Energy Draining': [EL2], 'Fire Weapon': [EL2], 'Spiritual Flame': [EL2],
+ 'One-Shot (Last Star)': [OS], 'Pistol Crit': [CX], 'Weapon Weak Spot': [CX], 'Purgator Weak Spot': [CX],
+ 'Weapon Skill': [WS], 'Tempest Momo': [WS], 'Vigour Immolation Gunner (draft)': [OS, CX], 'Shadowbind Shotgun': [SP, CX],
+ 'Corrosion Staff (draft)': [EL2], 'Wolfbrush Summon Army': [WS, EL2], 'Meltpaint Reload Bombs': [MS, WS],
+ 'Presto Charged Shots': [CX, WS], 'Moonlit Launcher': [MX], 'Meltpaint Crit Flight': [CX, WS],
+ 'Wolfbrush Thunder Storm': [EL2, WS], 'Charged Launcher Bubbles': [MX],
+ # Season 8 builds
+ 'POLE MONARCH Orb Pendant': [OS], 'Corrosion Orb Pendant': [EL2], 'Lu Wu Shield Leaf Spirits': [EL2],
+ 'Jellyfish Elemental Prince': [EL2], 'Golem Laser Weak Spot': [CX], 'Ember Tide': [EL2],
+ 'Rubber-band Soul Strike': [MX], 'Feral Hunt Tao': [MS], 'Star Ring Crit': [CX], 'Lu Wu Gunner': [MS], 'Lu Wu Weapon': [MS], 'Tempest Orb Starter': [MX],
+}
+for b in B:
+    if b['n'] in GEMS: b['gem'] = GEMS.pop(b['n'])
+assert not GEMS, GEMS
 json.dump(d, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print([b['n'] for b in B if b.get('only') == 9])

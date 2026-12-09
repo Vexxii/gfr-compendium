@@ -297,6 +297,10 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "CritX share",
+    "One shot magazine"
    ]
   },
   {
@@ -411,6 +415,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "Element share"
    ]
   },
   {
@@ -524,6 +531,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "Element share"
    ]
   },
   {
@@ -647,6 +657,9 @@
    "r9": "untested",
    "prev": [
     "ok"
+   ],
+   "gem": [
+    "Element share"
    ]
   },
   {
@@ -999,6 +1012,10 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "Magazine share",
+    "CritX share"
    ]
   },
   {
@@ -1115,6 +1132,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "Magazine share"
    ]
   },
   {
@@ -1237,6 +1257,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "Multi explosion"
    ]
   },
   {
@@ -1582,6 +1605,9 @@
    "r9": "untested",
    "prev": [
     "ok"
+   ],
+   "gem": [
+    "Magazine share"
    ]
   },
   {
@@ -1813,6 +1839,10 @@
    "r9": "untested",
    "prev": [
     "broken"
+   ],
+   "gem": [
+    "Spores",
+    "CritX share"
    ]
   },
   {
@@ -1936,6 +1966,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "One shot magazine"
    ]
   },
   {
@@ -2293,6 +2326,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "CritX share"
    ]
   },
   {
@@ -2414,6 +2450,10 @@
    "r9": "untested",
    "prev": [
     "ok"
+   ],
+   "gem": [
+    "CritX share",
+    "Magazine share"
    ]
   },
   {
@@ -2762,6 +2802,9 @@
    "r9": "untested",
    "prev": [
     "ok"
+   ],
+   "gem": [
+    "CritX share"
    ]
   },
   {
@@ -2881,6 +2924,10 @@
    "r9": "untested",
    "prev": [
     "broken"
+   ],
+   "gem": [
+    "CritX share",
+    "Multi explosion"
    ]
   },
   {
@@ -3004,6 +3051,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "CritX share"
    ]
   },
   {
@@ -3119,6 +3169,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "Element share"
    ]
   },
   {
@@ -3239,6 +3292,9 @@
    "r9": "untested",
    "prev": [
     "broken"
+   ],
+   "gem": [
+    "Spores"
    ]
   },
   {
@@ -4310,6 +4366,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "Magazine share"
    ]
   },
   {
@@ -4430,6 +4489,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "CritX share"
    ]
   },
   {
@@ -4547,6 +4609,10 @@
    "r9": "untested",
    "prev": [
     "broken"
+   ],
+   "gem": [
+    "CritX share",
+    "Multi explosion"
    ]
   },
   {
@@ -4666,6 +4732,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "Multi explosion"
    ]
   },
   {
@@ -4898,6 +4967,9 @@
    "r9": "untested",
    "prev": [
     "ok"
+   ],
+   "gem": [
+    "One shot magazine"
    ]
   },
   {
@@ -5016,6 +5088,9 @@
    "r9": "untested",
    "prev": [
     "broken"
+   ],
+   "gem": [
+    "Element share"
    ]
   },
   {
@@ -5133,6 +5208,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "Element share"
    ]
   },
   {
@@ -5361,6 +5439,9 @@
    "r9": "untested",
    "prev": [
     "ok"
+   ],
+   "gem": [
+    "Element share"
    ]
   },
   {
@@ -5712,6 +5793,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "One shot magazine"
    ]
   },
   {
@@ -5948,6 +6032,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "CritX share"
    ]
   },
   {
@@ -6770,6 +6857,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "CritX share"
    ]
   },
   {
@@ -7110,6 +7200,9 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "Weapon Skill share"
    ]
   },
   {
@@ -7454,7 +7547,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "draft"
+   "r9": "draft",
+   "gem": [
+    "One shot magazine",
+    "CritX share"
+   ]
   },
   {
    "h": "cj",
@@ -7688,7 +7785,10 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Corrosion Mastery. Cloud Scripts: Primary Haste, Primary Enhance, Elemental Orb."
    },
-   "r9": "draft"
+   "r9": "draft",
+   "gem": [
+    "Element share"
+   ]
   },
   {
    "h": "yoyo",
@@ -7897,7 +7997,10 @@
    "only": 8,
    "id": "xz-pole-monarch-orb-pendant",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "untested",
+   "gem": [
+    "One shot magazine"
+   ]
   },
   {
    "h": "xz",
@@ -8017,6 +8120,9 @@
    "r9": "untested",
    "prev": [
     "broken"
+   ],
+   "gem": [
+    "One shot magazine"
    ]
   },
   {
@@ -8237,6 +8343,9 @@
    "r9": "untested",
    "prev": [
     "ok"
+   ],
+   "gem": [
+    "CritX share"
    ]
   },
   {
@@ -8343,7 +8452,10 @@
    "only": 8,
    "id": "cp-corrosion-orb-pendant",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "untested",
+   "gem": [
+    "Element share"
+   ]
   },
   {
    "h": "zx",
@@ -8685,6 +8797,10 @@
    "r9": "untested",
    "prev": [
     "ok"
+   ],
+   "gem": [
+    "Spores",
+    "CritX share"
    ]
   },
   {
@@ -8809,6 +8925,10 @@
    "r9": "untested",
    "prev": [
     "strong"
+   ],
+   "gem": [
+    "Spores",
+    "Magazine share"
    ]
   },
   {
@@ -8917,6 +9037,9 @@
    "r9": "untested",
    "prev": [
     "broken"
+   ],
+   "gem": [
+    "Weapon Skill share"
    ]
   },
   {
@@ -9037,6 +9160,9 @@
    "r9": "untested",
    "prev": [
     "ok"
+   ],
+   "gem": [
+    "CritX share"
    ]
   },
   {
@@ -9215,7 +9341,10 @@
    "only": 8,
    "id": "yoyo-lu-wu-shield-leaf-spirits",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "untested",
+   "gem": [
+    "Element share"
+   ]
   },
   {
    "h": "cp",
@@ -9312,7 +9441,10 @@
    "only": 8,
    "id": "cp-jellyfish-elemental-prince",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "untested",
+   "gem": [
+    "Element share"
+   ]
   },
   {
    "h": "ll",
@@ -9593,7 +9725,10 @@
    "only": 8,
    "id": "lyn-golem-laser-weak-spot",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "untested",
+   "gem": [
+    "CritX share"
+   ]
   },
   {
    "h": "nona",
@@ -9743,7 +9878,11 @@
      "Primary Arcana"
     ]
    ],
-   "r9": "draft"
+   "r9": "draft",
+   "gem": [
+    "Weapon Skill share",
+    "Element share"
+   ]
   },
   {
    "h": "xz",
@@ -9791,7 +9930,11 @@
      "Magazine Arcana"
     ]
    ],
-   "r9": "draft"
+   "r9": "draft",
+   "gem": [
+    "CritX share",
+    "Weapon Skill share"
+   ]
   },
   {
    "h": "ab",
@@ -9840,7 +9983,11 @@
      "Magazine Arcana"
     ]
    ],
-   "r9": "draft"
+   "r9": "draft",
+   "gem": [
+    "Magazine share",
+    "Weapon Skill share"
+   ]
   },
   {
    "h": "li",
@@ -9936,7 +10083,10 @@
    "only": 8,
    "id": "li-ember-tide",
    "chk": "Season 8, Dec 2026",
-   "r9": "draft"
+   "r9": "draft",
+   "gem": [
+    "Element share"
+   ]
   },
   {
    "h": "ab",
@@ -10367,7 +10517,10 @@
    "ascnote": "From the creator's tier sheet: tier 1 first, then 2, then 3.",
    "id": "tao-feral-hunt-tao",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "untested",
+   "gem": [
+    "Magazine share"
+   ]
   },
   {
    "h": "tao",
@@ -10709,7 +10862,10 @@
    "ascnote": "Only Wombo Combo is on the sheet; the rest are guessed from our Sniper Soul Strike build.",
    "id": "xz-rubber-band-soul-strike",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "untested",
+   "gem": [
+    "Multi explosion"
+   ]
   },
   {
    "h": "nona",
@@ -10820,7 +10976,10 @@
    "ascnote": "Guessed: the sheet shows no ascensions, so these are from our Pistol Crit build.",
    "id": "nona-star-ring-crit",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "untested",
+   "gem": [
+    "CritX share"
+   ]
   },
   {
    "h": "qs",
@@ -11057,7 +11216,10 @@
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "cj-lu-wu-gunner",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "untested",
+   "gem": [
+    "Magazine share"
+   ]
   },
   {
    "h": "li",
@@ -11166,7 +11328,10 @@
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "li-lu-wu-weapon",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "untested",
+   "gem": [
+    "Magazine share"
+   ]
   },
   {
    "h": "momo",
@@ -11266,7 +11431,10 @@
    "mnote": "A beginner build.",
    "id": "momo-tempest-orb-starter",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "untested",
+   "gem": [
+    "Multi explosion"
+   ]
   },
   {
    "h": "zx",
@@ -11539,7 +11707,11 @@
     ]
    ],
    "r9": "draft",
-   "id": "ly-presto-charged-shots"
+   "id": "ly-presto-charged-shots",
+   "gem": [
+    "CritX share",
+    "Weapon Skill share"
+   ]
   },
   {
    "h": "ly",
@@ -11797,7 +11969,10 @@
     ]
    ],
    "r9": "untested",
-   "id": "loong-moonlit-launcher"
+   "id": "loong-moonlit-launcher",
+   "gem": [
+    "Multi explosion"
+   ]
   },
   {
    "h": "loong",
@@ -11849,7 +12024,11 @@
     ]
    ],
    "r9": "untested",
-   "id": "loong-meltpaint-crit-flight"
+   "id": "loong-meltpaint-crit-flight",
+   "gem": [
+    "CritX share",
+    "Weapon Skill share"
+   ]
   },
   {
    "h": "loong",
@@ -11901,7 +12080,11 @@
     ]
    ],
    "r9": "untested",
-   "id": "loong-wolfbrush-thunder-storm"
+   "id": "loong-wolfbrush-thunder-storm",
+   "gem": [
+    "Element share",
+    "Weapon Skill share"
+   ]
   },
   {
    "h": "ly",
@@ -11953,7 +12136,10 @@
     ]
    ],
    "r9": "untested",
-   "id": "ly-charged-launcher-bubbles"
+   "id": "ly-charged-launcher-bubbles",
+   "gem": [
+    "Multi explosion"
+   ]
   }
  ],
  "scrolls": [
@@ -14365,85 +14551,93 @@
   "spellvolley": "Season 9 Cloud Script: Spell Sigil Art Projectiles +X% (Each Cloud Script of this kind grants an extra 10% Projectiles).",
   "yinyangspell": "Season 9 Cloud Script: Spell Sigil Arts are granted Yin-Yang: Yin: switches to Yang after taking effect Yang: Spell Sigil Arts' projectile count +X% (+25% projectile count per copy of this Cloud Script owned).",
   "criticalsigil": "Season 9 Sigil Art (level 3): (Non-stackable) Weapon DMG has a 30% chance to Critical, lasts 12s.",
-  "criticalrefund": "Season 9 Cloud Script: On Critical hit, a random Sigil Art Refunds Xs of CD (CD 1s) (For each of this Cloud Script, additionally Refund 1s)."
+  "criticalrefund": "Season 9 Cloud Script: On Critical hit, a random Sigil Art Refunds Xs of CD (CD 1s) (For each of this Cloud Script, additionally Refund 1s).",
+  "magazineshare": "Gemini inscription (both weapons need it): Both weapons share magazine capacity. +10 stacks per second while firing, +5 on hit, each +0.75% weapon damage for 10s; max stacks = shared magazine.",
+  "elementshare": "Gemini inscription (both weapons need it): Both weapons share their elemental advantages, with a chance to apply the other weapon's elemental effect.",
+  "critxshare": "Gemini inscription (both weapons need it): Both weapons share their CritX bonus, but -50% Stability.",
+  "spores": "Gemini inscription (both weapons need it): Plant spores on hit, one per projectile of both weapons. At 30 spores, deal extra weapon damage. Spore damage can't crit or Lucky Shot.",
+  "killswap": "Gemini inscription (both weapons need it): Killing an enemy with the held weapon gives the off-hand weapon's next shot +50% base damage (up to 6 shots).",
+  "oneshotmagazine": "Gemini inscription (both weapons need it): Magazine fixed at 1. Reloading gives +50% total weapon damage for 5s (up to 150%). The higher-damage weapon reloads 50% faster; the lower one gets +70% Lucky Shot.",
+  "multiexplosion": "Gemini inscription (both weapons need it): Explosion range scales with ammo left in the magazine (0.8m minimum). Extra explosions = the other weapon's range / this weapon's range, rounded down.",
+  "weaponskillshare": "Gemini inscription (both weapons need it): Weapon skill resource cap becomes half of both caps combined. Each 5% of resource spent gives a stack of +6% Final Weapon DMG (up to +150%) for 15s."
  },
  "wnames": [
   "Radioactive Gauntlet",
   "Thunderclap Gloves",
   "Crimson Firescale",
-  "Scorching Rounds",
   "Deafening Mortar",
-  "Lightning Blast",
+  "Scorching Rounds",
   "Lightning Ksana",
   "Poisonous Ghost",
-  "Armillary Sash",
-  "Frenzied Shark",
-  "Concealed Ammo",
-  "Double Caliber",
+  "Lightning Blast",
   "Piercing Flame",
-  "Aura of Venom",
-  "Flowing Light",
+  "Concealed Ammo",
+  "Frenzied Shark",
+  "Armillary Sash",
+  "Double Caliber",
   "Dragon Breath",
-  "Thunder Storm",
   "Star Devourer",
-  "Tiger Cannon",
-  "Bloody Drill",
-  "Rainbow Arch",
-  "Phoenix Roar",
-  "Laser Gloves",
+  "Flowing Light",
+  "Aura of Venom",
+  "Thunder Storm",
   "Angelic Aura",
-  "Storm Chaser",
+  "Rainbow Arch",
   "Cloud Weaver",
+  "Storm Chaser",
+  "Laser Gloves",
+  "Bloody Drill",
   "Dragonchaser",
-  "Viper Sight",
+  "Phoenix Roar",
+  "Tiger Cannon",
   "Bone Dragon",
-  "Fire Dragon",
-  "Jet Octopus",
+  "Drift Shard",
   "Strike Wing",
   "Crane Chant",
-  "Drift Shard",
+  "Fire Dragon",
+  "Viper Sight",
+  "Jet Octopus",
+  "Fire Tower",
   "Woodpecker",
+  "Golden Bow",
   "Glimmering",
   "Cloud Edge",
-  "Fire Tower",
-  "Golden Bow",
-  "Icy Spear",
-  "Arc Light",
-  "Demonlore",
-  "Clawspray",
-  "Wheel Saw",
-  "Dual Fang",
-  "Porcupine",
-  "Wild Hunt",
-  "Star Ring",
+  "Big Hippo",
+  "Meltpaint",
   "Wolfbrush",
   "Wolf Gaze",
-  "Big Hippo",
+  "Star Ring",
+  "Icy Spear",
+  "Arc Light",
+  "Wheel Saw",
+  "Wild Hunt",
   "Red Prime",
-  "Meltpaint",
-  "Illusion",
-  "Shrieker",
+  "Porcupine",
+  "Clawspray",
+  "Demonlore",
+  "Dual Fang",
   "Purgator",
-  "Talisman",
+  "Illusion",
   "Revealer",
-  "Firefly",
-  "Hexagon",
-  "Scalpel",
-  "Foundry",
-  "Jackpot",
-  "Justice",
-  "Starfly",
-  "Goshawk",
-  "Tempest",
-  "Tracker",
-  "Cavalry",
+  "Talisman",
+  "Shrieker",
   "Rainbow",
+  "Justice",
+  "Firefly",
+  "Goshawk",
+  "Foundry",
+  "Tempest",
+  "Starfly",
+  "Scalpel",
+  "Hexagon",
+  "Tracker",
+  "Jackpot",
+  "Cavalry",
   "Sunder",
-  "Prism",
   "Pupil",
+  "Prism",
+  "Brick",
   "Argus",
   "Sting",
-  "Brick",
   "Hell"
  ],
  "talents": {
