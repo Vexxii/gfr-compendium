@@ -72,7 +72,7 @@ NEW = [
  draft('ly', 'Note Bubble Chain', 'Primary skill',
        'Ensemble spawns Note Bubbles that explode into each other. Lingering Echo adds up to +300% bubble damage and respawns bubbles; Echoing Decay stacks Vulnerable on everything they touch.',
        ['Lingering Echo', 'Sustained Presto', 'Skill Freak'], ['Any weapon'],
-       'Chain explosions scale with enemy density, like the old smoke and grenade builds.',
+       'Chain explosions scale with enemy density.',
        'Take Endless Echo (each new bubble explodes). In Season 1 mode take Note Swell.',
        scr=['Spirit Bible', 'Ancient Timer', 'Magic Watch']),
  draft('loong', 'Moonburst Flight', 'Primary skill',
@@ -103,10 +103,10 @@ def comm(h, n, m, t, bls, wpn, why, pri, scr=()):
 
 NEW += [
  comm('loong', 'Meltpaint Crit Flight', 'Weapon',
-      "Meltpaint fills its weapon skill off crits, so every crit buff speeds up the paint bursts. In flight, Cloud Catcher stacks up to +150% Lucky Shot chance and each Scattered Radiance shot deals +150% damage with an extra projectile; Clear Shadow Radiance doubles that shot's damage again. Dual-wield Meltpaint: Weapon Genius halves the dual-wield cooldown, and each reload throws both magazines.",
-      ['Clear Shadow Radiance', 'Weapon Genius', 'Combat Elite'], ['Meltpaint', 'Meltpaint (off-hand)'],
+      "Meltpaint fills its weapon skill off crits, so every crit buff speeds up the paint bursts. In flight, Cloud Catcher stacks up to +150% Lucky Shot chance and each Scattered Radiance shot deals +150% damage with an extra projectile; Clear Shadow Radiance doubles that shot's damage again. Carry Red Prime as the second gun: it also charges off crits.",
+      ['Clear Shadow Radiance', 'Field Proficiency', 'Overconsumption'], ['Meltpaint', 'Red Prime'],
       'Several Discord players call Meltpaint busted on crit builds; one Loong + Meltpaint run ended at about 15B damage.',
-      "Stack crit chance first, then Lucky Shot. Moonlit Arms adds +2m explosion range to the thrown magazine, which Combat Elite turns into damage while dual-wielding. Flight time is damage time here, so Moonshadow Raiment earns its slot.",
+      "Stack crit chance first, then Lucky Shot. Moonlit Arms adds +2m explosion range to the thrown magazine. Flight time is damage time here, so Moonshadow Raiment earns its slot.",
       scr=['Hawkeye Sight', 'Merciless Strike', 'Glazed Sight']),
  comm('loong', 'Wolfbrush Thunder Storm', 'Weapon',
       "Wolfbrush summons General Wolf, and Loong's explosion range buffs (Moonlit Arms, Moonflare) apply to the gun in hand. Swap to Thunder Storm for lightning arcs; Painkiller turns each elemental hit into all three elements. Marked enemies take extra damage from the Wolf.",
