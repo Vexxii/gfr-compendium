@@ -77,7 +77,7 @@ NEW = [
        scr=['Spirit Bible', 'Ancient Timer', 'Magic Watch']),
  draft('loong', 'Moonburst Flight', 'Primary skill',
        'Fly with Wind Rider and cast Moonburst from Moon Radiance. Moon Detonation adds +50% flight time and +150% Moonburst damage and leaves Burn zones at 5 stacks; Moonfall turns flight into a Phantom Moon barrage.',
-       ['Moon Detonation', 'Moonfall', 'Skill Freak'], ['Any weapon'],
+       ['Moon Detonation', 'Moonfall', 'Overconsumption'], ['Any weapon'],
        'Both damage blessings stack on the same flight window.',
        'In Season 1 mode take Twin Shadow Moon; in Season 4 mode, Gathered Moonlight and Zenith Moon.',
        scr=['Spirit Bible', 'Ancient Timer', 'Magic Watch']),
@@ -172,7 +172,7 @@ ASC = {
  'Rhapsody Notes': (['Power Chord', 'Piercing Note', 'Echo Surge', 'Unending Melody', 'Chord Cascade', 'Layered Chord'], 2),
  'Note Bubble Chain': (['String Surge', 'Hidden Note', 'Dynamic Rhythm', 'Rhythm Tide', 'Echo Surge', 'Gale Fingers'], 2),
  'Moonburst Flight': (['Moon Impact', 'Moonlit Ascent', 'Phantom Moon Cycle', 'Phantom Moon Gleam', 'Star Confluence', 'Moonwind Cycle'], 2),
- 'Star Pivot Toss': (['Brilliant Stars', 'Moon Among Stars', 'Interwoven Radiance', 'Nebula Bane', 'Star River Mirage', 'Star Confluence'], 2),
+ 'Star Pivot Toss': (['Brilliant Stars', 'Moon Among Stars', 'Moonwind Cycle', 'Interwoven Radiance', 'Nebula Bane', 'Star River Mirage', 'Star Confluence'], 2),
  'Moonlit Launcher': (['Moonflare', 'Boundless Radiance', 'Refined Radiance', 'Radiant Billow', 'Cloud Catcher', 'Star Confluence', 'Moonwind Cycle'], 2),
  'Meltpaint Crit Flight': (['Boundless Radiance', 'Cloud Catcher', 'Refined Radiance', 'Star Confluence', 'Moonshadow Raiment', 'Moonwind Cycle'], 3),
  'Wolfbrush Thunder Storm': (['Moonflare', 'Boundless Radiance', 'Refined Radiance', 'Cloud Catcher', 'Star Confluence', 'Moonwind Cycle'], 2),
@@ -186,8 +186,7 @@ RW = {
      add=' A Discord player ran Unbidden Notes with a bow, popping bubbles to build count.'),
  'Moonlit Launcher': dict(wpn=['Dragon Breath', 'Tiger Cannon', 'Red Prime', 'Shrieker', 'Fire Tower'], src='Discord',
      add=' Discord: a launcher with her launcher talent is "stupid fun", and Red Prime "seems really good" on her (its +2m explosion inscription stacks with Moonlit Arms).'),
- 'Moonburst Flight': dict(add=' Discord: one player found the moon laser weak at launch; players call both new heroes weapon-centric.'),
- 'Star Pivot Toss': dict(add=' Discord: players at launch rate her secondary poorly. Kept as a draft to test.'),
+ 'Moonburst Flight': dict(add=' Tested with both Moon Detonation and Moonfall. Primary skill cooldown is a must. It is a slow roll: the build takes a long time to scale.'),
 }
 for b in B:
     r = RW.get(b['n'])
@@ -259,6 +258,13 @@ for b in B:
     # Past-season ratings, oldest first. Only Season 8 for now.
     prev = b['r'] if b['r'] in ('broken', 'strong', 'ok', 'bad') else b.get('claim')
     if prev: b['prev'] = [prev]
+# Season 9 ratings from the user's own play.
+R9 = {'Star Pivot Toss': 'broken', 'Moonburst Flight': 'broken'}
+for b in B:
+    if b['n'] in R9:
+        b['r9'] = R9.pop(b['n'])
+        if b['n'] in ('Star Pivot Toss',) and b.get('ascnote', '').startswith('From the 12/8'): b['ascnote'] = 'From the 12/8 game text. Pick order from our own play.'
+assert not R9, R9
 # Season 9 view only: drop notes about replaying older seasons (user doesn't care about them, 2026-12-08).
 for b in B:
     if b.get('s9'):
