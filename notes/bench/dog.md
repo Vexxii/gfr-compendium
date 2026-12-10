@@ -1,6 +1,6 @@
 # Dog (Ao Bai): bench plan
 
-Status: draft. Guns and a few play details still need the user's answers.
+Status: planned; ready for the PC session.
 
 ## Kit
 - **Dual-Wield** (primary, mouse 5): fires both guns at once for a while. Weapon skills are disabled while it is on. Ammo-hungry.
@@ -23,31 +23,38 @@ Status: draft. Guns and a few play details still need the user's answers.
 
 Unlike Cat's Gemini carrier, Dog's second gun is fired during Dual-Wield. Both guns count, and a Gemini on both is real damage.
 
-## Builds (6)
-Left out: High Health (a survival build) and Blood Pact Devourer (Season 8 only).
+## Builds (2)
+The user chose these two only.
 
-| Build | Mode | Starting blessing | Ancient Timer | Guns to compare (draft) |
-|---|---|---|---|---|
-| Dual-Wield | Weapon (primary loop) | Weapon Genius | yes | Big Hippo, Cavalry, Angelic Aura, Illusion; Wild Hunt off-hand |
-| Unkillable Infinite Dual-Wield | Weapon (primary loop) | Weapon Genius | yes (its loop needs cooldown < duration) | same pairs as Dual-Wield |
-| Explosive Weapon | Weapon | Combat Elite | yes | Tiger Cannon, Deafening Mortar, Glimmering, Scorching Rounds, Thunder Storm, Justice |
-| Atomic Bomb | Secondary skill | Atomic Bomb | no | any; guns barely matter |
-| Strive to Survive | Weapon (scroll link) | Life Power | yes | SMG main + rifle or injector off-hand (pick on the PC) |
-| Meltpaint Reload Bombs | Weapon | Combat Elite | yes | Meltpaint + Meltpaint |
+### Atomic Bomb
+- Secondary skill. Starting blessing: Atomic Bomb. Ancient Timer: never.
+- The gun doesn't matter; the goal is grenades and more grenades. Use any gun, and also try Frenzied Shark.
+- Ascensions: grenade count and grenade damage first.
+  - Grenade Master: free throws, +1 grenade every 10 s.
+  - Double Explosions: 2 per throw.
+  - Explosion Enhancement, Mad Bomber, Sustained Fire.
+- When tuning, favour anything that adds grenades or refunds them (scrolls, sigils, cloud scripts).
+- Rotation: throw a grenade whenever one is available; shoot between throws.
+- Log: how often the free throw of every grenade fires, the peak damage stack, and grenades thrown per fight.
+- Reset: grenades refilled to full before each fight.
 
-Ancient Timer: Dog's weapon builds all run through Dual-Wield, so they count as primary builds. Atomic Bomb is secondary and never takes it.
+### Meltpaint Reload Bombs
+- Weapon. Starting blessing: Combat Elite. Ancient Timer: yes (the build runs through Dual-Wield).
+- Guns: Meltpaint + Meltpaint (both fire during Dual-Wield, so both throw a magazine).
+- How it works: Meltpaint's weapon skill throws the magazine to reload. The magazine explodes into tracking paint projectiles. A bigger magazine makes more projectiles; a faster reload makes them stronger.
+- First check on the PC: that the reload throw works while dual-wielding, and that the ascension names and texts are Ao Bai's real ones. Fix the compendium if they aren't.
+- Ascension sets to compare (the same scrolls, sigils and scripts for each):
 
-## Rotations (user's rule: ability off cooldown, shoot between)
-- **Weapon builds:** Dual-Wield as soon as it's ready; hold fire with both guns; grenades off cooldown (Combat Elite builds need them for cooldown cuts).
-- **Unkillable:** Dual-Wield, then end it early so Sharpshooter resets it. Timing: see the open questions.
-- **Atomic Bomb:** throw grenades whenever one is available; shoot between throws.
-- **Meltpaint:** check on the PC whether the reload throw still works while dual-wielding. The compendium says yes, but weapon skills are normally disabled.
+| Set | Focus | Ascensions |
+|---|---|---|
+| A | Explosion | Explosion Enhancement, Mad Bomber, Precise Explosion, Overloading, Sustained Fire |
+| B | Half explosion, half Dual-Wield / fire rate | Explosion Enhancement, Mad Bomber, Overloading, Battle-Tested, Sharpshooter, Twin Gunner |
+| C | Dual-Wield / fire rate | Twin Gunner, Battle-Tested, Sharpshooter, Ammo Expert, Overloading, Lucky Ammo |
+
+  Overloading is in every set because reload speed feeds the paint projectiles. Add more sets if one of these clearly wins and a variation on it looks promising.
+- Rotation: Dual-Wield as soon as it's ready; fire until the magazines empty so they get thrown; grenades off cooldown (Combat Elite cuts Dual-Wield's cooldown).
+- Log: paint-projectile damage as its own source; reloads per fight.
 
 ## Dog-specific checks
-- Fights must be long enough to cover full Dual-Wield cycles, and ammo is not refilled during a fight: running dry is part of the build.
-- Packs: Sustained Fire, Mad Bomber and the Atomic Bomb stacks all gain from several targets or kills; the boss alone undersells them.
-- Atomic Bomb: refill grenades at reset; log how often the free dump of every grenade fires.
-
-## Open questions
-- What HP should Dog be at during fights? Strive to Survive's scrolls and Life Power depend on HP lost and healed.
-- Unkillable: when do you end Dual-Wield early?
+- Fights must be long enough to cover full Dual-Wield cycles. Ammo is not refilled during a fight.
+- Packs: Sustained Fire, Mad Bomber and the Atomic Bomb stacks gain from several targets and from kills. The boss alone undersells them.
