@@ -19,3 +19,5 @@ Heroes are referred to by their animal names (Cat, Dragon, ...); `notes/_aliases
 - **Key bindings:** primary is on mouse 5, secondary is on Q, for every hero.
 - **Rotations:** before any rotation is scripted, the user explains how they actually play the build.
 - The per-act levers (sigils, cloud scripts, ascension points, exclusives) are unchanged from the Dragon run.
+- **Skill builds:** sigils and cloud scripts matter far more than the gun. Give those tuning steps more candidates, and settle the gun with one quick check.
+- **Weapon builds:** compare the listed guns first, then try Geminis on the best ones.
