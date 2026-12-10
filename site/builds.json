@@ -10,7 +10,8 @@
    "spd": 5.0,
    "p": "Energy Orb",
    "s": "Smoke Grenade",
-   "id_": "Elemental fusion and crowd control. Smoke Grenade always applies Decay."
+   "id_": "Elemental fusion and crowd control. Smoke Grenade always applies Decay.",
+   "a": "Cat"
   },
   {
    "id": "ab",
@@ -21,7 +22,8 @@
    "spd": 5.2,
    "p": "Dual-Wield",
    "s": "Explosive Grenade",
-   "id_": "Fires both weapons at once, boosts explosions, has a big HP pool and burns ammo fast."
+   "id_": "Fires both weapons at once, boosts explosions, has a big HP pool and burns ammo fast.",
+   "a": "Dog"
   },
   {
    "id": "qy",
@@ -32,7 +34,8 @@
    "spd": 5.5,
    "p": "Leap",
    "s": "Cleave",
-   "id_": "Close range with shotguns. Uses Armor instead of a shield and refills it by hitting Leap."
+   "id_": "Close range with shotguns. Uses Armor instead of a shield and refills it by hitting Leap.",
+   "a": "Bird"
   },
   {
    "id": "ll",
@@ -43,7 +46,8 @@
    "spd": 6.0,
    "p": "Fatal Current",
    "s": "Chain Lightning",
-   "id_": "Heavy-hitting snipers and crits, or a lightning caster. Fastest hero, very fragile."
+   "id_": "Heavy-hitting snipers and crits, or a lightning caster. Fastest hero, very fragile.",
+   "a": "Tiger"
   },
   {
    "id": "tao",
@@ -54,7 +58,8 @@
    "spd": 5.2,
    "p": "Swords Out",
    "s": "Fatal Bloom",
-   "id_": "Wants high rate of fire and lots of hits. Flying swords scale exponentially once the build comes together."
+   "id_": "Wants high rate of fire and lots of hits. Flying swords scale exponentially once the build comes together.",
+   "a": "Bunny"
   },
   {
    "id": "qs",
@@ -65,7 +70,8 @@
    "spd": 5.2,
    "p": "Tidal Aspis",
    "s": "Striking Punch",
-   "id_": "Highest shield in the game. Builds Fist Sensation stacks by moving fast."
+   "id_": "Highest shield in the game. Builds Fist Sensation stacks by moving fast.",
+   "a": "Turtle"
   },
   {
    "id": "xz",
@@ -76,7 +82,8 @@
    "spd": 5.5,
    "p": "Soul Strike",
    "s": "Essence Chain",
-   "id_": "Soul Strike copies the held weapon's base damage and crit multiplier. Qi stacks add weapon levels."
+   "id_": "Soul Strike copies the held weapon's base damage and crit multiplier. Qi stacks add weapon levels.",
+   "a": "Monkey"
   },
   {
    "id": "li",
@@ -87,7 +94,8 @@
    "spd": 5.2,
    "p": "Spiritual Flame",
    "s": "Blazing Meteor",
-   "id_": "All about Fire. Burning enemies refills her energy."
+   "id_": "All about Fire. Burning enemies refills her energy.",
+   "a": "Fox"
   },
   {
    "id": "zx",
@@ -98,7 +106,8 @@
    "spd": 5.7,
    "p": "Falling Star",
    "s": "Astroforecast",
-   "id_": "Scales with luck and how many scrolls you hold. Weak early, snowballs late."
+   "id_": "Scales with luck and how many scrolls you hold. Weak early, snowballs late.",
+   "a": "Owl"
   },
   {
    "id": "nona",
@@ -109,7 +118,8 @@
    "spd": 5.5,
    "p": "Iron Wing",
    "s": "Hardwood Missile",
-   "id_": "Fights alongside the Iron Wing mech. Also strong with pistol crits."
+   "id_": "Fights alongside the Iron Wing mech. Also strong with pistol crits.",
+   "a": "Red Panda"
   },
   {
    "id": "lyn",
@@ -120,7 +130,8 @@
    "spd": 6.0,
    "p": "Frost Burial",
    "s": "Frozen Grenade",
-   "id_": "Spawns Weak Spots that guarantee crits. Unbalance freezes enemies so Frost Burial can execute them."
+   "id_": "Spawns Weak Spots that guarantee crits. Unbalance freezes enemies so Frost Burial can execute them.",
+   "a": "Ram"
   },
   {
    "id": "momo",
@@ -131,7 +142,8 @@
    "spd": 5.5,
    "p": "Ink Form",
    "s": "Drawing Come True",
-   "id_": "Ink Domain damages everything around him. Pairs well with weapons that have a weapon skill."
+   "id_": "Ink Domain damages everything around him. Pairs well with weapons that have a weapon skill.",
+   "a": "Squirrel"
   },
   {
    "id": "cj",
@@ -142,7 +154,8 @@
    "spd": 5.5,
    "p": "Rage Morph",
    "s": "Cloudbind Seal",
-   "id_": "Martial artist built around Vigour, Combo and Shadowbind."
+   "id_": "Martial artist built around Vigour, Combo and Shadowbind.",
+   "a": "Lion"
   },
   {
    "id": "yoyo",
@@ -153,7 +166,8 @@
    "spd": 6.0,
    "p": "Spirit Summon",
    "s": "Verdant Orb",
-   "id_": "Summons Leaf Spirits that deal Corrosion damage. Pairs with Staff weapons."
+   "id_": "Summons Leaf Spirits that deal Corrosion damage. Pairs with Staff weapons.",
+   "a": "Deer"
   },
   {
    "id": "ly",
@@ -164,7 +178,8 @@
    "spd": 5.5,
    "p": "Ensemble",
    "s": "Chord Strike",
-   "id_": "Charged-weapon and note hero. Ensemble spawns Note Bubbles and buffs charged weapons; Chord Strike fires a piercing note that deals AoE damage and makes more bubbles. Stats are the in-game Hero screen values with talents (12/8)."
+   "id_": "Charged-weapon and note hero. Ensemble spawns Note Bubbles and buffs charged weapons; Chord Strike fires a piercing note that deals AoE damage and makes more bubbles. Stats are the in-game Hero screen values with talents (12/8).",
+   "a": "Wolf"
   },
   {
    "id": "loong",
@@ -175,7 +190,8 @@
    "spd": 6.5,
    "p": "Wind Rider",
    "s": "Star Toss",
-   "id_": "Flies for 20s and casts Moonburst (1200 damage in 6m) from Moon Radiance; Star Toss hits for 300 in 4m and activates Star Pivots. Talents favour launchers and explosion range. Stats are the in-game Hero screen values with talents (12/8)."
+   "id_": "Flies for 20s and casts Moonburst (1200 damage in 6m) from Moon Radiance; Star Toss hits for 300 in 4m and activates Star Pivots. Talents favour launchers and explosion range. Stats are the in-game Hero screen values with talents (12/8).",
+   "a": "Dragon"
   }
  ],
  "builds": [
@@ -198,7 +214,6 @@
    ],
    "scr": [
     "Terrific Crossfire",
-    "Ancient Timer",
     "Hawkeye Sight",
     "Penetration Bullet"
    ],
@@ -4267,7 +4282,6 @@
    "scr": [
     "Improved Clip",
     "Abnormal Speed",
-    "Ostrich Rider",
     "Corrosion Enthusiast",
     "Snow Boots"
    ],
@@ -9731,6 +9745,59 @@
    ]
   },
   {
+   "h": "lyn",
+   "n": "Lethal Line",
+   "m": "Primary skill",
+   "r": "untested",
+   "asc": [
+    "Lethal Chill",
+    "Winter is Coming",
+    "Bitter Windrush 1+",
+    "Sudden Frost 3",
+    "Frosty Gaze",
+    "Moon Chaser",
+    "Ice Crush"
+   ],
+   "wpn": [
+    "Tracker",
+    "High-RoF rifle (Moon Chaser homes rifles onto Weak Spots)"
+   ],
+   "scr": [
+    "Terminal Lucidity",
+    "Magic Watch",
+    "Terrific Crossfire",
+    "Ancient Timer",
+    "Flowing Time",
+    "Energy Storage"
+   ],
+   "bls": [
+    "Overconsumption",
+    "Shiver in Bone"
+   ],
+   "t": "Execute enemies with Frost Burial instead of dealing raw damage. A high fire-rate gun shatters Weak Spots fast, which grows the Lethal Chill bonus. Sudden Frost 3 makes the shatters Unbalance enemies.",
+   "core": 1,
+   "only": 9,
+   "id": "lyn-lethal-line",
+   "chk": "Wiki build, added Dec 10 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Wiki build, untested in Season 9.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   },
+   "r9": "untested"
+  },
+  {
    "h": "nona",
    "n": "Jellyfish Iron Wing",
    "m": "Primary skill",
@@ -11656,6 +11723,101 @@
    "r9": "untested"
   },
   {
+   "h": "yoyo",
+   "n": "Leaf Essence Parasite",
+   "m": "Secondary skill",
+   "r": "untested",
+   "asc": [
+    "Parasite Mastery",
+    "Verdant Orb damage and capacity picks (to confirm in game)"
+   ],
+   "wpn": [
+    "Corrosion staff (Phoenix Roar)",
+    "Fire Tower (element-share Gemini)"
+   ],
+   "scr": [
+    "Double Exhilaration",
+    "Extra Surprise",
+    "Capacity Overdraft"
+   ],
+   "bls": [
+    "Leaf Essence (must)",
+    "Skill Freak",
+    "Endless Assault"
+   ],
+   "t": "Spam Verdant Orb. Leaf Essence collects seeds by itself for up to +200% Parasite final damage, and Parasite stacks over the cap detonate for 50% each.",
+   "core": 1,
+   "only": 9,
+   "id": "yoyo-leaf-essence-parasite",
+   "chk": "Theorized from the blessing text, Dec 10 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Theorized build, untested.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   },
+   "r9": "untested"
+  },
+  {
+   "h": "yoyo",
+   "n": "Spiritual Domain Staff",
+   "m": "Weapon",
+   "r": "untested",
+   "asc": [
+    "Spirit Enhancement",
+    "Allies Summon",
+    "Forest Domain",
+    "weapon-skill picks (to confirm in game)"
+   ],
+   "wpn": [
+    "Phoenix Roar",
+    "Starfly",
+    "Wolfbrush"
+   ],
+   "scr": [
+    "Bluff",
+    "Arms Dealer",
+    "Elemental Magazine"
+   ],
+   "bls": [
+    "Spiritual Domain (must)",
+    "Skilled Trick",
+    "Overconsumption"
+   ],
+   "t": "Cast weapon skills inside the Nature Domain: each cast there gives 2 stacks of +15% weapon and +7.5% skill final damage, up to 10. Leaf Spirits add damage on the side.",
+   "core": 1,
+   "only": 9,
+   "id": "yoyo-spiritual-domain-staff",
+   "chk": "Theorized from the blessing text, Dec 10 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Theorized build, untested.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   },
+   "r9": "untested"
+  },
+  {
    "h": "ly",
    "n": "Presto Charged Shots",
    "m": "Weapon",
@@ -12140,6 +12302,58 @@
    "gem": [
     "Multi explosion"
    ]
+  },
+  {
+   "h": "ly",
+   "n": "Sustained Presto Chord Engine",
+   "m": "Weapon",
+   "r": "untested",
+   "asc": [
+    "Chord Rush",
+    "Chord Volley",
+    "Crescendo",
+    "Layered Chord",
+    "Unending Melody",
+    "Gale Fingers"
+   ],
+   "wpn": [
+    "Firefly",
+    "Golden Bow",
+    "Red Prime",
+    "Dragon Breath"
+   ],
+   "scr": [
+    "Hawkeye Sight",
+    "Penetration Bullet",
+    "Merciless Strike"
+   ],
+   "bls": [
+    "Sustained Presto (must)",
+    "Presto Rain",
+    "Field Proficiency"
+   ],
+   "t": "Sustained Presto doubles Ensemble's duration and cooldown, and every Chord spent takes 0.5s off the cooldown. Spam Chord Strike for Chord, then spend it on charged shots (Chord's charge-speed bonus is 30% stronger) to keep Ensemble up almost all the time.",
+   "core": 1,
+   "only": 9,
+   "id": "ly-sustained-presto",
+   "chk": "Theorized from the blessing text, Dec 10 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Theorized build, untested.",
+    "pri": "Links worth chasing: Taut Tuning (the charge speed bonus works outside Ensemble) and Lucky Fingers. Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   },
+   "r9": "untested"
   }
  ],
  "scrolls": [
