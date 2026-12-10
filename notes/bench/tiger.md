@@ -22,7 +22,8 @@ Status: planned; ready for the PC session.
 ### Powerful Weapon (Sniper)
 Includes the old Drift Shard Sniper build.
 - Weapon. Starting blessing: Lightning Messenger. Ancient Timer: yes.
-- Guns to compare: Drift Shard, Bloody Drill, Golden Bow, Thunder Storm, Red Prime, Shrieker.
+- Guns to compare: Drift Shard, Bloody Drill, Golden Bow, Thunder Storm, Red Prime, Shrieker, Viper Sight.
+- Viper Sight is a pistol that lights up extra crit spots to hit. Normal headshots still crit, so the weak-spot aim works with it too.
 - Ascensions: Magical Supply, Storm Blast, Voltaic Aegis, Thunder Turbo, Bolt From the Blue, Super Charge, Lightning from Void, Lightning Governor.
 - Rotation: Fatal Current off cooldown, then shoot. The empowered shot goes into the weak spot.
 

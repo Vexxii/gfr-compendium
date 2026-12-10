@@ -32,13 +32,13 @@ Status: planned; ready for the PC session.
 
 ### Fatal Bloom
 - Secondary skill. Starting blessing: Blossom Enthusiast. Ancient Timer: never.
-- Guns to compare: Illusion, Thunderclap Gloves, Angelic Aura, Scalpel, Porcupine, Meltpaint, Firefly.
+- Guns to compare: Illusion, Thunderclap Gloves, Angelic Aura, Scalpel (double-shot mode), Porcupine, Meltpaint, Firefly.
 - Ascensions: Glowing Bloom, Flower Chain, Cursed Mark, No Escape, Mark Chaser.
 - Rotation: Fatal Bloom off cooldown on the target; shoot between. Log the number of Bloom procs.
 
 ### Swords Out
 - Primary skill. Starting blessing: Sword Mastery. Ancient Timer: yes.
-- Guns to compare (high ammo use per second): Angelic Aura, Scalpel, Demonlore, Star Devourer, Meltpaint, Firefly.
+- Guns to compare (high ammo use per second): Angelic Aura, Scalpel (double-shot mode: 2 shots at once, builds Blade Heart much faster), Demonlore, Star Devourer, Meltpaint, Firefly.
 - Ascensions: Sword Shadow, Epic Swordcraft, Furious Wave, Amplified Sword, Luminous Heart.
 - Rotation: shoot to build Blade Heart; cast when ready.
 
