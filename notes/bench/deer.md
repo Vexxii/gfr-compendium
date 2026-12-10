@@ -1,6 +1,6 @@
 # Deer (Yoyo): bench plan
 
-Status: planned. Two optional builds (Leaf Essence, Spiritual Domain) are waiting on the user.
+Status: planned; ready for the PC session.
 
 ## Kit
 - **Spirit Summon** (primary, mouse 5): summons Leaf Spirits (Corrosion shooters) and a Nature Domain.
@@ -32,3 +32,19 @@ Status: planned. Two optional builds (Leaf Essence, Spiritual Domain) are waitin
 - Guns to compare: Wolfbrush (General Wolf Enhances every summon within 25 m) and a Corrosion staff.
 - Ascensions: Vernal Emergence, Allies Summon, Vitality Surge, Spirit Enhancement, Lush Foliage, Forest Boon, Parasite Mastery.
 - Rotation: spam Spirit Summon (cooldown scrolls); shoot between.
+
+### Leaf Essence Parasite (new, theorized; added to the compendium)
+- Secondary skill. Starting blessing: Leaf Essence. Ancient Timer: never.
+- On the PC, pick the ascensions from the game text: Parasite Mastery plus Verdant Orb damage and capacity picks.
+- Gun: Corrosion Phoenix Roar with Fire Tower carrying the element-share Gemini; one quick check, then sigils and scripts.
+- Rotation: Verdant Orb whenever a charge is ready, at the target; shoot between.
+- Log: seed pickups, Parasite stacks, overflow detonations. The packs matter most.
+
+### Spiritual Domain Staff (new, theorized; added to the compendium)
+- Weapon. Starting blessing: Spiritual Domain. Ancient Timer: yes.
+- Guns to compare: Phoenix Roar, Starfly, Wolfbrush, Meltpaint, Firefly.
+- Ascensions: Leaf Spirit picks (Spirit Enhancement, Allies Summon, Forest Domain), plus weapon-skill picks from the game text.
+- Rotation:
+  - Spirit Summon at the target so the fight happens inside the Nature Domain (2 stacks per weapon-skill cast).
+  - Weapon skill on auto mode (B); shoot.
+- Log: Spiritual Domain stacks over the fight.

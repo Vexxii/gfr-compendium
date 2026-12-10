@@ -11555,6 +11555,101 @@
    "r9": "untested"
   },
   {
+   "h": "yoyo",
+   "n": "Leaf Essence Parasite",
+   "m": "Secondary skill",
+   "r": "untested",
+   "asc": [
+    "Parasite Mastery",
+    "Verdant Orb damage and capacity picks (to confirm in game)"
+   ],
+   "wpn": [
+    "Corrosion staff (Phoenix Roar)",
+    "Fire Tower (element-share Gemini)"
+   ],
+   "scr": [
+    "Double Exhilaration",
+    "Extra Surprise",
+    "Capacity Overdraft"
+   ],
+   "bls": [
+    "Leaf Essence (must)",
+    "Skill Freak",
+    "Endless Assault"
+   ],
+   "t": "Spam Verdant Orb. Leaf Essence collects seeds by itself for up to +200% Parasite final damage, and Parasite stacks over the cap detonate for 50% each.",
+   "core": 1,
+   "only": 9,
+   "id": "yoyo-leaf-essence-parasite",
+   "chk": "Theorized from the blessing text, Dec 10 2026",
+   "sig": [
+    [
+     "Spirit Enhance",
+     "Spirit Recovery",
+     "Spirit-Burn Arcana"
+    ],
+    [
+     "Spirit Reserve",
+     "Secondary Arcana",
+     "Boon Extension"
+    ]
+   ],
+   "s9": {
+    "why": "Theorized build, untested.",
+    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+   },
+   "r9": "untested"
+  },
+  {
+   "h": "yoyo",
+   "n": "Spiritual Domain Staff",
+   "m": "Weapon",
+   "r": "untested",
+   "asc": [
+    "Spirit Enhancement",
+    "Allies Summon",
+    "Forest Domain",
+    "weapon-skill picks (to confirm in game)"
+   ],
+   "wpn": [
+    "Phoenix Roar",
+    "Starfly",
+    "Wolfbrush"
+   ],
+   "scr": [
+    "Bluff",
+    "Arms Dealer",
+    "Elemental Magazine"
+   ],
+   "bls": [
+    "Spiritual Domain (must)",
+    "Skilled Trick",
+    "Overconsumption"
+   ],
+   "t": "Cast weapon skills inside the Nature Domain: each cast there gives 2 stacks of +15% weapon and +7.5% skill final damage, up to 10. Leaf Spirits add damage on the side.",
+   "core": 1,
+   "only": 9,
+   "id": "yoyo-spiritual-domain-staff",
+   "chk": "Theorized from the blessing text, Dec 10 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Theorized build, untested.",
+    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   },
+   "r9": "untested"
+  },
+  {
    "h": "ly",
    "n": "Presto Charged Shots",
    "m": "Weapon",
