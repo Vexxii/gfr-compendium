@@ -1,6 +1,6 @@
 # Dragon (Loong): second-pass bench plan
 
-Status: draft. Waiting on the user's gun lists.
+Status: planned; ready for the PC session.
 
 The first run (Dec 9-10) used a single health dummy, body aim and the old test pool. This pass reruns every build under the rules in README.md:
 - real boss, 4 elites and 10 mobs per act;
@@ -40,8 +40,10 @@ The first run (Dec 9-10) used a single health dummy, body aim and the old test p
 - Star Pivot Toss: never.
 
 ## Builds (6)
+Guns matter little for the three skill builds (Moonburst Flight, Moonfall, Star Pivot Toss): one quick check each, then sigils and cloud scripts get the tuning time.
 
-| Build | Blessing | Guns (first run; user to confirm) |
+
+| Build | Blessing | Guns (confirmed by the user) |
 |---|---|---|
 | Moonburst Flight | Moon Detonation | Cavalry (won the first run), Dragon Breath, Red Prime |
 | Moonfall (new) | Moonfall | same as Moonburst |
