@@ -29,7 +29,7 @@ Status: planned; ready for the PC session.
 ## Bench settings for Squirrel
 - Ink Points start full every fight.
 - **Distance per build:** outside Ink Form the Domain ring only hits 8-16 m out (more with Domain Expansion); in Ink Form it's a 5 m circle. Primary builds stand close (they are in Ink Form); weapon builds outside Ink Form stand about 10 m away.
-- **Weapon skills** (new input): find the weapon-skill key on the PC, including hold-and-release (Tempest).
+- **Weapon skills** (user): right click is the weapon skill. Most builds press **B** to switch to auto mode, which casts it automatically. Default to auto mode; use manual right click only where a gun needs timing (Tempest's hold-and-release), and compare the two where it's unclear.
 - **Weapon skills in Ink Form** (user): Phoenix Roar and Wolfbrush work there; Meltpaint and Firefly don't.
 - Meltpaint needs crits: weak-spot aim.
 
