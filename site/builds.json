@@ -10,7 +10,8 @@
    "spd": 5.0,
    "p": "Energy Orb",
    "s": "Smoke Grenade",
-   "id_": "Elemental fusion and crowd control. Smoke Grenade always applies Decay."
+   "id_": "Elemental fusion and crowd control. Smoke Grenade always applies Decay.",
+   "a": "Cat"
   },
   {
    "id": "ab",
@@ -21,7 +22,8 @@
    "spd": 5.2,
    "p": "Dual-Wield",
    "s": "Explosive Grenade",
-   "id_": "Fires both weapons at once, boosts explosions, has a big HP pool and burns ammo fast."
+   "id_": "Fires both weapons at once, boosts explosions, has a big HP pool and burns ammo fast.",
+   "a": "Dog"
   },
   {
    "id": "qy",
@@ -43,7 +45,8 @@
    "spd": 6.0,
    "p": "Fatal Current",
    "s": "Chain Lightning",
-   "id_": "Heavy-hitting snipers and crits, or a lightning caster. Fastest hero, very fragile."
+   "id_": "Heavy-hitting snipers and crits, or a lightning caster. Fastest hero, very fragile.",
+   "a": "Tiger"
   },
   {
    "id": "tao",
@@ -54,7 +57,8 @@
    "spd": 5.2,
    "p": "Swords Out",
    "s": "Fatal Bloom",
-   "id_": "Wants high rate of fire and lots of hits. Flying swords scale exponentially once the build comes together."
+   "id_": "Wants high rate of fire and lots of hits. Flying swords scale exponentially once the build comes together.",
+   "a": "Bunny"
   },
   {
    "id": "qs",
@@ -65,7 +69,8 @@
    "spd": 5.2,
    "p": "Tidal Aspis",
    "s": "Striking Punch",
-   "id_": "Highest shield in the game. Builds Fist Sensation stacks by moving fast."
+   "id_": "Highest shield in the game. Builds Fist Sensation stacks by moving fast.",
+   "a": "Turtle"
   },
   {
    "id": "xz",
@@ -76,7 +81,8 @@
    "spd": 5.5,
    "p": "Soul Strike",
    "s": "Essence Chain",
-   "id_": "Soul Strike copies the held weapon's base damage and crit multiplier. Qi stacks add weapon levels."
+   "id_": "Soul Strike copies the held weapon's base damage and crit multiplier. Qi stacks add weapon levels.",
+   "a": "Monkey"
   },
   {
    "id": "li",
@@ -87,7 +93,8 @@
    "spd": 5.2,
    "p": "Spiritual Flame",
    "s": "Blazing Meteor",
-   "id_": "All about Fire. Burning enemies refills her energy."
+   "id_": "All about Fire. Burning enemies refills her energy.",
+   "a": "Fox"
   },
   {
    "id": "zx",
@@ -98,7 +105,8 @@
    "spd": 5.7,
    "p": "Falling Star",
    "s": "Astroforecast",
-   "id_": "Scales with luck and how many scrolls you hold. Weak early, snowballs late."
+   "id_": "Scales with luck and how many scrolls you hold. Weak early, snowballs late.",
+   "a": "Owl"
   },
   {
    "id": "nona",
@@ -109,7 +117,8 @@
    "spd": 5.5,
    "p": "Iron Wing",
    "s": "Hardwood Missile",
-   "id_": "Fights alongside the Iron Wing mech. Also strong with pistol crits."
+   "id_": "Fights alongside the Iron Wing mech. Also strong with pistol crits.",
+   "a": "Red Panda"
   },
   {
    "id": "lyn",
@@ -120,7 +129,8 @@
    "spd": 6.0,
    "p": "Frost Burial",
    "s": "Frozen Grenade",
-   "id_": "Spawns Weak Spots that guarantee crits. Unbalance freezes enemies so Frost Burial can execute them."
+   "id_": "Spawns Weak Spots that guarantee crits. Unbalance freezes enemies so Frost Burial can execute them.",
+   "a": "Ram"
   },
   {
    "id": "momo",
@@ -131,7 +141,8 @@
    "spd": 5.5,
    "p": "Ink Form",
    "s": "Drawing Come True",
-   "id_": "Ink Domain damages everything around him. Pairs well with weapons that have a weapon skill."
+   "id_": "Ink Domain damages everything around him. Pairs well with weapons that have a weapon skill.",
+   "a": "Squirrel"
   },
   {
    "id": "cj",
@@ -142,7 +153,8 @@
    "spd": 5.5,
    "p": "Rage Morph",
    "s": "Cloudbind Seal",
-   "id_": "Martial artist built around Vigour, Combo and Shadowbind."
+   "id_": "Martial artist built around Vigour, Combo and Shadowbind.",
+   "a": "Lion"
   },
   {
    "id": "yoyo",
@@ -153,7 +165,8 @@
    "spd": 6.0,
    "p": "Spirit Summon",
    "s": "Verdant Orb",
-   "id_": "Summons Leaf Spirits that deal Corrosion damage. Pairs with Staff weapons."
+   "id_": "Summons Leaf Spirits that deal Corrosion damage. Pairs with Staff weapons.",
+   "a": "Deer"
   },
   {
    "id": "ly",
@@ -164,7 +177,8 @@
    "spd": 5.5,
    "p": "Ensemble",
    "s": "Chord Strike",
-   "id_": "Charged-weapon and note hero. Ensemble spawns Note Bubbles and buffs charged weapons; Chord Strike fires a piercing note that deals AoE damage and makes more bubbles. Stats are the in-game Hero screen values with talents (12/8)."
+   "id_": "Charged-weapon and note hero. Ensemble spawns Note Bubbles and buffs charged weapons; Chord Strike fires a piercing note that deals AoE damage and makes more bubbles. Stats are the in-game Hero screen values with talents (12/8).",
+   "a": "Wolf"
   },
   {
    "id": "loong",
@@ -175,7 +189,8 @@
    "spd": 6.5,
    "p": "Wind Rider",
    "s": "Star Toss",
-   "id_": "Flies for 20s and casts Moonburst (1200 damage in 6m) from Moon Radiance; Star Toss hits for 300 in 4m and activates Star Pivots. Talents favour launchers and explosion range. Stats are the in-game Hero screen values with talents (12/8)."
+   "id_": "Flies for 20s and casts Moonburst (1200 damage in 6m) from Moon Radiance; Star Toss hits for 300 in 4m and activates Star Pivots. Talents favour launchers and explosion range. Stats are the in-game Hero screen values with talents (12/8).",
+   "a": "Dragon"
   }
  ],
  "builds": [

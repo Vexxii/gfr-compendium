@@ -61,6 +61,8 @@ input[type=search]{font:16px Barlow,sans-serif;padding:8px 12px;border:1px solid
 .ch{display:flex;justify-content:space-between;gap:10px;align-items:start}
 .ch h3{font-size:24px}
 .who{font-size:14px;color:var(--mute)}
+.nm{display:flex;flex-direction:column;gap:3px}
+.alias{font-style:normal;font-size:13px;color:var(--mute);letter-spacing:.02em}
 .tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;border:1px solid var(--c);color:var(--c);white-space:nowrap}
 .tags{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .pbar{display:inline-flex;gap:2px}.pbar i{width:9px;height:7px;border-radius:2px;background:var(--mute);opacity:.25}.pbar i.on{background:var(--c);opacity:1}
@@ -157,7 +159,7 @@ a{color:var(--rare)}
   <div class="seg" id="fm" role="group" aria-label="Build type"></div>
   <div class="seg" id="fr" role="group" aria-label="Rating"></div>
   <div class="seg" id="fe" role="group" aria-label="Game mode" title="R10: falls off deep in Endless. Endless: needs a long run to scale. Unmarked builds suit both."></div>
-  <input type="search" id="q" placeholder="Search weapon, scroll, ascension" aria-label="Search builds">
+  <input type="search" id="q" placeholder="Search hero, animal, weapon" aria-label="Search builds">
   <span class="count" id="count"></span>
 </div></div>
 
@@ -236,7 +238,7 @@ const seg=(id,opts,key)=>{const el=document.getElementById(id);el.innerHTML=opts
 function roster(){
   const el=document.getElementById('roster');
   el.innerHTML=D.heroes.filter(heroOn).map(h=>{const bs=D.builds.filter(b=>b.h===h.id&&inS(b)).sort((a,b)=>ORD[a.r]-ORD[b.r]||pv(a)-pv(b)||pwo(a)-pwo(b));
-    return `<button class="hero" type="button" data-h="${h.id}" aria-pressed="${st.hero===h.id}"><span class="hp"><img src="icons/hero_${esc(h.id)}.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><b>${esc(h.name)}</b></span><small>${esc(h.p)} · ${esc(h.s)}</small><span class="stat">HP ${esc(h.hp)} · ${esc(h.def)} · Speed ${h.spd}</span><span class="pips">${bs.map(b=>`<i class="${b.r==='broken'?'leg':''}" style="--c:${RC[b.r]}" title="${esc(b.n)}"></i>`).join('')}</span><small>${esc(h.dlc==='Base'?'Base game':h.dlc+' DLC')}</small></button>`}).join('');
+    return `<button class="hero" type="button" data-h="${h.id}" aria-pressed="${st.hero===h.id}"><span class="hp"><img src="icons/hero_${esc(h.id)}.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="nm"><b>${esc(h.name)}</b>${h.a?`<em class="alias">${esc(h.a)}</em>`:''}</span></span><small>${esc(h.p)} · ${esc(h.s)}</small><span class="stat">HP ${esc(h.hp)} · ${esc(h.def)} · Speed ${h.spd}</span><span class="pips">${bs.map(b=>`<i class="${b.r==='broken'?'leg':''}" style="--c:${RC[b.r]}" title="${esc(b.n)}"></i>`).join('')}</span><small>${esc(h.dlc==='Base'?'Base game':h.dlc+' DLC')}</small></button>`}).join('');
   el.onclick=e=>{const b=e.target.closest('.hero');if(!b)return;st.hero=st.hero===b.dataset.h?null:b.dataset.h;el.querySelectorAll('.hero').forEach(x=>x.setAttribute('aria-pressed',x.dataset.h===st.hero));render();if(st.hero){const g=document.getElementById('grid');g.style.scrollMarginTop=(document.querySelector('.bar').offsetHeight+16)+'px';g.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}};
 }
 const sg=n=>`<span class="tipt"${tip(n)} tabindex="0">${esc(n)}</span>`;
@@ -255,14 +257,14 @@ function render(){
   roster();
   const H=Object.fromEntries(D.heroes.map(h=>[h.id,h]));
   const q=st.q.toLowerCase();
-  const list=D.builds.filter(b=>inS(b)&&(!st.hero||b.h===st.hero)&&(st.m==='All'||b.m===st.m)&&(st.r==='All'||RL[b.r]===st.r)&&(st.e==='Any mode'||!b.mode||b.mode===st.e)&&(!q||JSON.stringify(b).toLowerCase().includes(q)||H[b.h].name.toLowerCase().includes(q))).sort((a,b)=>ORD[a.r]-ORD[b.r]||pv(a)-pv(b)||pwo(a)-pwo(b));
+  const list=D.builds.filter(b=>inS(b)&&(!st.hero||b.h===st.hero)&&(st.m==='All'||b.m===st.m)&&(st.r==='All'||RL[b.r]===st.r)&&(st.e==='Any mode'||!b.mode||b.mode===st.e)&&(!q||JSON.stringify(b).toLowerCase().includes(q)||H[b.h].name.toLowerCase().includes(q)||(H[b.h].a||'').toLowerCase().includes(q))).sort((a,b)=>ORD[a.r]-ORD[b.r]||pv(a)-pv(b)||pwo(a)-pwo(b));
   document.getElementById('count').textContent=`${list.length} of ${D.builds.filter(inS).length} ${st.season} builds`+(st.hero?` · ${H[st.hero].name}`:'');
   const g=document.getElementById('grid');
   const fk=[st.hero,st.m,st.r,st.e,st.q,st.season].join('|');if(fk!==st.fk){st.fk=fk;st.all=false}
   if(st.jump!=null&&list.indexOf(D.builds[st.jump])>=9)st.all=true;
   const shown=st.all?list:list.slice(0,9),moreBtn=list.length>9?`<button type="button" class="seemore" id="seemore">${st.all?'Show fewer ▴':`See all ${list.length} builds ▾`}</button>`:'';
   g.innerHTML=list.length?shown.map(b=>{const id=D.builds.indexOf(b),o=open.has(id),s8=b.s8,pic=[...(b.asc||[]),...(b.bls||[])].filter(iurl);
-  return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span>${st.season==='Season 9'&&b.r==='untested'?pbar(b):''}<span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.mode?`<span class="tag" style="--c:${b.mode==='Endless'?'var(--leg)':'var(--norm)'}" title="${esc(b.mnote)}">${b.mode==='Endless'?'Endless':'R10'} only</span>`:''}${b.pw?`<span class="tag" style="--c:var(--rare)" title="Estimated from the creator's claim: ${esc(b.pw[1])}">Power ${esc(b.pw[0])}</span>`:''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
+  return `<article class="card ${b.r}${o?' open':''}" style="--c:${RC[b.r]}" data-i="${id}" tabindex="0" role="button" aria-expanded="${o}"><div class="ch"><div><h3>${esc(b.n)}</h3><div class="who">${esc(H[b.h].name)}${H[b.h].a?` · ${esc(H[b.h].a)}`:''}</div></div><div class="tags"><span class="tag">${RL[b.r]}</span>${st.season==='Season 9'&&b.r==='untested'?pbar(b):''}<span class="tag" style="--c:var(--mute)">${esc(b.m)}</span>${b.mode?`<span class="tag" style="--c:${b.mode==='Endless'?'var(--leg)':'var(--norm)'}" title="${esc(b.mnote)}">${b.mode==='Endless'?'Endless':'R10'} only</span>`:''}${b.pw?`<span class="tag" style="--c:var(--rare)" title="Estimated from the creator's claim: ${esc(b.pw[1])}">Power ${esc(b.pw[0])}</span>`:''}${b.only?`<span class="tag" style="--c:var(--draft)">S${b.only} only</span>`:''}</div></div><p>${esc(b.t)}</p>
   <div class="strip" title="Ascensions and blessings">${pic.map(n=>ico(n)).join('')}</div>
   <div class="det">
    <div><h4>Ascensions, in pick order</h4>${b.asc&&b.asc.length?chips(b.asc,b.core,1)+(b.ascnote?`<p class="note" style="margin-top:8px">${esc(b.ascnote)}</p>`:'')+(b.core?`<p class="note" style="margin-top:8px">Gold outline = core: take ${b.core>1?'these':'this'} the moment ${b.core>1?'they show':'it shows'} up. The rest are in the wiki's suggested order.</p>`:'<p class="note" style="margin-top:8px">Not ranked yet: the source gives no priority.</p>'):'<p class="note">None listed.</p>'}</div>
