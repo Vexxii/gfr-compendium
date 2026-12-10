@@ -53,6 +53,7 @@ The user chose these two only.
 
   Overloading is in every set because reload speed feeds the paint projectiles. Add more sets if one of these clearly wins and a variation on it looks promising.
 - Rotation: Dual-Wield as soon as it's ready; fire until the magazines empty so they get thrown; grenades off cooldown (Combat Elite cuts Dual-Wield's cooldown).
+- **Crits matter:** crits make the thrown magazine do more damage (user). Aim at the weak spot, log the crit rate, and give the tuner crit scrolls, sigils and scripts as candidates.
 - Log: paint-projectile damage as its own source; reloads per fight.
 
 ## Dog-specific checks

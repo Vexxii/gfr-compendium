@@ -21,3 +21,5 @@ Heroes are referred to by their animal names (Cat, Dragon, ...); `notes/_aliases
 - The per-act levers (sigils, cloud scripts, ascension points, exclusives) are unchanged from the Dragon run.
 - **Skill builds:** sigils and cloud scripts matter far more than the gun. Give those tuning steps more candidates, and settle the gun with one quick check.
 - **Weapon builds:** compare the listed guns first, then try Geminis on the best ones.
+- **Weak-spot aim:** crits come from weak-spot hits, so every crit build aims at the target's weak spot, measured per monster type. Log the crit rate in every fight.
+- **Meltpaint builds need crits:** crits make the thrown magazine do more damage. This applies to every Meltpaint build (Dog, and Dragon's Meltpaint Crit Flight). Dragon's earlier Meltpaint results used body aim, so rerun them once the weak-spot aim works.
