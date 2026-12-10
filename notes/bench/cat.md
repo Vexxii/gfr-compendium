@@ -17,17 +17,27 @@ Status: planning. Guns and rotations still need the user's answers.
 ## Builds (5)
 Support is left out: it doesn't do damage. Corrosion Orb Pendant and Jellyfish Elemental Prince are left out: they are Season 8 only.
 
-| Build | Mode | Starting blessing | Ancient Timer | Guns (user's picks) | Also try |
+Cat is an elemental hero, not a gun hero. When a build lists several guns, they are alternatives, because a good Thunder Storm (for example) isn't guaranteed in a run. Test each one and compare, to see how hard a run should chase the best gun.
+The second gun is only there to carry the shared Gemini. It is never fired, and there is no weapon swapping.
+Swords: Fire Tower and Poisonous Ghost. Phoenix staff: Phoenix Roar.
+
+| Build | Mode | Starting blessing | Ancient Timer | Guns to compare | Second gun (Gemini carrier) |
 |---|---|---|---|---|---|
-| Energy Blade | Weapon (orb combo) | Splinter Orb | no (combo) | Red Prime or Thunder Storm | Shrieker, Dragon Breath |
-| Pyrodominance | Secondary skill | Elemental Maestro | no | Setup 1 (expected best): Fire phoenix staff (Phoenix Roar?) + Corrosion sword offhand, both with the high-elemental-chance element-share Gemini. Setup 2: the same guns with the weapon-resource Gemini. Setup 1b: Corrosion staff + Fire sword (expected slightly worse). | compare 1, 1b and 2 |
-| Smoke Grenade | Secondary skill | Smogbound Zone | no | Thunder Storm + Fire sword second gun | - |
+| Energy Blade | Weapon (orb combo) | Splinter Orb | no (combo) | Red Prime, Thunder Storm, Shrieker, Dragon Breath | as the Gemini test needs |
+| Pyrodominance | Secondary skill | Elemental Maestro | no | Setup 1 (expected best): Fire Phoenix Roar + Corrosion sword, with the high-elemental-chance element-share Gemini. Setup 1b: Corrosion staff + Fire sword (expected slightly worse). Setup 2: Fire Phoenix Roar + Corrosion sword with the weapon-resource Gemini. | the sword (or the staff in 1b) |
+| Smoke Grenade | Secondary skill | Smogbound Zone | no | Thunder Storm | Fire sword |
 | Stunlock | Primary skill | Splinter Orb | yes | Thunder Storm, or Wolfbrush with an element. Guns matter little, so spread the elements. | - |
-| Painkiller | Secondary skill | Painkiller | no | Thunder Storm + Fire sword second gun | Wolfbrush with the element-share Gemini |
+| Painkiller | Secondary skill | Painkiller | no | Thunder Storm; also Wolfbrush with the element-share Gemini | Fire sword |
 
-Pyrodominance: while the phoenix staff's weapon skill is active, the Fire + Corrosion pair should set off chained (recursive) explosions. The rotation has to keep that weapon skill active, and the meter should show those explosions as their own source.
+Pyrodominance: while Phoenix Roar's weapon skill is active, the Fire + Corrosion pair should set off chained (recursive) explosions. The rotation has to keep that weapon skill active, and the meter should show those explosions as their own source.
 
-Two-gun builds fire both guns, unlike Dragon's weapon builds, where only gun 1 fired. The ranker needs a swap or dual-fire step for these.
+Order for Energy Blade: Act 5 fights with each gun first, then Gemini tests on the best guns.
+
+## Lookups to do on the PC (don't ask the user)
+- Exact Gemini inscriptions: element share (high elemental chance) and weapon resource.
+- Which swords and staffs can roll which element, and how to create each element version.
+- Grenade count and refill rule.
+- The boss, elite and normal monster IDs for each act, and each one's defense type.
 
 Energy Blade's Ancient Timer was removed from the compendium (combo rule).
 
@@ -37,5 +47,4 @@ To come: the user will explain how they play each build.
 ## Checks before the run
 1. Freeze test: for each act boss, can it be frozen, and for how long compared with a normal mob?
 2. Energy Blade: is the bonus used up by a shot that misses, and does a fast-firing gun waste it on the first bullet? Only if the rotation needs to know.
-3. Read the grenade count and refill rule from the game code.
 4. Confirm that the targets carry elemental effects and fusions, and that each target has the right defense type.

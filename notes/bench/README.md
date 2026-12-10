@@ -14,7 +14,8 @@ Heroes are referred to by their animal names (Cat, Dragon, ...); `notes/_aliases
   The boss shows single-target damage; the two packs show how far the build reaches.
 - **Freezing bosses:** freeze and crowd control go through a test phase per boss first. Some bosses can be frozen, some can't, and some are frozen for less time.
 - **Reset before each fight:** cooldowns cleared with `DelColdTime`, hero resources refilled (charges, grenades, energy), stored damage cleared, fresh targets, at least 8 s between fights.
-- **Guns:** the user names the guns for each build. The tuner also tries a few promising extras.
+- **Guns:** when a build lists several guns, they are alternatives (the best one isn't guaranteed in a run). Test each one and compare. A second gun that only carries a shared Gemini is never fired.
+- **Lookups:** look up game details (inscription text, IDs, counts) on the PC instead of asking the user.
 - **Key bindings:** primary is on mouse 5, secondary is on Q, for every hero.
 - **Rotations:** before any rotation is scripted, the user explains how they actually play the build.
 - The per-act levers (sigils, cloud scripts, ascension points, exclusives) are unchanged from the Dragon run.
