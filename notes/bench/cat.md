@@ -1,6 +1,6 @@
 # Cat (Crown Prince): bench plan
 
-Status: planning. Guns and rotations still need the user's answers.
+Status: planned; ready for the PC session.
 
 ## Kit
 - **Energy Orb** (primary, mouse 5): starts with 1 charge. A thrown orb that explodes and freezes. Changed by:
@@ -42,7 +42,18 @@ Order for Energy Blade: Act 5 fights with each gun first, then Gemini tests on t
 Energy Blade's Ancient Timer was removed from the compendium (combo rule).
 
 ## Rotations
-To come: the user will explain how they play each build.
+The user's rule for every build: throw the build's ability as soon as it comes off cooldown, and shoot gun 1 at the target in between.
+The other ability is also thrown off cooldown when the build has ascensions for it.
+
+| Build | Thrown off cooldown | Why the other one too |
+|---|---|---|
+| Energy Blade | Orb (mouse 5), then the next shot gets the bonus; Smoke (Q) | Hex Smoke is in its picks |
+| Pyrodominance | Smoke (Q) for Decay; Orb (mouse 5) | Energy Echo is in its picks |
+| Smoke Grenade | Smoke (Q) | - |
+| Stunlock | Orb (mouse 5) | - |
+| Painkiller | Smoke (Q) | - |
+
+Aim: the orb and the shots go at the target. Smoke goes at the target's feet. For packs, aim at the middle of the pack.
 
 ## Checks before the run
 1. Freeze test: for each act boss, can it be frozen, and for how long compared with a normal mob?
