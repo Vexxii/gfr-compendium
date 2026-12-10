@@ -1,7 +1,7 @@
 """Animal aliases for each hero (what the user calls them), stored as heroes[].a in site/builds.json."""
 import json
 P = 'site/builds.json'
-A = {'cp': 'Cat', 'ab': 'Dog', 'qy': None, 'll': 'Tiger', 'tao': 'Bunny', 'qs': 'Turtle',
+A = {'cp': 'Cat', 'ab': 'Dog', 'qy': 'Bird', 'll': 'Tiger', 'tao': 'Bunny', 'qs': 'Turtle',
      'xz': 'Monkey', 'li': 'Fox', 'zx': 'Owl', 'nona': 'Red Panda', 'lyn': 'Ram',
      'momo': 'Squirrel', 'cj': 'Lion', 'yoyo': 'Deer', 'ly': 'Wolf', 'loong': 'Dragon'}
 d = json.load(open(P, encoding='utf-8'))

@@ -34,7 +34,8 @@
    "spd": 5.5,
    "p": "Leap",
    "s": "Cleave",
-   "id_": "Close range with shotguns. Uses Armor instead of a shield and refills it by hitting Leap."
+   "id_": "Close range with shotguns. Uses Armor instead of a shield and refills it by hitting Leap.",
+   "a": "Bird"
   },
   {
    "id": "ll",
