@@ -9610,6 +9610,59 @@
    "r9": "untested"
   },
   {
+   "h": "lyn",
+   "n": "Lethal Line",
+   "m": "Primary skill",
+   "r": "untested",
+   "asc": [
+    "Lethal Chill",
+    "Winter is Coming",
+    "Bitter Windrush 1+",
+    "Sudden Frost 3",
+    "Frosty Gaze",
+    "Moon Chaser",
+    "Ice Crush"
+   ],
+   "wpn": [
+    "Tracker",
+    "High-RoF rifle (Moon Chaser homes rifles onto Weak Spots)"
+   ],
+   "scr": [
+    "Terminal Lucidity",
+    "Magic Watch",
+    "Terrific Crossfire",
+    "Ancient Timer",
+    "Flowing Time",
+    "Energy Storage"
+   ],
+   "bls": [
+    "Overconsumption",
+    "Shiver in Bone"
+   ],
+   "t": "Execute enemies with Frost Burial instead of dealing raw damage. A high fire-rate gun shatters Weak Spots fast, which grows the Lethal Chill bonus. Sudden Frost 3 makes the shatters Unbalance enemies.",
+   "core": 1,
+   "only": 9,
+   "id": "lyn-lethal-line",
+   "chk": "Wiki build, added Dec 10 2026",
+   "sig": [
+    [
+     "Magic Enhance",
+     "Mana Haste",
+     "Spell Refresh"
+    ],
+    [
+     "Primary Haste",
+     "Primary Enhance",
+     "Primary Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Wiki build, untested in Season 9.",
+    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+   },
+   "r9": "untested"
+  },
+  {
    "h": "nona",
    "n": "Jellyfish Iron Wing",
    "m": "Primary skill",
