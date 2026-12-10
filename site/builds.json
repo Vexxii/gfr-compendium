@@ -12116,6 +12116,58 @@
    ],
    "r9": "untested",
    "id": "ly-charged-launcher-bubbles"
+  },
+  {
+   "h": "ly",
+   "n": "Sustained Presto Chord Engine",
+   "m": "Weapon",
+   "r": "untested",
+   "asc": [
+    "Chord Rush",
+    "Chord Volley",
+    "Crescendo",
+    "Layered Chord",
+    "Unending Melody",
+    "Gale Fingers"
+   ],
+   "wpn": [
+    "Firefly",
+    "Golden Bow",
+    "Red Prime",
+    "Dragon Breath"
+   ],
+   "scr": [
+    "Hawkeye Sight",
+    "Penetration Bullet",
+    "Merciless Strike"
+   ],
+   "bls": [
+    "Sustained Presto (must)",
+    "Presto Rain",
+    "Field Proficiency"
+   ],
+   "t": "Sustained Presto doubles Ensemble's duration and cooldown, and every Chord spent takes 0.5s off the cooldown. Spam Chord Strike for Chord, then spend it on charged shots (Chord's charge-speed bonus is 30% stronger) to keep Ensemble up almost all the time.",
+   "core": 1,
+   "only": 9,
+   "id": "ly-sustained-presto",
+   "chk": "Theorized from the blessing text, Dec 10 2026",
+   "sig": [
+    [
+     "Weapon Sigil",
+     "Crit Damage Talisman",
+     "Level Talisman"
+    ],
+    [
+     "Weapon Boon",
+     "Boon Extension",
+     "Magazine Arcana"
+    ]
+   ],
+   "s9": {
+    "why": "Theorized build, untested.",
+    "pri": "Links worth chasing: Taut Tuning (the charge speed bonus works outside Ensemble) and Lucky Fingers. Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+   },
+   "r9": "untested"
   }
  ],
  "scrolls": [
