@@ -24,3 +24,4 @@ Heroes are referred to by their animal names (Cat, Dragon, ...); `notes/_aliases
 - **Weak-spot aim:** crits come from weak-spot hits, so every crit build aims at the target's weak spot, measured per monster type. Log the crit rate in every fight.
 - **Meltpaint builds need crits:** crits make the thrown magazine do more damage. This applies to every Meltpaint build (Dog, and Dragon's Meltpaint Crit Flight). Dragon's earlier Meltpaint results used body aim, so rerun them once the weak-spot aim works.
 - **Gun modes:** some guns have a mode switch that helps a build. Scalpel's double-shot mode fires 2 shots at once, which builds Bunny's Blade Heart much faster. For every gun tested, look up its modes on the PC, and test in the mode the build wants (or both, when it isn't clear).
+- **Ancient Timer exceptions:** Fox (Li) never takes it. Her primary has no cooldown, so it only adds the 3 s secondary lock.
