@@ -17,15 +17,19 @@ Status: planning. Guns and rotations still need the user's answers.
 ## Builds (5)
 Support is left out: it doesn't do damage. Corrosion Orb Pendant and Jellyfish Elemental Prince are left out: they are Season 8 only.
 
-| Build | Mode | Starting blessing | Ancient Timer | Suggested guns (user to fix) | Extra guns to try |
+| Build | Mode | Starting blessing | Ancient Timer | Guns (user's picks) | Also try |
 |---|---|---|---|---|---|
-| Energy Blade | Weapon (orb combo) | Splinter Orb | no (combo) | Icy Spear, Justice | Lightning Ksana, Tiger Cannon, Drift Shard |
-| Pyrodominance | Secondary skill | Elemental Maestro | no | Fire Dragon, Scorching Rounds, Crimson Firescale (+ Poisonous Ghost as the Corrosion second gun) | Phoenix Roar, Hell |
-| Smoke Grenade | Secondary skill | Smogbound Zone | no | Thunder Storm, Lightning Blast, Scorching Rounds | Arc Light, Tempest |
-| Stunlock | Primary skill | Splinter Orb | yes | Scorching Rounds, Thunder Storm (element for Energy Echo) | Red Prime, Cavalry |
-| Painkiller | Secondary skill | Painkiller | no | Thunder Storm, Scorching Rounds, Poisonous Ghost | Wolfbrush, Meltpaint |
+| Energy Blade | Weapon (orb combo) | Splinter Orb | no (combo) | Red Prime or Thunder Storm | Shrieker, Dragon Breath |
+| Pyrodominance | Secondary skill | Elemental Maestro | no | Setup 1 (expected best): Fire phoenix staff (Phoenix Roar?) + Corrosion sword offhand, both with the high-elemental-chance element-share Gemini. Setup 2: the same guns with the weapon-resource Gemini. Setup 1b: Corrosion staff + Fire sword (expected slightly worse). | compare 1, 1b and 2 |
+| Smoke Grenade | Secondary skill | Smogbound Zone | no | Thunder Storm + Fire sword second gun | - |
+| Stunlock | Primary skill | Splinter Orb | yes | Thunder Storm, or Wolfbrush with an element. Guns matter little, so spread the elements. | - |
+| Painkiller | Secondary skill | Painkiller | no | Thunder Storm + Fire sword second gun | Wolfbrush with the element-share Gemini |
 
-Energy Blade currently lists Ancient Timer in the compendium. Under the combo rule it should not take it.
+Pyrodominance: while the phoenix staff's weapon skill is active, the Fire + Corrosion pair should set off chained (recursive) explosions. The rotation has to keep that weapon skill active, and the meter should show those explosions as their own source.
+
+Two-gun builds fire both guns, unlike Dragon's weapon builds, where only gun 1 fired. The ranker needs a swap or dual-fire step for these.
+
+Energy Blade's Ancient Timer was removed from the compendium (combo rule).
 
 ## Rotations
 To come: the user will explain how they play each build.
