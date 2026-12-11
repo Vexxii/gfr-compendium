@@ -10029,10 +10029,10 @@
     "Weapon Genius",
     "Overconsumption"
    ],
-   "t": "Meltpaint's weapon skill throws the magazine to reload; it explodes into tracking paint projectiles. A bigger magazine means more projectiles, and a faster reload makes them stronger. It can dual-wield, so Ao Bai throws two.",
+   "t": "Meltpaint's weapon skill throws the magazine to reload; it explodes into tracking paint projectiles. A bigger magazine means more projectiles, and a faster reload makes them stronger. It can be dual-wielded, but the weapon skill doesn't work during Dual-Wield.",
    "core": 1,
    "s9": {
-    "why": "Official: magazine size and reload speed scale the paint burst.",
+    "why": "Tested on the bench 12/11: dud. Meltpaint's weapon skill (the magazine throw) doesn't activate during Dual-Wield, so Ao Bai can't throw two magazines.",
     "pri": "Take the -50% Reload Time inscription. Test whether the burst counts as an explosion for Ao Bai's ascensions. Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
    "only": 9,
@@ -10050,7 +10050,7 @@
      "Magazine Arcana"
     ]
    ],
-   "r9": "draft",
+   "r9": "bad",
    "gem": [
     "Magazine share",
     "Weapon Skill share"

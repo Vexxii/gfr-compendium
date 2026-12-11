@@ -1,6 +1,6 @@
 # Dog (Ao Bai): bench plan
 
-Status: planned; ready for the PC session.
+Status: Act V screen run 2026-12-11 (results below).
 
 ## Kit
 - **Dual-Wield** (primary, mouse 5): fires both guns at once for a while. Weapon skills are disabled while it is on. Ammo-hungry.
@@ -59,3 +59,14 @@ The user chose these two only.
 ## Dog-specific checks
 - Fights must be long enough to cover full Dual-Wield cycles. Ammo is not refilled during a fight.
 - Packs: Sustained Fire, Mad Bomber and the Atomic Bomb stacks gain from several targets and from kills. The boss alone undersells them.
+
+## Act V screen results (2026-12-11)
+| Build | Boss kill (430M) | Elites (4) | Mobs (10) | Dual-Wield uptime | Grenades / boss fight | Verdict |
+|---|---|---|---|---|---|---|
+| Atomic Bomb (2× Frenzied Shark) | 18 s | 10.5 s | 1.4 s | 91% | 15 | keep |
+| Meltpaint Reload Bombs | - | - | - | - | - | **dud** |
+
+- **Atomic Bomb:** run before the off-hand fix, so only the main gun fired during Dual-Wield. It's a grenade build, so the user didn't need a rerun. Ammo top-ups were off (Dog fights start full and get no refills).
+- **Meltpaint Reload Bombs: dud.** The weapon skill (the magazine throw) doesn't activate during Dual-Wield (user, in game). Running Meltpaint outside Dual-Wield drops the reason to play it on Dog.
+- **Controls (user):** during Dual-Wield, left click fires the main gun and right mouse held fires the off-hand gun. The weapon skill moves to R (reload). Weapon builds throw no grenades.
+

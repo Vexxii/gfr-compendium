@@ -130,7 +130,7 @@ W = {
                            'Official: marks and the Enhanced buff cover all summons within 25m.', 'The exclusive inscription refunds energy per summon hit, so more Leaf Spirits means more Enhanced uptime.'),
  'Red Prime Soul Strike': ("Red Prime's Floating Cannon fires extra projectiles after crits. At full charge it merges into Artillery Form: shots use reserve ammo, deal AoE damage and always crit. Soul Strike copies the held weapon's base damage.",
                            'Official: Artillery Form always crits and deals AoE damage.', 'Check whether Soul Strike copies Artillery Form hits. The CritX inscription stacks +1.0x per crit (up to +3.0x).'),
- 'Meltpaint Reload Bombs': ("Meltpaint's weapon skill throws the magazine to reload; it explodes into tracking paint projectiles. A bigger magazine means more projectiles, and a faster reload makes them stronger. It can dual-wield, so Ao Bai throws two.",
+ 'Meltpaint Reload Bombs': ("Meltpaint's weapon skill throws the magazine to reload; it explodes into tracking paint projectiles. A bigger magazine means more projectiles, and a faster reload makes them stronger. It can be dual-wielded, but the weapon skill doesn't work during Dual-Wield.",
                             'Official: magazine size and reload speed scale the paint burst.', 'Take the -50% Reload Time inscription. Test whether the burst counts as an explosion for Ao Bai\'s ascensions.'),
 }
 for b in B:
@@ -259,12 +259,16 @@ for b in B:
     prev = b['r'] if b['r'] in ('broken', 'strong', 'ok', 'bad') else b.get('claim')
     if prev: b['prev'] = [prev]
 # Season 9 ratings from the user's own play.
-R9 = {'Star Pivot Toss': 'broken', 'Moonburst Flight': 'broken'}
+R9 = {'Star Pivot Toss': 'broken', 'Moonburst Flight': 'broken', 'Meltpaint Reload Bombs': 'bad'}
 for b in B:
     if b['n'] in R9:
         b['r9'] = R9.pop(b['n'])
         if b['n'] in ('Star Pivot Toss',) and b.get('ascnote', '').startswith('From the 12/8'): b['ascnote'] = 'From the 12/8 game text. Pick order from our own play.'
 assert not R9, R9
+# Bench result (user, 2026-12-11): the weapon skill is off during Dual-Wield
+for b in B:
+    if b['n'] == 'Meltpaint Reload Bombs':
+        b['s9']['why'] = "Tested on the bench 12/11: dud. Meltpaint's weapon skill (the magazine throw) doesn't activate during Dual-Wield, so Ao Bai can't throw two magazines."
 # Season 9 view only: drop notes about replaying older seasons (user doesn't care about them, 2026-12-08).
 for b in B:
     if b.get('s9'):
