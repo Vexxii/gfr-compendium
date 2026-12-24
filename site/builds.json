@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-24",
  "heroes": [
   {
    "id": "cp",
@@ -292,32 +292,61 @@
    },
    "core": 1,
    "id": "cp-energy-blade",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
+     "Spell Combo",
+     "Copy Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Haste Engine I",
+     "Slot Cooldown I",
+     "All Haste",
+     "Double Echo I",
+     "Primary Arcana",
+     "Growth Cooldown",
+     "High Velocity Combo"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Thunder Storm main, Strike Wing off-hand. Exclusive inscription to look for on Thunder Storm: crits have an 80% chance to summon a fire ball. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Copy Sigil. Cloud Scripts: Haste Engine I, Slot Cooldown I, All Haste, Double Echo I, Primary Arcana, Growth Cooldown, High Velocity Combo.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Energy Blade",
+     "Elemental Rage",
+     "Hex Smoke",
+     "Power Source",
+     "Electrodominance",
+     "Toxic Smoke",
+     "Pyrodominance"
+    ],
+    "wpn": [
+     "Thunder Storm",
+     "Strike Wing (off-hand)"
+    ],
+    "bls": [
+     "Midas Talisman (must)",
+     "Splinter Orb",
+     "Field Proficiency",
+     "Overconsumption"
+    ],
+    "risk": "Most of its damage comes from the Bullet Rain Sigil, so it slows down a lot without haste or cooldown scripts."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
-    "CritX share",
-    "One shot magazine"
+    "CritX share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.45
   },
   {
    "h": "cp",
@@ -528,22 +557,50 @@
    },
    "core": 1,
    "id": "cp-smoke-grenade",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Spirit Enhance",
-     "Spirit Recovery",
-     "Spirit-Burn Arcana"
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Spirit-Burn Arcana",
+     "Copy Sigil",
+     "Spell Combo"
     ],
     [
-     "Spirit Reserve",
+     "All Haste",
      "Secondary Arcana",
-     "Boon Extension"
+     "Spell Volley",
+     "High Velocity Combo",
+     "Double Echo I",
+     "Spell Enhance"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Angelic Aura main, Flowing Light off-hand. Exclusive inscription to look for on Angelic Aura: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Copy Sigil, Spell Combo. Cloud Scripts: All Haste, Secondary Arcana, Spell Volley, High Velocity Combo, Double Echo I, Spell Enhance.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Toxic Smoke",
+     "Smoke Genius",
+     "Acidominance",
+     "Hex Smoke",
+     "Backpack Expansion",
+     "Energy Blade",
+     "Pyrodominance",
+     "Elemental Echo"
+    ],
+    "wpn": [
+     "Angelic Aura",
+     "Flowing Light (off-hand)"
+    ],
+    "bls": [
+     "Midas Talisman (must)",
+     "Smogbound Zone",
+     "Skill Freak",
+     "Endless Assault"
+    ],
+    "risk": "Most of its damage comes from elemental reactions like Miasma and Explosion, so enemies that resist elements take much longer."
    },
    "r9": "theory",
    "prev": [
@@ -552,7 +609,9 @@
    "gem": [
     "Element share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "cp",
@@ -890,28 +949,61 @@
    },
    "core": 1,
    "id": "cp-painkiller",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Spirit Enhance",
-     "Spirit Recovery",
-     "Spirit-Burn Arcana"
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Spirit-Burn Arcana",
+     "Copy Sigil",
+     "Spell Combo"
     ],
     [
-     "Spirit Reserve",
+     "All Haste",
      "Secondary Arcana",
-     "Boon Extension"
+     "High Velocity Combo",
+     "Double Echo I",
+     "Spell Volley",
+     "Critical Refund",
+     "Primary Arcana"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Porcupine main, Piercing Flame off-hand. Exclusive inscription to look for on Porcupine: +15% total weapon damage per elemental effect triggered (up to 150%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Copy Sigil, Spell Combo. Cloud Scripts: All Haste, Secondary Arcana, High Velocity Combo, Double Echo I, Spell Volley, Critical Refund, Primary Arcana.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Smoke Genius",
+     "Acidominance",
+     "Backpack Expansion",
+     "Toxic Smoke",
+     "Pyrodominance",
+     "Hex Smoke",
+     "Elemental Shield",
+     "Acidic Explosion"
+    ],
+    "wpn": [
+     "Porcupine",
+     "Piercing Flame (off-hand)"
+    ],
+    "bls": [
+     "Painkiller (must)",
+     "Smogbound Zone",
+     "Elemental Maestro"
+    ],
+    "risk": "Most of its damage comes from elemental reactions like Miasma and Explosion, so enemies that resist elements take much longer."
    },
    "r9": "theory",
    "prev": [
     "broken"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "CritX share"
+   ],
+   "pub": 1,
+   "rk": 1.41
   },
   {
    "h": "ab",
@@ -1013,32 +1105,60 @@
    },
    "core": 2,
    "id": "ab-dual-wield",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
      "Crit Damage Talisman",
-     "Level Talisman"
+     "Copy Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Haste Engine I",
+     "Double Echo I",
+     "All Haste",
+     "Critical Refund",
+     "Slot Cooldown I",
+     "Slot Activation V"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Big Hippo main, Firefly off-hand. Exclusive inscription to look for on Big Hippo: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Crit Damage Talisman, Copy Sigil. Cloud Scripts: Haste Engine I, Double Echo I, All Haste, Critical Refund, Slot Cooldown I, Slot Activation V.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Battle-Tested",
+     "Close Call",
+     "Ammo Expert",
+     "Twin Gunner",
+     "Ember Eruption",
+     "Sharpshooter",
+     "Sustained Fire"
+    ],
+    "wpn": [
+     "Big Hippo",
+     "Firefly (off-hand)"
+    ],
+    "bls": [
+     "Midas Talisman (must)",
+     "Weapon Genius",
+     "Life Power",
+     "Overconsumption"
+    ],
+    "risk": "About half its damage comes from the Bullet Rain Sigil. Our dual-wield damage has not been matched to the game yet."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
-    "Magazine share",
-    "CritX share"
+    "Magazine share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.56
   },
   {
    "h": "ab",
@@ -1134,31 +1254,62 @@
    },
    "core": 3,
    "id": "ab-unkillable-infinite-dual-wield",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
      "Crit Damage Talisman",
-     "Level Talisman"
+     "Spell Combo"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Double Echo I",
+     "Haste Engine I",
+     "Slot Cooldown I",
+     "All Haste",
+     "Slot Activation I",
+     "High Velocity Combo",
+     "Critical Refund"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Cavalry main, Lightning Ksana off-hand. Exclusive inscription to look for on Cavalry: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Crit Damage Talisman, Spell Combo. Cloud Scripts: Double Echo I, Haste Engine I, Slot Cooldown I, All Haste, Slot Activation I, High Velocity Combo, Critical Refund.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Sharpshooter",
+     "Golden Comeback",
+     "Battle-Tested",
+     "Twin Gunner",
+     "Ember Eruption",
+     "Sustained Fire",
+     "Overloading",
+     "Lucky Ammo"
+    ],
+    "wpn": [
+     "Cavalry",
+     "Lightning Ksana (off-hand)"
+    ],
+    "bls": [
+     "Midas Talisman (must)",
+     "Weapon Genius",
+     "Field Proficiency",
+     "Overconsumption"
+    ],
+    "risk": "Most of its damage comes from the Bullet Rain Sigil, so it slows down a lot without haste or cooldown scripts. Our dual-wield damage has not been matched to the game yet."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
-    "Magazine share"
+    "CritX share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 2.09
   },
   {
    "h": "ab",
@@ -1260,31 +1411,57 @@
    },
    "core": 1,
    "id": "ab-explosive-weapon",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Critical Sigil",
+     "Spell Combo",
+     "Quick Reload"
     ],
     [
+     "Primary Arcana",
      "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Secondary Arcana"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Scorching Rounds main, Bloody Drill off-hand. Exclusive inscription to look for on Scorching Rounds: +15% total weapon damage per elemental effect triggered (up to 150%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Critical Sigil, Spell Combo, Quick Reload. Cloud Scripts: Primary Arcana, Weapon Boon, Secondary Arcana.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Explosion Enhancement",
+     "Mad Bomber",
+     "Overloading",
+     "Precise Explosion",
+     "Ember Eruption",
+     "Twin Gunner",
+     "Sharpshooter"
+    ],
+    "wpn": [
+     "Scorching Rounds",
+     "Bloody Drill (off-hand)"
+    ],
+    "bls": [
+     "Painkiller (must)",
+     "Combat Elite",
+     "Weapon Genius",
+     "Overconsumption"
+    ],
+    "risk": "Most of its damage comes from elemental reactions like Miasma and Explosion, so enemies that resist elements take much longer."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
-    "Multi explosion"
+    "One shot magazine"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "ab",
@@ -1847,32 +2024,61 @@
    },
    "core": 1,
    "id": "qy-shotgun-double-tap",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Spell Combo",
+     "Freeze Copy",
+     "Copy Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Slot Cooldown I",
+     "Double Echo I",
+     "All Haste",
+     "Slot Activation I",
+     "High Velocity Combo",
+     "Haste Engine I",
+     "Primary Arcana"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Argus main, Piercing Flame off-hand. Exclusive inscription to look for on Argus: a spirit that hits enemies in a line. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Spell Combo, Freeze Copy, Copy Sigil. Cloud Scripts: Slot Cooldown I, Double Echo I, All Haste, Slot Activation I, High Velocity Combo, Haste Engine I, Primary Arcana.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Victory Rush",
+     "Fully Equipped",
+     "Nova Shockwave",
+     "Close Combat",
+     "Hail of Bullets",
+     "Last Stand",
+     "Last Breath",
+     "Unstoppable Momentum"
+    ],
+    "wpn": [
+     "Argus",
+     "Piercing Flame (off-hand)"
+    ],
+    "bls": [
+     "Double Tap (must)",
+     "Overconsumption",
+     "Field Proficiency"
+    ],
+    "risk": "About half its damage comes from Argus's spirit inscription, which our simulator may overrate by about 30%. You need that exact inscription."
    },
    "r9": "theory",
    "prev": [
     "broken"
    ],
    "gem": [
-    "Spores",
-    "CritX share"
+    "One shot magazine"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.37
   },
   {
    "h": "qy",
@@ -1975,22 +2181,50 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "qy-hail-of-bullets",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Spell Combo",
+     "Spike Sigil",
+     "Copy Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Slot Cooldown I",
+     "Double Echo I",
+     "All Haste",
+     "Haste Engine I",
+     "Slot Activation I",
+     "High Velocity Combo",
+     "Spell Volley"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Argus main, Piercing Flame off-hand. Exclusive inscription to look for on Argus: a spirit that hits enemies in a line. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Spell Combo, Spike Sigil, Copy Sigil. Cloud Scripts: Slot Cooldown I, Double Echo I, All Haste, Haste Engine I, Slot Activation I, High Velocity Combo, Spell Volley.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Fully Equipped",
+     "Hail of Bullets",
+     "Victory Rush",
+     "Last Stand",
+     "Close Combat",
+     "Regen Hit",
+     "Gigantic Explosion"
+    ],
+    "wpn": [
+     "Argus",
+     "Piercing Flame (off-hand)"
+    ],
+    "bls": [
+     "Midas Talisman (must)",
+     "Double Tap",
+     "Overconsumption",
+     "Field Proficiency"
+    ],
+    "risk": "About half its damage comes from Argus's spirit inscription, which our simulator may overrate by about 30%. You need that exact inscription."
    },
    "r9": "theory",
    "prev": [
@@ -1999,7 +2233,9 @@
    "gem": [
     "One shot magazine"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "qy",
@@ -2208,28 +2444,58 @@
    },
    "core": 2,
    "id": "qy-all-or-nothing-leap-chain",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "All Haste",
+     "Spell Refresh",
+     "Corrosion Mastery",
+     "Lightning Sigil",
+     "Spell Combo"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
-     "Primary Arcana"
+     "Primary Arcana",
+     "Magazine Arcana",
+     "Haste Engine I"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Starfly main, Lightning Ksana off-hand. Exclusive inscription to look for on Starfly: faster fire rate during the weapon skill. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: All Haste, Spell Refresh, Corrosion Mastery, Lightning Sigil, Spell Combo. Cloud Scripts: Primary Arcana, Magazine Arcana, Haste Engine I.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Regen Hit",
+     "Iron Scud",
+     "Nova Shockwave",
+     "Gigantic Explosion",
+     "Last Breath",
+     "Unstoppable Momentum",
+     "Fully Equipped",
+     "Steel Armor",
+     "Last Stand"
+    ],
+    "wpn": [
+     "Starfly",
+     "Lightning Ksana (off-hand)"
+    ],
+    "bls": [
+     "All or Nothing (must)",
+     "Overconsumption",
+     "Field Proficiency"
+    ],
+    "risk": "You have to keep Leaping into enemies: almost all of the damage is the landing."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 1.51
   },
   {
    "h": "ll",
@@ -2348,16 +2614,38 @@
      "Quick Reload"
     ],
     [
-     "Growth Cooldown",
-     "Slot Activation I",
-     "Spell Volley",
-     "Yin-Yang Spell",
-     "Rapid Cooldown"
+     "Slot Cooldown I",
+     "All Haste",
+     "Double Echo I",
+     "Haste Engine I",
+     "Primary Arcana",
+     "High Velocity Combo",
+     "Critical Refund"
     ]
    ],
    "s9": {
     "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 17% more damage than predicted.",
-    "pri": "Guns: Drift Shard with the Exclusive inscription with +1 projectile, Piercing Flame off-hand. First blessing: Midas Talisman. Ascensions: Magical Supply, Bolt From the Blue, Lightning from Void, Shadow Knight, Eye of the Storm, Voltage Surge. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Sigil Combo, Meteor Sigil, Quick Reload. Cloud Scripts: Growth Cooldown, Slot Activation I, Spell Volley, Yin-Yang Spell, Rapid Cooldown."
+    "pri": "Guns: Drift Shard main, Piercing Flame off-hand. Exclusive inscription to look for on Drift Shard: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Sigil Combo, Meteor Sigil, Quick Reload. Cloud Scripts: Slot Cooldown I, All Haste, Double Echo I, Haste Engine I, Primary Arcana, High Velocity Combo, Critical Refund.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Magical Supply",
+     "Bolt from the blue",
+     "Lightning from void",
+     "Shadow Knight",
+     "Eye of the storm",
+     "Voltage Surge"
+    ],
+    "wpn": [
+     "Drift Shard",
+     "Piercing Flame (off-hand)"
+    ],
+    "bls": [
+     "Midas Talisman (must)",
+     "Lightning Messenger",
+     "Gradual Improvement",
+     "Thunder & Glory"
+    ]
    },
    "r9": "checked",
    "prev": [
@@ -2366,7 +2654,9 @@
    "gem": [
     "CritX share"
    ],
-   "ev": "checked"
+   "ev": "checked",
+   "pub": 1,
+   "rk": 1.2
   },
   {
    "h": "ll",
@@ -2710,16 +3000,40 @@
      "Spell Combo"
     ],
     [
-     "Growth Cooldown",
-     "Slot Activation I",
-     "Rapid Cooldown",
+     "All Haste",
      "Secondary Arcana",
-     "Spell Volley"
+     "Primary Arcana",
+     "Slot Cooldown I",
+     "High Velocity Combo",
+     "Slot Activation I",
+     "Critical Refund"
     ]
    ],
    "s9": {
     "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 8% less damage than predicted.",
-    "pri": "Guns: Thunder Storm with the Exclusive inscription that summons a fire ball on crits, Poisonous Ghost off-hand. First blessing: High-Powered Arc. Ascensions: Hyper Current, Lightning Governor, Tesla Coil, Thunderbolt Converter, Super Charge, Lightning from Void, Bolt From the Blue, Voltage Surge. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, Spirit Enhance, Spirit-Burn Arcana, Skill Sigil, Spell Combo. Cloud Scripts: Growth Cooldown, Slot Activation I, Rapid Cooldown, Secondary Arcana, Spell Volley."
+    "pri": "Guns: Thunder Storm main, Poisonous Ghost off-hand. Exclusive inscription to look for on Thunder Storm: crits have an 80% chance to summon a fire ball. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, Spirit Enhance, Spirit-Burn Arcana, Skill Sigil, Spell Combo. Cloud Scripts: All Haste, Secondary Arcana, Primary Arcana, Slot Cooldown I, High Velocity Combo, Slot Activation I, Critical Refund.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Hyper current",
+     "Lightning Governor",
+     "Tesla Coil",
+     "Thunderbolt converter",
+     "Super Charge",
+     "Lightning from void",
+     "Bolt from the blue",
+     "Voltage Surge"
+    ],
+    "wpn": [
+     "Thunder Storm",
+     "Poisonous Ghost (off-hand)"
+    ],
+    "bls": [
+     "High-powered Arc (must)",
+     "Skill Freak",
+     "Endless Assault"
+    ],
+    "risk": "Slower than the sniper builds unless you find All Haste or an Arcana script."
    },
    "r9": "checked",
    "prev": [
@@ -2728,7 +3042,9 @@
    "gem": [
     "Element share"
    ],
-   "ev": "checked"
+   "ev": "checked",
+   "pub": 1,
+   "rk": 2.79
   },
   {
    "h": "ll",
@@ -3199,31 +3515,60 @@
    "core": 1,
    "ascnote": "The wiki lists no ascensions here. Voltaic Aegis is Lei Luo's always-take defensive pick; the rest come from his weapon builds.",
    "id": "ll-miasma-spam",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Corrosion Mastery"
+     "Bullet Rain Sigil",
+     "Meteor Sigil",
+     "Freeze Copy",
+     "All Haste",
+     "Copy Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Elemental Orb"
+     "All Haste",
+     "Haste Engine I",
+     "Slot Cooldown I",
+     "Double Echo I",
+     "Secondary Arcana",
+     "Primary Arcana",
+     "Spell Volley"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Corrosion Mastery. Cloud Scripts: Weapon Boon, Boon Extension, Elemental Orb."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Porcupine main, Bloody Drill off-hand. Exclusive inscription to look for on Porcupine: +65% weapon damage against enemies under an elemental effect. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, Meteor Sigil, Freeze Copy, All Haste, Copy Sigil. Cloud Scripts: All Haste, Haste Engine I, Slot Cooldown I, Double Echo I, Secondary Arcana, Primary Arcana, Spell Volley.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Voltaic Aegis",
+     "Thunder Turbo",
+     "Storm Blast",
+     "Eye of the storm",
+     "Shadow Knight",
+     "Voltage Surge",
+     "Fulminous Zap"
+    ],
+    "wpn": [
+     "Porcupine",
+     "Bloody Drill (off-hand)"
+    ],
+    "bls": [
+     "Lightning Messenger (must)",
+     "Overconsumption",
+     "Field Proficiency"
+    ],
+    "risk": "Most of its damage comes from elemental reactions like Miasma and Explosion, so enemies that resist elements take much longer."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
-    "Element share"
+    "CritX share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.93
   },
   {
    "h": "tao",
@@ -3444,28 +3789,61 @@
    },
    "core": 2,
    "id": "tao-fatal-bloom",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Spirit Enhance",
-     "Spirit Recovery",
-     "Spirit-Burn Arcana"
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Spirit-Burn Arcana",
+     "Spell Combo",
+     "Spirit Sigil"
     ],
     [
-     "Spirit Reserve",
+     "All Haste",
      "Secondary Arcana",
-     "Boon Extension"
+     "Primary Arcana",
+     "Spell Volley",
+     "Slot Activation V",
+     "Rapid Cooldown",
+     "Slot Activation I"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Scalpel main, Aura of Venom off-hand. Exclusive inscription to look for on Scalpel: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Spell Combo, Spirit Sigil. Cloud Scripts: All Haste, Secondary Arcana, Primary Arcana, Spell Volley, Slot Activation V, Rapid Cooldown, Slot Activation I.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Glowing Bloom",
+     "No Escape",
+     "Mark Chaser",
+     "Furious Wave",
+     "Blade of Bloom",
+     "Epic Swordcraft",
+     "Sword Enthusiast",
+     "Luminous Heart"
+    ],
+    "wpn": [
+     "Scalpel",
+     "Aura of Venom (off-hand)"
+    ],
+    "bls": [
+     "Thorny Bloom (must)",
+     "Blossom Enthusiast",
+     "Endless Assault"
+    ],
+    "risk": "Nearly all the damage is the bloom when the mark ends, so enemies must stay marked."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 1.23
   },
   {
    "h": "tao",
@@ -3570,28 +3948,61 @@
    },
    "core": 1,
    "id": "tao-swords-out",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "Meteor Sigil",
+     "Bullet Rain Sigil",
+     "Spirit-Burn Arcana",
+     "Spell Combo",
+     "Copy Sigil"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
-     "Primary Arcana"
+     "All Haste",
+     "Secondary Arcana",
+     "Primary Arcana",
+     "High Velocity Combo",
+     "Critical Refund",
+     "Slot Activation V"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Thunder Storm main, Aura of Venom off-hand. Exclusive inscription to look for on Thunder Storm: crits have an 80% chance to summon a fire ball. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Bullet Rain Sigil, Spirit-Burn Arcana, Spell Combo, Copy Sigil. Cloud Scripts: All Haste, Secondary Arcana, Primary Arcana, High Velocity Combo, Critical Refund, Slot Activation V.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Sword Shadow",
+     "Furious Wave",
+     "Luminous Heart",
+     "Sword Defense",
+     "Glowing Bloom",
+     "Cursed Mark",
+     "Sword Enthusiast",
+     "Mark Chaser"
+    ],
+    "wpn": [
+     "Thunder Storm",
+     "Aura of Venom (off-hand)"
+    ],
+    "bls": [
+     "Midas Talisman (must)",
+     "Sword Mastery",
+     "Ice Blade",
+     "Overconsumption"
+    ],
+    "risk": "Slow on bosses. Most of its damage comes from elemental reactions like Miasma and Explosion, so enemies that resist elements take much longer."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 2.09
   },
   {
    "h": "tao",
@@ -4165,28 +4576,57 @@
    },
    "core": 3,
    "id": "qs-striking-punch",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Spirit Enhance",
-     "Spirit Recovery",
-     "Spirit-Burn Arcana"
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Spirit-Burn Arcana",
+     "Copy Sigil",
+     "Spell Combo"
     ],
     [
-     "Spirit Reserve",
+     "All Haste",
      "Secondary Arcana",
-     "Boon Extension"
+     "Primary Arcana"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Wolfbrush main, Aura of Venom off-hand. Exclusive inscription to look for on Wolfbrush: +50% total damage to enemies hit by hero skills. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Copy Sigil, Spell Combo. Cloud Scripts: All Haste, Secondary Arcana, Primary Arcana.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Clenched Fist",
+     "Wave-breaking Blow",
+     "Rogue Wave",
+     "Dark Tide",
+     "Gradual Progression",
+     "Backfire",
+     "Unbearable Hurtle",
+     "Dominating Fist"
+    ],
+    "wpn": [
+     "Wolfbrush",
+     "Aura of Venom (off-hand)"
+    ],
+    "bls": [
+     "Power of the Ocean (must)",
+     "Libra Warrior",
+     "Skill Freak"
+    ],
+    "risk": "You have to stay in melee range."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 1.82
   },
   {
    "h": "qs",
@@ -4405,31 +4845,60 @@
    },
    "core": 1,
    "id": "qs-libra-warrior",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
+     "Spell Combo",
+     "Lightning Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Haste Engine I",
+     "Slot Cooldown I",
+     "Double Echo I",
+     "Slot Activation I",
+     "All Haste",
+     "High Velocity Combo",
+     "Spell Volley"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Argus main, Strike Wing off-hand. Exclusive inscription to look for on Argus: a spirit that hits enemies in a line. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Haste Engine I, Slot Cooldown I, Double Echo I, Slot Activation I, All Haste, High Velocity Combo, Spell Volley.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Rogue Wave",
+     "Wave Rider",
+     "Gradual Progression",
+     "Restless Torrent",
+     "Backfire",
+     "Unfathomable Ocean",
+     "Dominating Fist"
+    ],
+    "wpn": [
+     "Argus",
+     "Strike Wing (off-hand)"
+    ],
+    "bls": [
+     "Libra Warrior (must)",
+     "Power of the Ocean",
+     "Counterviolence"
+    ],
+    "risk": "About half its damage comes from Argus's spirit inscription, which our simulator may overrate by about 30%. You need that exact inscription."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
-    "Magazine share"
+    "CritX share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "xz",
@@ -4774,31 +5243,62 @@
    },
    "core": 2,
    "id": "xz-launcher-soul-strike",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
      "Crit Damage Talisman",
-     "Level Talisman"
+     "Weapon Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Haste Engine I",
+     "Double Echo I",
+     "Slot Activation I",
+     "Slot Cooldown I",
+     "All Haste",
+     "Growth Cooldown",
+     "High Velocity Combo"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Dragon Breath main, Lightning Ksana off-hand. Exclusive inscription to look for on Dragon Breath: +10% Lucky Shot chance per projectile that hits (up to 150%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Crit Damage Talisman, Weapon Sigil. Cloud Scripts: Haste Engine I, Double Echo I, Slot Activation I, Slot Cooldown I, All Haste, Growth Cooldown, High Velocity Combo.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Wombo Combo",
+     "Critical Cudgel",
+     "Unstoppable Phantom",
+     "Smash into Dust",
+     "Converged Flows",
+     "Ancient Etching",
+     "Shifting Stars",
+     "Concentrated Essence"
+    ],
+    "wpn": [
+     "Dragon Breath",
+     "Lightning Ksana (off-hand)"
+    ],
+    "bls": [
+     "Primordial Unity (must)",
+     "Dimensional Strike",
+     "Counterviolence",
+     "Overconsumption"
+    ],
+    "risk": "Most of its damage comes from the Bullet Rain Sigil, so it slows down a lot without haste or cooldown scripts."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
-    "Multi explosion"
+    "CritX share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.58
   },
   {
    "h": "xz",
@@ -4892,28 +5392,61 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "xz-essence-chain",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Spirit Enhance",
-     "Spirit Recovery",
-     "Spirit-Burn Arcana"
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Spirit-Burn Arcana",
+     "Skill Sigil",
+     "Spell Combo"
     ],
     [
-     "Spirit Reserve",
+     "All Haste",
+     "Primary Arcana",
      "Secondary Arcana",
-     "Boon Extension"
+     "Spell Volley",
+     "Double Echo I"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Starfly main, Poisonous Ghost off-hand. Exclusive inscription to look for on Starfly: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Skill Sigil, Spell Combo. Cloud Scripts: All Haste, Primary Arcana, Secondary Arcana, Spell Volley, Double Echo I.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Shattered Soul",
+     "Strength Taker",
+     "Constant Threat",
+     "Turn into Reality",
+     "Smash into Dust",
+     "Total Eradication",
+     "Unstoppable Phantom",
+     "Wombo Combo"
+    ],
+    "wpn": [
+     "Starfly",
+     "Poisonous Ghost (off-hand)"
+    ],
+    "bls": [
+     "Painkiller (must)",
+     "Essence Drainer",
+     "Skill Freak",
+     "Endless Assault"
+    ],
+    "risk": "Most of its damage comes from elemental reactions like Miasma and Explosion, so enemies that resist elements take much longer.",
+    "t": "Essence Chain hits harder on every repeat, and each enemy it touches raises skill damage. The staff keeps elemental effects on them."
    },
    "r9": "theory",
    "prev": [
     "ok"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 1.71
   },
   {
    "h": "xz",
@@ -5011,22 +5544,50 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "xz-weapon-boosting-qi",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
+     "Spell Combo",
+     "Lightning Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Double Echo I",
+     "Haste Engine I",
+     "Slot Cooldown I",
+     "Slot Activation I",
+     "All Haste",
+     "High Velocity Combo",
+     "Spell Volley"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Hell main, Piercing Flame off-hand. Exclusive inscription to look for on Hell: +65% weapon damage against enemies under an elemental effect. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Double Echo I, Haste Engine I, Slot Cooldown I, Slot Activation I, All Haste, High Velocity Combo, Spell Volley.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Converged Flows",
+     "Concentrated Essence",
+     "Ancient Etching",
+     "Shifting Stars",
+     "Turn into Reality",
+     "Smash into Dust",
+     "Total Eradication",
+     "Unstoppable Phantom"
+    ],
+    "wpn": [
+     "Hell",
+     "Piercing Flame (off-hand)"
+    ],
+    "bls": [
+     "Want Them All (must)",
+     "Primordial Unity",
+     "Overconsumption"
+    ],
+    "risk": "Most of its damage comes from the Bullet Rain Sigil, so it slows down a lot without haste or cooldown scripts. Each copy of Haste Engine I speeds it up."
    },
    "r9": "theory",
    "prev": [
@@ -5035,7 +5596,9 @@
    "gem": [
     "One shot magazine"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 2.08
   },
   {
    "h": "li",
@@ -5143,16 +5706,34 @@
      "Critical Sigil"
     ],
     [
-     "Growth Cooldown",
-     "Slot Activation I",
-     "Weapon Boon",
-     "Spell Volley",
+     "Primary Arcana",
+     "Double Echo I",
      "Critical Refund"
     ]
    ],
    "s9": {
     "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 16% more damage than predicted. The off-hand gun and one ascension were re-picked after that check.",
-    "pri": "Guns: Demonlore with the Exclusive inscription that adds 15% total weapon damage per elemental effect (up to 150%), Big Hippo off-hand. The Advanced Depot scroll matters: it keeps the magazine from emptying. First blessing: Energy Draining. Ascensions: Molten Meteor, Flare Calling, Energetic Spirit, Burning Bullet, Flame Forged, Flame Resonance, Furious Flame. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, Crit Damage Talisman, Weapon Sigil, Level Talisman, Critical Sigil. Cloud Scripts: Growth Cooldown, Slot Activation I, Weapon Boon, Spell Volley, Critical Refund."
+    "pri": "Guns: Demonlore main, Big Hippo off-hand. Exclusive inscription to look for on Demonlore: +15% total weapon damage per elemental effect triggered (up to 150%). The Advanced Depot scroll matters: it keeps the magazine from emptying. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, Crit Damage Talisman, Weapon Sigil, Level Talisman, Critical Sigil. Cloud Scripts: Primary Arcana, Double Echo I, Critical Refund.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Molten Meteor",
+     "Flare Calling",
+     "Energetic Spirit",
+     "Burning Bullet",
+     "Flame Forged",
+     "Flame Resonance",
+     "Furious Flame"
+    ],
+    "wpn": [
+     "Demonlore",
+     "Big Hippo (off-hand)"
+    ],
+    "bls": [
+     "Energy Draining (must)",
+     "Flame Dance",
+     "Overconsumption"
+    ]
    },
    "r9": "checked",
    "prev": [
@@ -5161,7 +5742,9 @@
    "gem": [
     "Magazine share"
    ],
-   "ev": "checked"
+   "ev": "checked",
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "li",
@@ -5268,16 +5851,32 @@
      "Copy Sigil"
     ],
     [
-     "Growth Cooldown",
-     "Slot Activation I",
-     "Spell Volley",
-     "Rapid Cooldown",
-     "Spell Enhance"
+     "Double Echo I",
+     "All Haste",
+     "Slot Cooldown I"
     ]
    ],
    "s9": {
     "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 8% less damage than predicted.",
-    "pri": "Guns: Scorching Rounds with the Exclusive inscription with +1 projectile, Bloody Drill off-hand. First blessing: Painkiller. Ascensions: Furious Flame, Flame Forged, Molten Meteor, Flare Calling. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, Meteor Sigil, Freeze Copy, All Haste, Copy Sigil. Cloud Scripts: Growth Cooldown, Slot Activation I, Spell Volley, Rapid Cooldown, Spell Enhance."
+    "pri": "Guns: Scorching Rounds main, Bloody Drill off-hand. Exclusive inscription to look for on Scorching Rounds: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, Meteor Sigil, Freeze Copy, All Haste, Copy Sigil. Cloud Scripts: Double Echo I, All Haste, Slot Cooldown I.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Furious Flame",
+     "Flame Forged",
+     "Molten Meteor",
+     "Flare Calling"
+    ],
+    "wpn": [
+     "Scorching Rounds",
+     "Bloody Drill (off-hand)"
+    ],
+    "bls": [
+     "Painkiller (must)",
+     "Flame Dance",
+     "Overconsumption",
+     "Field Proficiency"
+    ]
    },
    "r9": "checked",
    "prev": [
@@ -5286,7 +5885,9 @@
    "gem": [
     "One shot magazine"
    ],
-   "ev": "checked"
+   "ev": "checked",
+   "pub": 1,
+   "rk": 1.67
   },
   {
    "h": "li",
@@ -5386,16 +5987,36 @@
      "Spell Combo"
     ],
     [
-     "Growth Cooldown",
-     "Slot Activation I",
-     "Yin-Yang Spell",
+     "All Haste",
      "Secondary Arcana",
-     "Spell Enhance"
+     "High Velocity Combo"
     ]
    ],
    "s9": {
     "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 6% less damage than predicted.",
-    "pri": "Guns: Meltpaint with the Exclusive inscription that adds 50% Lucky Shot chance, Flowing Light off-hand. First blessing: Painkiller. Ascensions: Spiritual Meteor, Blazing Rain, Accurate Crush, Nourishing Fire, Flame Resonance, Flare Calling, Furious Flame, Energetic Spirit. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Corrosion Mastery, Spell Combo. Cloud Scripts: Growth Cooldown, Slot Activation I, Yin-Yang Spell, Secondary Arcana, Spell Enhance."
+    "pri": "Guns: Meltpaint main, Flowing Light off-hand. Exclusive inscription to look for on Meltpaint: +50% Lucky Shot chance and paint that reappears. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Corrosion Mastery, Spell Combo. Cloud Scripts: All Haste, Secondary Arcana, High Velocity Combo.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Spiritual Meteor",
+     "Blazing Rain",
+     "Accurate Crush",
+     "Nourishing Fire",
+     "Flame Resonance",
+     "Flare Calling",
+     "Furious Flame",
+     "Energetic Spirit"
+    ],
+    "wpn": [
+     "Meltpaint",
+     "Flowing Light (off-hand)"
+    ],
+    "bls": [
+     "Painkiller (must)",
+     "Cataclysm",
+     "Skill Freak",
+     "Endless Assault"
+    ]
    },
    "r9": "checked",
    "prev": [
@@ -5404,7 +6025,9 @@
    "gem": [
     "Element share"
    ],
-   "ev": "checked"
+   "ev": "checked",
+   "pub": 1,
+   "rk": 1.06
   },
   {
    "h": "li",
@@ -5512,16 +6135,39 @@
      "Lightning Sigil"
     ],
     [
-     "Growth Cooldown",
+     "All Haste",
+     "Double Echo I",
+     "Secondary Arcana",
      "Slot Activation I",
-     "Elemental Orb",
      "Primary Enhance",
-     "Primary Arcana"
+     "Critical Refund"
     ]
    ],
    "s9": {
     "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 3% less damage than predicted on average, with big swings between runs.",
-    "pri": "Guns: Porcupine with the Exclusive inscription that fires extra projectiles every 25 hits, Piercing Flame off-hand. First blessing: Painkiller. Ascensions: Conflagration, Energetic Spirit, Firefox Blessing, Molten Meteor, Fiery Heart, Furious Flame, Flame Resonance, Flame Forged. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Magic Enhance, All Haste, Spell Combo, Lightning Mastery, Lightning Sigil. Cloud Scripts: Growth Cooldown, Slot Activation I, Elemental Orb, Primary Enhance, Primary Arcana."
+    "pri": "Guns: Porcupine main, Piercing Flame off-hand. Exclusive inscription to look for on Porcupine: extra projectiles every 25 hits. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Magic Enhance, All Haste, Spell Combo, Lightning Mastery, Lightning Sigil. Cloud Scripts: All Haste, Double Echo I, Secondary Arcana, Slot Activation I, Primary Enhance, Critical Refund.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Conflagration",
+     "Energetic Spirit",
+     "Firefox Blessing",
+     "Molten Meteor",
+     "Fiery Heart",
+     "Furious Flame",
+     "Flame Resonance",
+     "Flame Forged"
+    ],
+    "wpn": [
+     "Porcupine",
+     "Piercing Flame (off-hand)"
+    ],
+    "bls": [
+     "Painkiller (must)",
+     "Raging Inferno",
+     "Flame Dance",
+     "Overconsumption"
+    ]
    },
    "r9": "checked",
    "prev": [
@@ -5530,7 +6176,9 @@
    "gem": [
     "CritX share"
    ],
-   "ev": "checked"
+   "ev": "checked",
+   "pub": 1,
+   "rk": 1.27
   },
   {
    "h": "zx",
@@ -5630,28 +6278,61 @@
    },
    "core": 1,
    "id": "zx-falling-star-curse-stack",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "Spirit-Burn Arcana",
+     "Spell Combo",
+     "All Haste",
+     "Copy Sigil",
+     "Freeze Copy"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
-     "Primary Arcana"
+     "All Haste",
+     "Double Echo I",
+     "High Velocity Combo",
+     "Slot Cooldown I",
+     "Elemental Orb",
+     "Primary Arcana",
+     "Primary Enhance"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Wolfbrush main, Fire Tower off-hand. Exclusive inscription to look for on Wolfbrush: +15% total weapon damage per elemental effect triggered (up to 150%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Spirit-Burn Arcana, Spell Combo, All Haste, Copy Sigil, Freeze Copy. Cloud Scripts: All Haste, Double Echo I, High Velocity Combo, Slot Cooldown I, Elemental Orb, Primary Arcana, Primary Enhance.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Flashing Star",
+     "Heaven Strike",
+     "Fate Thread",
+     "Endless Stardome",
+     "Lucky Day",
+     "Perfect Deck",
+     "Star Protection",
+     "Bet It All"
+    ],
+    "wpn": [
+     "Wolfbrush",
+     "Fire Tower (off-hand)"
+    ],
+    "bls": [
+     "Star Compass (must)",
+     "Overconsumption",
+     "Field Proficiency"
+    ],
+    "risk": "Much slower than One-Shot in our simulator."
    },
    "r9": "theory",
    "prev": [
     "broken"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Multi explosion"
+   ],
+   "pub": 1,
+   "rk": 2.62
   },
   {
    "h": "zx",
@@ -5745,28 +6426,61 @@
    },
    "core": 2,
    "id": "zx-twisted-fate-cards",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Spirit Enhance",
-     "Spirit Recovery",
-     "Spirit-Burn Arcana"
+     "Spirit Sigil",
+     "Lightning Sigil",
+     "Spirit-Burn Arcana",
+     "Spell Combo",
+     "Bullet Rain Sigil"
     ],
     [
-     "Spirit Reserve",
+     "All Haste",
      "Secondary Arcana",
-     "Boon Extension"
+     "Growth Cooldown",
+     "Rapid Cooldown",
+     "Slot Activation V",
+     "High Velocity Combo",
+     "Double Echo I"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Thunder Storm main, Aura of Venom off-hand. Exclusive inscription to look for on Thunder Storm: crits have an 80% chance to summon a fire ball. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Spirit Sigil, Lightning Sigil, Spirit-Burn Arcana, Spell Combo, Bullet Rain Sigil. Cloud Scripts: All Haste, Secondary Arcana, Growth Cooldown, Rapid Cooldown, Slot Activation V, High Velocity Combo, Double Echo I.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Card Storm",
+     "Perfect Deck",
+     "Under Control",
+     "Lucky Day",
+     "Mirror Hand",
+     "Bet It All",
+     "Card Printer",
+     "Persistence"
+    ],
+    "wpn": [
+     "Thunder Storm",
+     "Aura of Venom (off-hand)"
+    ],
+    "bls": [
+     "Explosive Hand (must)",
+     "Skill Freak",
+     "Armed Caster"
+    ],
+    "risk": "Much slower than One-Shot in our simulator. All Haste nearly doubles its speed."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 2.77
   },
   {
    "h": "zx",
@@ -5863,22 +6577,51 @@
    },
    "core": 1,
    "id": "zx-one-shot-last-star",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Spell Combo",
+     "Freeze Copy",
+     "Copy Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Haste Engine I",
+     "Double Echo I",
+     "Slot Cooldown I",
+     "High Velocity Combo",
+     "All Haste",
+     "Slot Activation I",
+     "Slot Activation V"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Argus main, Bone Dragon off-hand. Exclusive inscription to look for on Argus: a spirit that hits enemies in a line. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Spell Combo, Freeze Copy, Copy Sigil. Cloud Scripts: Haste Engine I, Double Echo I, Slot Cooldown I, High Velocity Combo, All Haste, Slot Activation I, Slot Activation V.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Last Star",
+     "Bet It All",
+     "Fate Thread",
+     "Lucky Day",
+     "Persistence",
+     "Card Storm",
+     "Astrological Magazine",
+     "Arcane Shot"
+    ],
+    "wpn": [
+     "Argus",
+     "Bone Dragon (off-hand)"
+    ],
+    "bls": [
+     "Midas Talisman (must)",
+     "Functional Deck",
+     "Variable Scrolls",
+     "Field Proficiency"
+    ],
+    "risk": "About half its damage comes from Argus's spirit inscription, which our simulator may overrate by about 30%. You need that exact inscription."
    },
    "r9": "theory",
    "prev": [
@@ -5887,7 +6630,9 @@
    "gem": [
     "One shot magazine"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "zx",
@@ -6104,31 +6849,61 @@
    },
    "core": 1,
    "id": "nona-pistol-crit",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
+     "Lightning Sigil",
+     "Spell Combo"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Double Echo I",
+     "Haste Engine I",
+     "Slot Cooldown I",
+     "Slot Activation I",
+     "All Haste",
+     "High Velocity Combo",
+     "Spell Volley"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Viper Sight main, Bloody Drill off-hand. Exclusive inscription to look for on Viper Sight: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Lightning Sigil, Spell Combo. Cloud Scripts: Double Echo I, Haste Engine I, Slot Cooldown I, Slot Activation I, All Haste, High Velocity Combo, Spell Volley.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Eagle Eye",
+     "Energy Overload",
+     "Lucky Break",
+     "Charged Magazine",
+     "Battle Pace",
+     "Mastery",
+     "Charging Crush",
+     "Nimble Finger"
+    ],
+    "wpn": [
+     "Viper Sight",
+     "Bloody Drill (off-hand)"
+    ],
+    "bls": [
+     "Same Boat (must)",
+     "Counterviolence",
+     "Skilled Trick"
+    ],
+    "risk": "Most of its damage comes from the Bullet Rain Sigil, so it slows down a lot without haste or cooldown scripts."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
-    "CritX share"
+    "One shot magazine"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.12
   },
   {
    "h": "nona",
@@ -6218,28 +6993,58 @@
    },
    "core": 1,
    "id": "nona-hardwood-missile",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Spirit Enhance",
-     "Spirit Recovery",
-     "Fire Mastery"
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Spirit-Burn Arcana",
+     "Copy Sigil",
+     "Spell Combo"
     ],
     [
-     "Spirit Reserve",
-     "Secondary Arcana",
-     "Elemental Orb"
+     "All Haste",
+     "High Velocity Combo",
+     "Primary Arcana",
+     "Magazine Arcana",
+     "Rapid Cooldown"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Fire Mastery. Cloud Scripts: Spirit Reserve, Secondary Arcana, Elemental Orb."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Red Prime main, Storm Chaser off-hand. Exclusive inscription to look for on Red Prime: +65% weapon damage against enemies under an elemental effect. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Copy Sigil, Spell Combo. Cloud Scripts: All Haste, High Velocity Combo, Primary Arcana, Magazine Arcana, Rapid Cooldown.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Heat Core",
+     "Energy Overload",
+     "Shoulder Cannon Upgrade",
+     "Mastery",
+     "Charging Crush",
+     "Missile Storm",
+     "Adaptive Armor"
+    ],
+    "wpn": [
+     "Red Prime",
+     "Storm Chaser (off-hand)"
+    ],
+    "bls": [
+     "Fire Coverage (must)",
+     "Skill Freak",
+     "Endless Assault"
+    ],
+    "risk": "Three quarters of the damage is missiles, and only All Haste speeds it up much."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Magazine share"
+   ],
+   "pub": 1,
+   "rk": 1.35
   },
   {
    "h": "nona",
@@ -6340,28 +7145,62 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "nona-strike-mode",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "Spirit-Burn Arcana",
+     "Lightning Mastery",
+     "Skill Sigil",
+     "All Haste",
+     "Lightning Sigil"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
-     "Primary Arcana"
+     "All Haste",
+     "Yin-Yang Haste",
+     "Primary Arcana",
+     "Slot Activation V",
+     "Slot Cooldown I",
+     "Double Echo I",
+     "Weapon Boon"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Porcupine main, Piercing Flame off-hand. Exclusive inscription to look for on Porcupine: +15% total weapon damage per elemental effect triggered (up to 150%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Spirit-Burn Arcana, Lightning Mastery, Skill Sigil, All Haste, Lightning Sigil. Cloud Scripts: All Haste, Yin-Yang Haste, Primary Arcana, Slot Activation V, Slot Cooldown I, Double Echo I, Weapon Boon.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Mastery",
+     "Energy Overload",
+     "Kinetic Enhancement",
+     "Wood Armor",
+     "Charging Crush",
+     "Elemental Share",
+     "Adaptive Armor",
+     "Specialized Shield"
+    ],
+    "wpn": [
+     "Porcupine",
+     "Piercing Flame (off-hand)"
+    ],
+    "bls": [
+     "Mecha Crash (must)",
+     "Overconsumption",
+     "Same Boat",
+     "Field Proficiency"
+    ],
+    "risk": "Most of its damage comes from elemental reactions like Miasma and Explosion, so enemies that resist elements take much longer."
    },
    "r9": "theory",
    "prev": [
     "ok"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "nona",
@@ -6463,28 +7302,62 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "nona-mecha-drop",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "Spirit-Burn Arcana",
+     "Lightning Sigil",
+     "Spell Combo",
+     "Corrosion Mastery",
+     "Bullet Rain Sigil"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
-     "Primary Arcana"
+     "All Haste",
+     "Primary Arcana",
+     "Slot Activation I",
+     "Double Echo I",
+     "Secondary Arcana",
+     "High Velocity Combo",
+     "Growth Cooldown"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Viper Sight main, Piercing Flame off-hand. Exclusive inscription to look for on Viper Sight: crits have an 80% chance to summon a corrosion ball. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Spirit-Burn Arcana, Lightning Sigil, Spell Combo, Corrosion Mastery, Bullet Rain Sigil. Cloud Scripts: All Haste, Primary Arcana, Slot Activation I, Double Echo I, Secondary Arcana, High Velocity Combo, Growth Cooldown.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Mastery",
+     "Kinetic Enhancement",
+     "Elemental Share",
+     "Charging Crush",
+     "Missile Storm",
+     "Nimble Finger",
+     "Adaptive Armor",
+     "Energy Overload"
+    ],
+    "wpn": [
+     "Viper Sight",
+     "Piercing Flame (off-hand)"
+    ],
+    "bls": [
+     "Painkiller (must)",
+     "Mecha Crash",
+     "Overconsumption",
+     "Field Proficiency"
+    ],
+    "risk": "Most of its damage comes from elemental reactions like Miasma and Explosion, so enemies that resist elements take much longer."
    },
    "r9": "theory",
    "prev": [
     "ok"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "CritX share"
+   ],
+   "pub": 1,
+   "rk": 1.37
   },
   {
    "h": "lyn",
@@ -6694,28 +7567,57 @@
    },
    "core": 3,
    "id": "lyn-frost-burial-reset",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Copy Sigil",
+     "Fire Mastery",
+     "Spell Combo"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
+     "Spell Volley",
+     "Secondary Arcana",
      "Primary Arcana"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Porcupine main, Illusion off-hand. Exclusive inscription to look for on Porcupine: +65% weapon damage against enemies under an elemental effect. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Copy Sigil, Fire Mastery, Spell Combo. Cloud Scripts: Spell Volley, Secondary Arcana, Primary Arcana.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Frostbite Edge",
+     "Winter is Coming",
+     "Bitter Windrush",
+     "Sudden Frost",
+     "Chill Accumulation",
+     "Blizzard Gale",
+     "Frosty Gaze"
+    ],
+    "wpn": [
+     "Porcupine",
+     "Illusion (off-hand)"
+    ],
+    "bls": [
+     "Crippling Torment (must)",
+     "Ultimate Execution",
+     "Shiver in Bone",
+     "Full of Flaws"
+    ],
+    "risk": "You have to hit Weak Spots; our score assumes 70% of shots do."
    },
    "r9": "theory",
    "prev": [
     "broken"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Spores"
+   ],
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "lyn",
@@ -6936,22 +7838,49 @@
    },
    "core": 1,
    "id": "lyn-weapon-weak-spot",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
+     "Spell Combo",
+     "Lightning Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Double Echo I",
+     "Slot Cooldown I",
+     "Critical Refund",
+     "Haste Engine I",
+     "All Haste",
+     "High Velocity Combo"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Tracker main, Piercing Flame off-hand. Exclusive inscription to look for on Tracker: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Double Echo I, Slot Cooldown I, Critical Refund, Haste Engine I, All Haste, High Velocity Combo.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Frosty Gaze",
+     "Chill Accumulation",
+     "Frost Energize",
+     "Bitter Windrush",
+     "Frostbite Edge",
+     "Sudden Frost",
+     "Blizzard Gale",
+     "Ice Crush"
+    ],
+    "wpn": [
+     "Tracker",
+     "Piercing Flame (off-hand)"
+    ],
+    "bls": [
+     "Crippling Torment (must)",
+     "Full of Flaws",
+     "Overconsumption"
+    ],
+    "risk": "Over half its damage comes from the Bullet Rain Sigil."
    },
    "r9": "theory",
    "prev": [
@@ -6960,7 +7889,9 @@
    "gem": [
     "CritX share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.89
   },
   {
    "h": "lyn",
@@ -7172,28 +8103,62 @@
    },
    "core": 2,
    "id": "momo-ink-domain-speed",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Spirit-Burn Arcana",
+     "Copy Sigil",
+     "Spell Combo"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
-     "Primary Arcana"
+     "Secondary Arcana",
+     "All Haste",
+     "Spell Enhance",
+     "Spell Volley",
+     "Slot Activation I",
+     "Double Echo I",
+     "Slot Cooldown I"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Starfly main, Poisonous Ghost off-hand. Exclusive inscription to look for on Starfly: faster fire rate during the weapon skill. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Copy Sigil, Spell Combo. Cloud Scripts: Secondary Arcana, All Haste, Spell Enhance, Spell Volley, Slot Activation I, Double Echo I, Slot Cooldown I.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Surge Ink",
+     "Domain Expansion",
+     "Colorful Black",
+     "Quick Sketch",
+     "Rhythmic Breathing",
+     "Residual Traces",
+     "Ink and Blank, Yin and Yang",
+     "Sharp Penmanship",
+     "Hold Brush"
+    ],
+    "wpn": [
+     "Starfly",
+     "Poisonous Ghost (off-hand)"
+    ],
+    "bls": [
+     "Soul Sublimation (must)",
+     "Overflowing Ink",
+     "Overconsumption"
+    ],
+    "risk": "Needs script luck: without good scripts it is several times slower."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 2.02
   },
   {
    "h": "momo",
@@ -7406,28 +8371,61 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "momo-ink-splash",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "Lightning Sigil",
+     "Bullet Rain Sigil",
+     "Spirit-Burn Arcana",
+     "Spell Combo",
+     "Meteor Sigil"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
-     "Primary Arcana"
+     "All Haste",
+     "Secondary Arcana",
+     "Slot Cooldown I",
+     "Primary Arcana",
+     "High Velocity Combo",
+     "Slot Activation I",
+     "Double Echo I"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Starfly main, Poisonous Ghost off-hand. Exclusive inscription to look for on Starfly: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Lightning Sigil, Bullet Rain Sigil, Spirit-Burn Arcana, Spell Combo, Meteor Sigil. Cloud Scripts: All Haste, Secondary Arcana, Slot Cooldown I, Primary Arcana, High Velocity Combo, Slot Activation I, Double Echo I.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Surge Ink",
+     "Rhythmic Breathing",
+     "Residual Traces",
+     "Domain Expansion",
+     "Continuous Design",
+     "Ink and Blank, Yin and Yang",
+     "Sharp Penmanship",
+     "Ink Flow"
+    ],
+    "wpn": [
+     "Starfly",
+     "Poisonous Ghost (off-hand)"
+    ],
+    "bls": [
+     "Rebirth from Brush (must)",
+     "Overconsumption",
+     "Field Proficiency"
+    ],
+    "risk": "Needs script luck: without good scripts it is several times slower."
    },
    "r9": "theory",
    "prev": [
     "ok"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "momo",
@@ -7517,28 +8515,58 @@
    },
    "core": 1,
    "id": "momo-drawing-come-true",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Spirit Enhance",
-     "Spirit Recovery",
-     "Spirit-Burn Arcana"
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Spirit-Burn Arcana",
+     "Copy Sigil",
+     "Spell Combo"
     ],
     [
-     "Spirit Reserve",
      "Secondary Arcana",
-     "Boon Extension"
+     "All Haste",
+     "Double Echo I",
+     "Spell Enhance"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Red Prime main, Poisonous Ghost off-hand. Exclusive inscription to look for on Red Prime: +2m explosion range and cannon ammo refunds. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Copy Sigil, Spell Combo. Cloud Scripts: Secondary Arcana, All Haste, Double Echo I, Spell Enhance.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Sharp Penmanship",
+     "Ink Flow",
+     "Ink Curtain",
+     "Hold Brush",
+     "Ink Regeneration",
+     "Quick Sketch",
+     "Ink and Blank, Yin and Yang",
+     "Domain Expansion"
+    ],
+    "wpn": [
+     "Red Prime",
+     "Poisonous Ghost (off-hand)"
+    ],
+    "bls": [
+     "Overflowing Ink (must)",
+     "Skill Freak",
+     "Endless Assault"
+    ],
+    "risk": "Needs script luck: without good scripts it is several times slower."
    },
    "r9": "theory",
    "prev": [
     "ok"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 1.06
   },
   {
    "h": "cj",
@@ -7635,29 +8663,58 @@
    "core": 0,
    "ascnote": "Picked from the Cang Jue ascensions we could read in the game (Vigour Burn, Vigour Stride, Profound Shadow, Celestial Embodiment, Eternal Cloud, Spirit Flow, Versatile Fighter); not a confirmed order.",
    "id": "cj-vigour-immolation-gunner",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
+     "Spell Combo",
+     "Lightning Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Haste Engine I",
+     "Slot Cooldown I",
+     "Double Echo I",
+     "Slot Activation I",
+     "All Haste",
+     "High Velocity Combo",
+     "Spell Volley"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Red Prime main, Strike Wing off-hand. Exclusive inscription to look for on Red Prime: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Haste Engine I, Slot Cooldown I, Double Echo I, Slot Activation I, All Haste, High Velocity Combo, Spell Volley.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Vigour Burn",
+     "Vigour Stride",
+     "Shattering Seal",
+     "Shadow Immolation",
+     "Cloud Pulse",
+     "Shattering Strike",
+     "Profound Shadow",
+     "Spirit Flow"
+    ],
+    "wpn": [
+     "Red Prime",
+     "Strike Wing (off-hand)"
+    ],
+    "bls": [
+     "Vigour Immolation (must)",
+     "Vigour Surge",
+     "Overconsumption"
+    ],
+    "risk": "Most of its damage comes from the Bullet Rain Sigil, so it slows down a lot without haste or cooldown scripts."
    },
    "r9": "theory",
    "gem": [
-    "One shot magazine",
     "CritX share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.9
   },
   {
    "h": "cj",
@@ -7875,28 +8932,58 @@
    "mode": "Endless",
    "mnote": "Corrosive Wither stacks permanently, so it keeps growing in a long run.",
    "id": "yoyo-corrosion-staff",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Magic Enhance",
+     "Meteor Sigil",
+     "Spell Refresh",
+     "Spirit-Burn Arcana",
      "Mana Haste",
-     "Corrosion Mastery"
+     "Magic Enhance"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
-     "Elemental Orb"
+     "All Haste",
+     "Secondary Arcana",
+     "Primary Arcana",
+     "Double Echo I",
+     "Slot Activation V",
+     "Magazine Arcana",
+     "Growth Cooldown"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Corrosion Mastery. Cloud Scripts: Primary Haste, Primary Enhance, Elemental Orb."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Phoenix Roar main, Lightning Ksana off-hand. Exclusive inscription to look for on Phoenix Roar: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Spell Refresh, Spirit-Burn Arcana, Mana Haste, Magic Enhance. Cloud Scripts: All Haste, Secondary Arcana, Primary Arcana, Double Echo I, Slot Activation V, Magazine Arcana, Growth Cooldown.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "New Dawn",
+     "Energy Recall",
+     "Deep Corrosion",
+     "Thornfield",
+     "Forest Domain",
+     "Vernal Emergence",
+     "Vitality Surge",
+     "Parasite Mastery"
+    ],
+    "wpn": [
+     "Phoenix Roar",
+     "Lightning Ksana (off-hand)"
+    ],
+    "bls": [
+     "Painkiller (must)",
+     "Corrosive Wither",
+     "Spiritual Domain"
+    ],
+    "risk": "Most of its damage comes from elemental reactions like Miasma and Explosion, so enemies that resist elements take much longer."
    },
    "r9": "theory",
    "gem": [
     "Element share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.45
   },
   {
    "h": "yoyo",
@@ -7995,25 +9082,58 @@
    "mode": "Endless",
    "mnote": "Needs 250 summons before Forest Spirits fuse; slow start.",
    "id": "yoyo-forest-spirit-swarm",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Spirit-Burn Arcana",
      "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "Spell Combo"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
-     "Primary Arcana"
+     "Primary Arcana",
+     "Magazine Arcana",
+     "All Haste",
+     "Secondary Arcana",
+     "Spell Volley",
+     "Slot Cooldown I",
+     "Rapid Cooldown"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Wolfbrush main, Flowing Light off-hand. Exclusive inscription to look for on Wolfbrush: +5% Lucky Shot chance per 10% Weapon Skill resource used. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Magic Enhance, Spell Combo. Cloud Scripts: Primary Arcana, Magazine Arcana, All Haste, Secondary Arcana, Spell Volley, Slot Cooldown I, Rapid Cooldown.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Vernal Emergence",
+     "Allies Summon",
+     "Vitality Surge",
+     "Spirit Enhancement",
+     "Parasite Mastery",
+     "Forest Domain",
+     "Thornfield"
+    ],
+    "wpn": [
+     "Wolfbrush",
+     "Flowing Light (off-hand)"
+    ],
+    "bls": [
+     "Midas Talisman (must)",
+     "Forest Infusion",
+     "Leaf Essence",
+     "Field Proficiency"
+    ],
+    "risk": "Takes 250 summons to get its big spirits, so it starts slowly."
    },
    "r9": "theory",
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "xz",
@@ -8445,16 +9565,40 @@
      "Copy Sigil"
     ],
     [
-     "Growth Cooldown",
-     "Slot Activation I",
-     "Spell Volley",
-     "Yin-Yang Spell",
-     "Rapid Cooldown"
+     "Double Echo I",
+     "Slot Cooldown I",
+     "All Haste",
+     "Haste Engine I",
+     "High Velocity Combo",
+     "Primary Arcana",
+     "Slot Activation I"
     ]
    ],
    "s9": {
     "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 11% more damage than predicted.",
-    "pri": "Guns: Drift Shard with the Exclusive inscription with +1 projectile, Strike Wing off-hand. First blessing: Midas Talisman. Ascensions: Magical Supply, Storm Blast, Thunder Turbo, Bolt From the Blue, Shadow Knight, Voltage Surge, Fulminous Zap, Eye of the Storm. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Sigil Combo, Meteor Sigil, Copy Sigil. Cloud Scripts: Growth Cooldown, Slot Activation I, Spell Volley, Yin-Yang Spell, Rapid Cooldown."
+    "pri": "Guns: Drift Shard main, Strike Wing off-hand. Exclusive inscription to look for on Drift Shard: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Sigil Combo, Meteor Sigil, Copy Sigil. Cloud Scripts: Double Echo I, Slot Cooldown I, All Haste, Haste Engine I, High Velocity Combo, Primary Arcana, Slot Activation I.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Magical Supply",
+     "Storm Blast",
+     "Thunder Turbo",
+     "Bolt from the blue",
+     "Shadow Knight",
+     "Voltage Surge",
+     "Fulminous Zap",
+     "Eye of the storm"
+    ],
+    "wpn": [
+     "Drift Shard",
+     "Strike Wing (off-hand)"
+    ],
+    "bls": [
+     "Midas Talisman (must)",
+     "Lightning Messenger",
+     "Gradual Improvement",
+     "Thunder & Glory"
+    ]
    },
    "r9": "checked",
    "prev": [
@@ -8463,7 +9607,9 @@
    "gem": [
     "CritX share"
    ],
-   "ev": "checked"
+   "ev": "checked",
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "cp",
@@ -8774,28 +9920,61 @@
    "ascnote": "Picked from the Cang Jue ascensions we could read in the game (Vigour Burn, Vigour Stride, Profound Shadow, Celestial Embodiment, Eternal Cloud, Spirit Flow, Versatile Fighter); not a confirmed order.",
    "claim": "strong",
    "id": "cj-rage-morph-punch",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "Lightning Sigil",
+     "Bullet Rain Sigil",
+     "Spell Combo",
+     "Spell Surge",
+     "Meteor Sigil"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
-     "Primary Arcana"
+     "All Haste",
+     "Secondary Arcana",
+     "Primary Arcana",
+     "High Velocity Combo",
+     "Spell Volley",
+     "Growth Cooldown",
+     "Rapid Cooldown"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Thunder Storm main, Firefly off-hand. Exclusive inscription to look for on Thunder Storm: crits have an 80% chance to summon a fire ball. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Lightning Sigil, Bullet Rain Sigil, Spell Combo, Spell Surge, Meteor Sigil. Cloud Scripts: All Haste, Secondary Arcana, Primary Arcana, High Velocity Combo, Spell Volley, Growth Cooldown, Rapid Cooldown.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Vigour Burn",
+     "Vigour Stride",
+     "Eternal Cloud",
+     "Celestial Embodiment",
+     "Shattering Strike",
+     "Versatile Fighter",
+     "Final Verdict"
+    ],
+    "wpn": [
+     "Thunder Storm",
+     "Firefly (off-hand)"
+    ],
+    "bls": [
+     "Painkiller (must)",
+     "Unrivaled Swiftness",
+     "Vigour Surge",
+     "Overconsumption"
+    ],
+    "risk": "Most of its damage comes from elemental reactions like Miasma and Explosion, so enemies that resist elements take much longer."
    },
    "r9": "theory",
    "prev": [
     "strong"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Magazine share"
+   ],
+   "pub": 1,
+   "rk": 2.15
   },
   {
    "h": "cj",
@@ -8897,32 +10076,60 @@
    "mode": "R10",
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "cj-shadowbind-shotgun",
-   "chk": "Season 8, Dec 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
+     "Meteor Sigil",
+     "Spell Combo"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Haste Engine I",
+     "Slot Cooldown I",
+     "Double Echo I",
+     "All Haste",
+     "Slot Activation I",
+     "High Velocity Combo",
+     "Spell Volley"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Wheel Saw main, Bloody Drill off-hand. Exclusive inscription to look for on Wheel Saw: +65% weapon damage against enemies under an elemental effect. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Meteor Sigil, Spell Combo. Cloud Scripts: Haste Engine I, Slot Cooldown I, Double Echo I, All Haste, Slot Activation I, High Velocity Combo, Spell Volley.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Profound Shadow",
+     "Spirit Flow",
+     "Versatile Fighter",
+     "Shattering Seal",
+     "Shadow Immolation",
+     "Cloud Pulse",
+     "Shattering Strike"
+    ],
+    "wpn": [
+     "Wheel Saw",
+     "Bloody Drill (off-hand)"
+    ],
+    "bls": [
+     "Vigour Immolation (must)",
+     "Vigour Surge",
+     "Overconsumption"
+    ],
+    "risk": "Most of its damage comes from the Bullet Rain Sigil, so it slows down a lot without haste or cooldown scripts."
    },
    "r9": "theory",
    "prev": [
     "ok"
    ],
    "gem": [
-    "Spores",
-    "CritX share"
+    "One shot magazine"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "tao",
@@ -9894,25 +11101,54 @@
    "core": 1,
    "only": 9,
    "id": "lyn-lethal-line",
-   "chk": "Wiki build, added Dec 10 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Spell Combo",
+     "Meteor Sigil",
+     "Spell Surge"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
-     "Primary Arcana"
+     "High Velocity Combo",
+     "Double Echo I",
+     "Slot Activation I"
     ]
    ],
    "s9": {
-    "why": "Wiki build, untested in Season 9.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Porcupine main, Strike Wing off-hand. Exclusive inscription to look for on Porcupine: +15% total weapon damage per elemental effect triggered (up to 150%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Spell Combo, Meteor Sigil, Spell Surge. Cloud Scripts: High Velocity Combo, Double Echo I, Slot Activation I.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Winter is Coming",
+     "Bitter Windrush",
+     "Sudden Frost",
+     "Frosty Gaze",
+     "Frostbite Edge",
+     "Chill Accumulation",
+     "Lethal Chill",
+     "Blizzard Gale"
+    ],
+    "wpn": [
+     "Porcupine",
+     "Strike Wing (off-hand)"
+    ],
+    "bls": [
+     "Crippling Torment (must)",
+     "Overconsumption",
+     "Shiver in Bone"
+    ],
+    "risk": "You have to hit Weak Spots; our score assumes 70% of shots do."
    },
    "r9": "theory",
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "CritX share"
+   ],
+   "pub": 1,
+   "rk": 1.02
   },
   {
    "h": "nona",
@@ -10072,7 +11308,7 @@
   },
   {
    "h": "xz",
-   "n": "Red Prime Soul Strike",
+   "n": "Bloody Drill Soul Strike",
    "m": "Weapon",
    "r": "draft",
    "asc": [
@@ -10095,33 +11331,64 @@
     "Overconsumption",
     "Counterviolence"
    ],
-   "t": "Red Prime's Floating Cannon fires extra projectiles after crits. At full charge it merges into Artillery Form: shots use reserve ammo, deal AoE damage and always crit. Soul Strike copies the held weapon's base damage.",
+   "t": "Soul Strike copies the held weapon's base damage, and Bloody Drill stacks bleed on top. It beat Red Prime in the same build.",
    "core": 2,
    "s9": {
-    "why": "Official: Artillery Form always crits and deals AoE damage.",
-    "pri": "Check whether Soul Strike copies Artillery Form hits. The CritX inscription stacks +1.0x per crit (up to +3.0x). Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Bloody Drill main, Strike Wing off-hand. Exclusive inscription to look for on Bloody Drill: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Slot Cooldown I, Haste Engine I, Double Echo I, Slot Activation I, All Haste, High Velocity Combo, Growth Cooldown.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Raging Waves",
+     "Critical Cudgel",
+     "Smash into Dust",
+     "Converged Flows",
+     "Ancient Etching",
+     "Shifting Stars",
+     "Total Eradication",
+     "Concentrated Essence"
+    ],
+    "wpn": [
+     "Bloody Drill",
+     "Strike Wing (off-hand)"
+    ],
+    "bls": [
+     "Primordial Unity (must)",
+     "Dimensional Strike",
+     "Overconsumption",
+     "Counterviolence"
+    ],
+    "risk": "Over 70% of its damage is Bloody Drill's bleed, which has not been checked in game."
    },
    "only": 9,
    "id": "xz-red-prime-soul-strike",
-   "chk": "Season 9 launch notes, Dec 8 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
+     "Spell Combo",
+     "Lightning Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Slot Cooldown I",
+     "Haste Engine I",
+     "Double Echo I",
+     "Slot Activation I",
+     "All Haste",
+     "High Velocity Combo",
+     "Growth Cooldown"
     ]
    ],
    "r9": "theory",
    "gem": [
-    "CritX share",
-    "Weapon Skill share"
+    "CritX share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "n0": "Red Prime Soul Strike",
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "ab",
@@ -10175,7 +11442,8 @@
     "Magazine share",
     "Weapon Skill share"
    ],
-   "ev": "checked"
+   "ev": "checked",
+   "cut": "Season 9"
   },
   {
    "h": "li",
@@ -11885,25 +13153,58 @@
    "core": 1,
    "only": 9,
    "id": "yoyo-leaf-essence-parasite",
-   "chk": "Theorized from the blessing text, Dec 10 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Spirit Enhance",
-     "Spirit Recovery",
-     "Spirit-Burn Arcana"
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Spirit-Burn Arcana",
+     "Corrosion Mastery",
+     "Spell Combo"
     ],
     [
-     "Spirit Reserve",
+     "Primary Arcana",
+     "All Haste",
+     "Magazine Arcana",
      "Secondary Arcana",
-     "Boon Extension"
+     "Slot Cooldown I",
+     "Growth Cooldown",
+     "Rapid Cooldown"
     ]
    ],
    "s9": {
-    "why": "Theorized build, untested.",
-    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Phoenix Roar main, Flowing Light off-hand. Exclusive inscription to look for on Phoenix Roar: +25% mark damage per detonation (up to 300%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Corrosion Mastery, Spell Combo. Cloud Scripts: Primary Arcana, All Haste, Magazine Arcana, Secondary Arcana, Slot Cooldown I, Growth Cooldown, Rapid Cooldown.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Parasite Mastery",
+     "Spore Spread",
+     "Spirit Enhancement",
+     "Deep Corrosion",
+     "Thornfield",
+     "Vernal Emergence",
+     "Lush Foliage",
+     "Forest Domain"
+    ],
+    "wpn": [
+     "Phoenix Roar",
+     "Flowing Light (off-hand)"
+    ],
+    "bls": [
+     "Leaf Essence (must)",
+     "Skill Freak",
+     "Endless Assault"
+    ],
+    "risk": "Most of its damage comes from elemental reactions like Miasma and Explosion, so enemies that resist elements take much longer."
    },
    "r9": "theory",
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 1.6
   },
   {
    "h": "yoyo",
@@ -11989,30 +13290,57 @@
    "core": 3,
    "ascnote": "From the 12/8 game text. Our pick order, untested.",
    "s9": {
-    "why": "Lang Yao is built around charged weapons, and Presto Rain multiplies shots per charge. Fire Chord Strike on purpose: Discord players found it builds Chord even when it misses, and Unending Melody gives more casts.",
-    "pri": "Take the Bass talent (charged shots that spend Chord inflict Vulnerable). Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Firefly main, Piercing Flame off-hand. Exclusive inscription to look for on Firefly: +15% total weapon damage per elemental effect triggered (up to 150%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Surge, Lightning Sigil. Cloud Scripts: Slot Activation I, Double Echo I, Primary Arcana, All Haste.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Chord Volley",
+     "Chord Rush",
+     "Symphonic Cadenza",
+     "Layered Chord",
+     "Gale Fingers",
+     "Endless Chapter",
+     "String Surge",
+     "Rhythm Tide"
+    ],
+    "wpn": [
+     "Firefly",
+     "Piercing Flame (off-hand)"
+    ],
+    "bls": [
+     "Painkiller (must)",
+     "Presto Rain",
+     "Sustained Presto",
+     "Field Proficiency"
+    ],
+    "risk": "Most of its damage comes from elemental reactions like Miasma and Explosion, so enemies that resist elements take much longer."
    },
    "only": 9,
-   "chk": "Season 9 launch notes, Dec 8 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
+     "Spell Surge",
+     "Lightning Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Slot Activation I",
+     "Double Echo I",
+     "Primary Arcana",
+     "All Haste"
     ]
    ],
    "r9": "theory",
    "id": "ly-presto-charged-shots",
    "gem": [
-    "CritX share",
-    "Weapon Skill share"
+    "Element share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "ly",
@@ -12096,26 +13424,60 @@
    "core": 2,
    "ascnote": "From the 12/8 game text. Our pick order, untested.",
    "s9": {
-    "why": "Chain explosions scale with enemy density.",
-    "pri": "Take Endless Echo (each new bubble explodes). Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Red Prime main, Piercing Flame off-hand. Exclusive inscription to look for on Red Prime: double projectiles on the next shot after hitting 2 targets. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Spirit-Burn Arcana, Spell Combo, All Haste, Copy Sigil, Bullet Rain Sigil. Cloud Scripts: All Haste, Primary Arcana, Slot Activation I, Slot Cooldown I, Double Echo I, Secondary Arcana, Magazine Arcana.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "String Surge",
+     "Hidden Note",
+     "Dynamic Rhythm",
+     "Rhythm Tide",
+     "Echo Surge",
+     "Gale Fingers",
+     "Layered Chord",
+     "Crescendo",
+     "Chord Volley"
+    ],
+    "wpn": [
+     "Red Prime",
+     "Piercing Flame (off-hand)"
+    ],
+    "bls": [
+     "Lingering Echo (must)",
+     "Sustained Presto",
+     "Skill Freak"
+    ],
+    "risk": "Nearly all the damage is bubbles, so enemies must stay near them."
    },
    "only": 9,
-   "chk": "Season 9 launch notes, Dec 8 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "Spirit-Burn Arcana",
+     "Spell Combo",
+     "All Haste",
+     "Copy Sigil",
+     "Bullet Rain Sigil"
     ],
     [
-     "Primary Haste",
-     "Primary Enhance",
-     "Primary Arcana"
+     "All Haste",
+     "Primary Arcana",
+     "Slot Activation I",
+     "Slot Cooldown I",
+     "Double Echo I",
+     "Secondary Arcana",
+     "Magazine Arcana"
     ]
    ],
    "r9": "theory",
    "id": "ly-note-bubble-chain",
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 2.9
   },
   {
    "h": "loong",
@@ -12166,7 +13528,9 @@
    ],
    "r9": "broken",
    "id": "loong-moonburst-flight",
-   "ev": "played"
+   "ev": "played",
+   "pub": 1,
+   "rk": 3.93
   },
   {
    "h": "loong",
@@ -12218,7 +13582,9 @@
    ],
    "r9": "broken",
    "id": "loong-star-pivot-toss",
-   "ev": "played"
+   "ev": "played",
+   "pub": 1,
+   "rk": 1.0
   },
   {
    "h": "loong",
@@ -12255,30 +13621,61 @@
    "core": 2,
    "ascnote": "From the 12/8 game text. Our pick order, untested.",
    "s9": {
-    "why": "Her talents are written for launchers. Discord: a launcher with her launcher talent is \"stupid fun\", and Red Prime \"seems really good\" on her (its +2m explosion inscription stacks with Moonlit Arms).",
-    "pri": "Sigil Arts: Bullet Rain Sigil, Meteor Sigil, Spell Surge. Cloud Scripts: Spell Volley, Yin-Yang Spell, Spell Enhance."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Shrieker main, Strike Wing off-hand. Exclusive inscription to look for on Shrieker: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Copy Sigil. Cloud Scripts: Slot Cooldown I, High Velocity Combo, Haste Engine I, Slot Activation I, Double Echo I, Slot Activation V, All Haste.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Moonflare",
+     "Boundless Radiance",
+     "Refined Radiance",
+     "Cloud Catcher",
+     "Star Confluence",
+     "Moonwind Cycle",
+     "Darkmoon Munitions",
+     "Phantom Moon Gleam"
+    ],
+    "wpn": [
+     "Shrieker",
+     "Strike Wing (off-hand)"
+    ],
+    "bls": [
+     "Midas Talisman (must)",
+     "Clear Shadow Radiance",
+     "Field Proficiency",
+     "Overconsumption"
+    ],
+    "risk": "Most of its damage comes from the Bullet Rain Sigil, so it slows down a lot without haste or cooldown scripts."
    },
    "only": 9,
-   "chk": "Season 9 launch notes and Discord, Dec 8 2026",
+   "chk": "Simulated Dec 24 2026",
    "src": "Discord",
    "sig": [
     [
      "Bullet Rain Sigil",
-     "Meteor Sigil",
-     "Spell Surge"
+     "All Haste",
+     "Freeze Copy",
+     "Spell Combo",
+     "Copy Sigil"
     ],
     [
-     "Spell Volley",
-     "Yin-Yang Spell",
-     "Spell Enhance"
+     "Slot Cooldown I",
+     "High Velocity Combo",
+     "Haste Engine I",
+     "Slot Activation I",
+     "Double Echo I",
+     "Slot Activation V",
+     "All Haste"
     ]
    ],
    "r9": "theory",
    "id": "loong-moonlit-launcher",
    "gem": [
-    "Multi explosion"
+    "CritX share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.87
   },
   {
    "h": "loong",
@@ -12311,31 +13708,56 @@
    "core": 3,
    "ascnote": "From the 12/8 game text. Our pick order, untested.",
    "s9": {
-    "why": "Several Discord players call Meltpaint busted on crit builds; one Loong + Meltpaint run ended at about 15B damage.",
-    "pri": "Stack crit chance first, then Lucky Shot. Moonlit Arms adds +2m explosion range to the thrown magazine. Flight time is damage time here, so Moonshadow Raiment earns its slot. Sigil Arts: Critical Sigil, Crit Damage Talisman, Weapon Sigil. Cloud Scripts: Weapon Boon, Boon Extension, Critical Refund."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Meltpaint main, Storm Chaser off-hand. Exclusive inscription to look for on Meltpaint: +10% Lucky Shot chance per projectile that hits (up to 150%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Critical Sigil, Crit Damage Talisman, Weapon Sigil, Level Talisman, Freeze Copy. Cloud Scripts: Primary Arcana, Critical Refund, Magazine Arcana.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Boundless Radiance",
+     "Cloud Catcher",
+     "Refined Radiance",
+     "Star Confluence",
+     "Moonshadow Raiment",
+     "Moonwind Cycle",
+     "Darkmoon Munitions",
+     "Phantom Moon Cycle"
+    ],
+    "wpn": [
+     "Meltpaint",
+     "Storm Chaser (off-hand)"
+    ],
+    "bls": [
+     "Clear Shadow Radiance (must)",
+     "Field Proficiency",
+     "Overconsumption"
+    ],
+    "risk": "All of its damage is Meltpaint, and it needs crits to feed the weapon skill."
    },
    "only": 9,
-   "chk": "Discord launch day, Dec 8 2026",
+   "chk": "Simulated Dec 24 2026",
    "src": "Discord",
    "sig": [
     [
      "Critical Sigil",
      "Crit Damage Talisman",
-     "Weapon Sigil"
+     "Weapon Sigil",
+     "Level Talisman",
+     "Freeze Copy"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Critical Refund"
+     "Primary Arcana",
+     "Critical Refund",
+     "Magazine Arcana"
     ]
    ],
    "r9": "theory",
    "id": "loong-meltpaint-crit-flight",
    "gem": [
-    "CritX share",
-    "Weapon Skill share"
+    "Magazine share"
    ],
-   "ev": "theory"
+   "ev": "theory",
+   "pub": 1,
+   "rk": 1.09
   },
   {
    "h": "loong",
@@ -12483,25 +13905,190 @@
    "core": 1,
    "only": 9,
    "id": "ly-sustained-presto",
-   "chk": "Theorized from the blessing text, Dec 10 2026",
+   "chk": "Simulated Dec 24 2026",
    "sig": [
     [
-     "Weapon Sigil",
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
      "Crit Damage Talisman",
-     "Level Talisman"
+     "Copy Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "All Haste",
+     "Primary Arcana",
+     "High Velocity Combo",
+     "Slot Activation I",
+     "Spell Volley"
     ]
    ],
    "s9": {
-    "why": "Theorized build, untested.",
-    "pri": "Links worth chasing: Taut Tuning (the charge speed bonus works outside Ensemble) and Lucky Fingers. Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Firefly main, Piercing Flame off-hand. Exclusive inscription to look for on Firefly: +15% total weapon damage per elemental effect triggered (up to 150%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Crit Damage Talisman, Copy Sigil. Cloud Scripts: All Haste, Primary Arcana, High Velocity Combo, Slot Activation I, Spell Volley.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Chord Rush",
+     "Chord Volley",
+     "Crescendo",
+     "Layered Chord",
+     "Gale Fingers",
+     "Endless Chapter",
+     "Warding Note",
+     "Symphonic Cadenza"
+    ],
+    "wpn": [
+     "Firefly",
+     "Piercing Flame (off-hand)"
+    ],
+    "bls": [
+     "Sustained Presto (must)",
+     "Presto Rain",
+     "Field Proficiency"
+    ],
+    "risk": "Over 80% of its damage is charged Firefly shots, so misses cost a lot."
    },
    "r9": "theory",
-   "ev": "theory"
+   "ev": "theory",
+   "gem": [
+    "Element share"
+   ],
+   "pub": 1,
+   "rk": 2.07
+  },
+  {
+   "h": "tao",
+   "n": "Flower Sword Tao",
+   "m": "Secondary skill",
+   "r": "draft",
+   "asc": [],
+   "wpn": [],
+   "scr": [
+    "Spirit Bible",
+    "Deadly Curse",
+    "Skill Booster",
+    "Double Exhilaration"
+   ],
+   "bls": [],
+   "t": "Fatal Bloom marks enemies, and every mark sends out flying swords. Thorny Bloom adds the sword hits back into the burst when the mark ends. Keep shooting: spent ammo builds Blade Heart.",
+   "only": 9,
+   "id": "tao-flower-sword-tao-s9",
+   "chk": "Simulated Dec 24 2026",
+   "r9": "theory",
+   "ev": "theory",
+   "sig": [
+    [
+     "Spirit Sigil",
+     "Freeze Copy",
+     "Spirit-Burn Arcana",
+     "Spell Combo",
+     "Bullet Rain Sigil"
+    ],
+    [
+     "All Haste",
+     "Primary Arcana",
+     "Secondary Arcana",
+     "Spell Volley",
+     "High Velocity Combo",
+     "Double Echo I",
+     "Critical Refund"
+    ]
+   ],
+   "gem": [
+    "Element share"
+   ],
+   "s9": {
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Thunder Storm main, Aura of Venom off-hand. Exclusive inscription to look for on Thunder Storm: crits have an 80% chance to summon a fire ball. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Spirit Sigil, Freeze Copy, Spirit-Burn Arcana, Spell Combo, Bullet Rain Sigil. Cloud Scripts: All Haste, Primary Arcana, Secondary Arcana, Spell Volley, High Velocity Combo, Double Echo I, Critical Refund.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Glowing Bloom",
+     "Sword Enthusiast",
+     "Luminous Heart",
+     "Blade of Bloom",
+     "Furious Wave",
+     "Swordsman",
+     "Empathy with Sword",
+     "Mark Chaser"
+    ],
+    "wpn": [
+     "Thunder Storm",
+     "Aura of Venom (off-hand)"
+    ],
+    "bls": [
+     "Thorny Bloom (must)"
+    ],
+    "risk": "More than half its damage is the bloom when the mark ends, so enemies must stay marked."
+   },
+   "pub": 1,
+   "rk": 1.0
+  },
+  {
+   "h": "tao",
+   "n": "Feral Hunt Tao",
+   "m": "Weapon",
+   "r": "draft",
+   "asc": [],
+   "wpn": [],
+   "scr": [
+    "Advanced Depot",
+    "Deadly Curse",
+    "Arms Dealer"
+   ],
+   "bls": [],
+   "t": "Pure gun build: Warlike Blade adds fire rate and refunds ammo, and the flying swords raise weapon damage and Lucky Shot chance.",
+   "only": 9,
+   "id": "tao-feral-hunt-tao-s9",
+   "chk": "Simulated Dec 24 2026",
+   "r9": "theory",
+   "ev": "theory",
+   "sig": [
+    [
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Freeze Copy",
+     "Crit Damage Talisman",
+     "Copy Sigil"
+    ],
+    [
+     "Haste Engine I",
+     "Double Echo I",
+     "All Haste",
+     "Slot Cooldown I",
+     "Slot Activation V",
+     "Critical Refund"
+    ]
+   ],
+   "gem": [
+    "Magazine share"
+   ],
+   "s9": {
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
+    "pri": "Guns: Big Hippo main, Star Ring off-hand. Exclusive inscription to look for on Big Hippo: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Crit Damage Talisman, Copy Sigil. Cloud Scripts: Haste Engine I, Double Echo I, All Haste, Slot Cooldown I, Slot Activation V, Critical Refund.",
+    "so": 1,
+    "core": 0,
+    "asc": [
+     "Sword Enthusiast",
+     "Warlike Blade",
+     "Sword Shadow",
+     "Luminous Heart",
+     "Swordsman",
+     "Furious Wave",
+     "Empathy with Sword",
+     "Selfless Dedication"
+    ],
+    "wpn": [
+     "Big Hippo",
+     "Star Ring (off-hand)"
+    ],
+    "bls": [
+     "Midas Talisman (must)"
+    ],
+    "risk": "Over half its damage comes from the Bullet Rain Sigil. The rest is Big Hippo, so keep its ammo up."
+   },
+   "pub": 1,
+   "rk": 1.63
   }
  ],
  "scrolls": [
@@ -14929,7 +16516,48 @@
   "quickreload": "Season 9 Sigil Art (level 3): +20% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed -1% Reload Time (up to 50%).",
   "spellcombo": "Season 9 Sigil Art (level 3): 30% chance (non-stackable) for Skills and Spell Sigil Arts to deal 1 extra instance of DMG for 12s.",
   "freezecopy": "Season 9 Sigil Art (level 3): Triggers the Sigil Art on the left 2 times, and self gains Freeze for 10s.",
-  "lightningsigil": "Season 9 Sigil Art (level 3): Fires 1 Lightning projectile at the nearest enemy, dealing (800+240*Ascension Level) Lightning DMG."
+  "lightningsigil": "Season 9 Sigil Art (level 3): Fires 1 Lightning projectile at the nearest enemy, dealing (800+240*Ascension Level) Lightning DMG.",
+  "backpackexpansion": "Level 3: Smoke Grenade capacity +12, recover 1 grenade for every 2 grenades used",
+  "elementalecho": "Level 1: Energy Orb gains the same elemental category as the currently held weapon, with a 100% chance of Elemental Effect",
+  "midastalisman": "Season 9 blessing: For each [Sigil Art] selected, +6% Final DMG dealt; the bonus is doubled for Legendary/Mythic-quality [Sigil Art]. For each Boss defeated in the first three acts (including those defeated before acquiring the Spiritual Blessing), 1 random off-field [Sigil Art] brought into the run is upgraded to Legendary quality",
+  "highvelocitycombo": "Season 9 Cloud Script: Sigil Arts with a base CD of 6s or less have a X% chance to gain 1 temporary stack of Multiple Release when triggered (per copy of this Cloud Script, the chance to gain a temporary Multiple Release is additionally increased by 35%).",
+  "doubleechoi": "Season 9 Cloud Script: When the Sigil Art in slot 1 triggers, has a X% chance to gain 1 stack of temporary Multiple Release (+50% chance per 1 of this Cloud Script).",
+  "hasteenginei": "Season 9 Cloud Script: Haste effect obtained by the Sigil Art in slot 1 increased by X% (each copy of this Cloud Script additionally increases Haste effect by 100%).",
+  "slotcooldowni": "Season 9 Cloud Script: Sigil Art in slot 1 CD -X%.",
+  "slotactivationv": "Season 9 Cloud Script: Sigil Art in slot 5 gains 1 stack of Multiple Release.",
+  "spikesigil": "Season 9 Sigil Art (level 3): Stores 2 Corrosive Spikes (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (900+270*Ascension Level) Corrosion DMG.",
+  "lastbreath": "Level 3: +600% Leap base DMG. The cooldown is reset if Leap kills an enemy.",
+  "unstoppablemomentum": "Level 1: +5% total Leap DMG for 1m displacement of Leap.",
+  "shadowknight": "Level 3: +100% weapon DMG and skill DMG if there is no enemy within 5m",
+  "spiritsigil": "Season 9 Sigil Art (level 3): Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 80% Final DMG.",
+  "selflessdedication": "Level 3: Restore 100% of ammo in magazine on each kill and +100% Weapon DMG on subsequent shots based on the amount of recovered ammo (including the ammo exceeded the magazine capacity)",
+  "restlesstorrent": "Level 3: +40% Weapon DMG per stack, up to 10 stacks. Gain 1 stack per shot and 3 stacks per dash. Clears stacks and deducts 5 reserve bullets when shooting at full stacks.",
+  "dominatingfist": "Level 3: \"\"Fist Sensation\"\" stacks will not fall below 25.",
+  "flameresonance": "Level 3: Each enemy hit by Blazing Meteor or Spiritual Flame will take +30% Fire DMG and deal -20% DMG for 16s (Up to 3 stacks)",
+  "nourishingfire": "Level 3: Restore 10 energy when hitting an enemy with Blazing Meteor. If energy is full, every 1 excess energy grants +1.2% Weapon and Skill DMG for 5s",
+  "fieryheart": "Level 1: Spiritual Flame will always trigger Burning Effect. Every time Li inflicts Burning Effect, +15% next Spiritual Flame DMG, up to 120%",
+  "persistence": "Level 1: When the probability of [Impure Astrohouse] is 100%, fill all empty slots and clear the [Astrohouse] (CD: 2s). After clearing the [Astrohouse], there is a chance to gain +20% Weapon and Skill DMG from each slot for 8s.",
+  "astrologicalmagazine": "Level 1: Without [Astroaspects], obtain 1 [Astroaspect] and have a chance to obtain an extra one (trigger at most once per second)",
+  "starprotection": "Level 3: Recover 7 Shield and start Shield recovery immediately for every [Astroaspect] obtained or consumed.",
+  "cardprinter": "Level 3: +12 capacity of Astroforecast. There is a chance to obtain 1 Secondary Skill Use based on quality when obtaining [Astroaspects] ([Normal/Rare/Legendary/Wild Astroaspect]: 25/25/55/100%).",
+  "elementalshare": "Level 1: The attack of Iron Wing - Strike Mode obtains the elemental type and elemental effect chance of the weapon not currently held by Nona.",
+  "adaptivearmor": "Level 1: +100% DMG dealt when HP >50%. 20% DMG reduction when HP ≤50%",
+  "specializedshield": "Level 3: +30 Shield capacity. Shield fully restores immediately after breaking. Regeneration lasts 5s. CD: 10s",
+  "yinyanghaste": "Season 9 Cloud Script: When a Sigil Art enters Yin, gain Xs of Haste; when a Sigil Art enters Yang, gain Xs of Haste (additionally gain 1/3s of Haste when entering Yin/Yang per copy of this Cloud Script owned).",
+  "nimblefinger": "Level 3: -60% Reload Time, +60% Attack Speed of Nona and Iron Wing for 6s when reloading an empty magazine.",
+  "blizzardgale": "Level 3: +60% DMG when shattering 'Weak Spot', subsequent hits on the same target's 'Weak Spot' increase DMG by 15%, up to 60%",
+  "lethalchill": "Level 1: +25% initial value. +1% value of [Lethal Line] after Shattering \"\"Weak Spot\"\", up to 100%",
+  "frostenergize": "Level 3: Weapon hits on \"\"Weak Spots\"\" will store 30% of weapon DMG. When shooting causes enemy Unbalanced, deals all stored weapon DMG to all enemies within 5m",
+  "rhythmicbreathing": "Level 1: +50% \"\"Ink Point\"\" gain. During Ink Form and 5s after the end, the areas of Momo passed will generate [Blank Domain], last for 3s",
+  "continuousdesign": "Level 3: +12s Ink Form duration, +3 initial Ink Orb, the first 2 collected Ink Orb will have a double effect. A special Ink Orb will appear on the field, collecting it will attract all Ink Orbs",
+  "inkandblankyinandyang": "Level 1: [Ink Domain] can be considered as [Blank Domain]. Enemies in [Blank Domain] will additionally take 50% of Final DMG from Momo; +30% Momo's DMG for each enemy in [Blank Domain]",
+  "inkregeneration": "Level 3: +12 Storage cap. When [Blank Domain] disappears, accumulate stacks based on area size, and restore 1 use upon reaching 60 stacks",
+  "shatteringseal": "Level 3: +540% [Cloudbind Seal] DMG, +2m damage range. +100% final damage if only 1 enemy is hit",
+  "shadowimmolation": "Level 3: [Shadowbind] explodes after 4 Explosion DMG or when expiring, dealing 2x 200% [Cloudbind Seal] damage to enemies within 7m, 30% chance to apply [Shadowbind] to those hit",
+  "cloudpulse": "Level 2: When [Cloudbind Seal] hits an enemy and Vigour ≥ 60, Cost 30 Vigour to cast [Cloudbind Seal] on the nearest 2 enemy, +450 [Cloudbind Seal] DMG for 6s. After casting [Enhanced Cloudbind Seal], next 4 [Cloudbind Seal] trigger this effect with no Vigour requirement and cost",
+  "shatteringstrike": "Level 3: +300% base Attack Power for [Strikes], +50% final DMG to Elite/Boss enemies",
+  "finalverdict": "Level 3: [Advanced Strike I]/[Advanced Strike II] DMG becomes Attack Power*2000%/3600%; Unlock [Advanced Strike III - Verdict]: no Vigour cost, deals Attack Power*4800% DMG, range increases to 20m; If Combo count ≥30, deals extra DMG to Normal/Elite/Boss enemies equal to 30/6/1.5% of their Total Max HP",
+  "sporespread": "Level 1: When an enemy with at least 5 stacks of [Parasite] is defeated, its stacks spread to 1 enemy within 10m. If max stacks are reached, any excess stacks spread to the next enemy (CD 2s). When an enemy's [Parasite] reaches max stacks, it can be absorbed by [Verdant Orb]"
  },
  "wnames": [
   "Radioactive Gauntlet",
