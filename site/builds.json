@@ -309,14 +309,15 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "CritX share",
     "One shot magazine"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "cp",
@@ -427,13 +428,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Fire Mastery. Cloud Scripts: Spirit Reserve, Secondary Arcana, Elemental Orb."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "Element share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "cp",
@@ -543,13 +545,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "Element share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "cp",
@@ -669,13 +672,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Skill Sigil, Inner Force Recovery, Meteor Sigil. Cloud Scripts: Spell Enhance, Growth Cooldown, Rapid Cooldown."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
    ],
    "gem": [
     "Element share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "cp",
@@ -790,10 +794,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "cp",
@@ -902,10 +907,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ab",
@@ -1024,14 +1030,15 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "Magazine share",
     "CritX share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ab",
@@ -1144,13 +1151,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "Magazine share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ab",
@@ -1269,13 +1277,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "Multi explosion"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ab",
@@ -1385,10 +1394,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Skill Sigil, Inner Force Recovery, Meteor Sigil. Cloud Scripts: Spell Enhance, Growth Cooldown, Rapid Cooldown."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ab",
@@ -1497,10 +1507,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ab",
@@ -1617,13 +1628,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
    ],
    "gem": [
     "Magazine share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "qy",
@@ -1731,10 +1743,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Skill Sigil, Inner Force Recovery, Meteor Sigil. Cloud Scripts: Spell Enhance, Growth Cooldown, Rapid Cooldown."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "qy",
@@ -1851,14 +1864,15 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
    ],
    "gem": [
     "Spores",
     "CritX share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "qy",
@@ -1978,13 +1992,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "One shot magazine"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "qy",
@@ -2091,10 +2106,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "qy",
@@ -2209,10 +2225,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ll",
@@ -2324,27 +2341,32 @@
    "chk": "Season 8, Dec 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Sigil Combo",
+     "Meteor Sigil",
+     "Quick Reload"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Growth Cooldown",
+     "Slot Activation I",
+     "Spell Volley",
+     "Yin-Yang Spell",
+     "Rapid Cooldown"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 17% more damage than predicted.",
+    "pri": "Guns: Drift Shard with the Exclusive inscription with +1 projectile, Piercing Flame off-hand. First blessing: Midas Talisman. Ascensions: Magical Supply, Bolt From the Blue, Lightning from Void, Shadow Knight, Eye of the Storm, Voltage Surge. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Sigil Combo, Meteor Sigil, Quick Reload. Cloud Scripts: Growth Cooldown, Slot Activation I, Spell Volley, Yin-Yang Spell, Rapid Cooldown."
    },
-   "r9": "untested",
+   "r9": "checked",
    "prev": [
     "strong"
    ],
    "gem": [
     "CritX share"
-   ]
+   ],
+   "ev": "checked"
   },
   {
    "h": "ll",
@@ -2462,14 +2484,15 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
    ],
    "gem": [
     "CritX share",
     "Magazine share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ll",
@@ -2581,10 +2604,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ll",
@@ -2679,24 +2703,32 @@
    "chk": "Season 8, Dec 2026",
    "sig": [
     [
+     "Bullet Rain Sigil",
      "Spirit Enhance",
-     "Spirit Recovery",
-     "Lightning Mastery"
+     "Spirit-Burn Arcana",
+     "Skill Sigil",
+     "Spell Combo"
     ],
     [
-     "Spirit Reserve",
+     "Growth Cooldown",
+     "Slot Activation I",
+     "Rapid Cooldown",
      "Secondary Arcana",
-     "Elemental Orb"
+     "Spell Volley"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Lightning Mastery. Cloud Scripts: Spirit Reserve, Secondary Arcana, Elemental Orb."
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 8% less damage than predicted.",
+    "pri": "Guns: Thunder Storm with the Exclusive inscription that summons a fire ball on crits, Poisonous Ghost off-hand. First blessing: High-Powered Arc. Ascensions: Hyper Current, Lightning Governor, Tesla Coil, Thunderbolt Converter, Super Charge, Lightning from Void, Bolt From the Blue, Voltage Surge. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, Spirit Enhance, Spirit-Burn Arcana, Skill Sigil, Spell Combo. Cloud Scripts: Growth Cooldown, Slot Activation I, Rapid Cooldown, Secondary Arcana, Spell Volley."
    },
-   "r9": "untested",
+   "r9": "checked",
    "prev": [
     "strong"
-   ]
+   ],
+   "gem": [
+    "Element share"
+   ],
+   "ev": "checked"
   },
   {
    "h": "ll",
@@ -2814,13 +2846,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
    ],
    "gem": [
     "CritX share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ll",
@@ -2936,14 +2969,15 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
    ],
    "gem": [
     "CritX share",
     "Multi explosion"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ll",
@@ -3063,13 +3097,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "CritX share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ll",
@@ -3181,13 +3216,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Corrosion Mastery. Cloud Scripts: Weapon Boon, Boon Extension, Elemental Orb."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "Element share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "tao",
@@ -3304,13 +3340,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
    ],
    "gem": [
     "Spores"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "tao",
@@ -3424,10 +3461,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "tao",
@@ -3549,10 +3587,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "tao",
@@ -3659,10 +3698,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "tao",
@@ -3783,10 +3823,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "tao",
@@ -3903,10 +3944,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "qs",
@@ -4027,10 +4069,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "qs",
@@ -4139,10 +4182,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "qs",
@@ -4260,10 +4304,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "qs",
@@ -4377,13 +4422,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "Magazine share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "xz",
@@ -4500,13 +4546,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "CritX share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "xz",
@@ -4620,14 +4667,15 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
    ],
    "gem": [
     "CritX share",
     "Multi explosion"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "xz",
@@ -4743,13 +4791,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "Multi explosion"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "xz",
@@ -4860,10 +4909,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "xz",
@@ -4978,13 +5028,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
    ],
    "gem": [
     "One shot magazine"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "li",
@@ -5085,27 +5136,32 @@
    "chk": "Season 8, Dec 2026",
    "sig": [
     [
-     "Weapon Sigil",
+     "Bullet Rain Sigil",
      "Crit Damage Talisman",
-     "Level Talisman"
+     "Weapon Sigil",
+     "Level Talisman",
+     "Critical Sigil"
     ],
     [
+     "Growth Cooldown",
+     "Slot Activation I",
      "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Spell Volley",
+     "Critical Refund"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 16% more damage than predicted. The off-hand gun and one ascension were re-picked after that check.",
+    "pri": "Guns: Demonlore with the Exclusive inscription that adds 15% total weapon damage per elemental effect (up to 150%), Big Hippo off-hand. The Advanced Depot scroll matters: it keeps the magazine from emptying. First blessing: Energy Draining. Ascensions: Molten Meteor, Flare Calling, Energetic Spirit, Burning Bullet, Flame Forged, Flame Resonance, Furious Flame. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, Crit Damage Talisman, Weapon Sigil, Level Talisman, Critical Sigil. Cloud Scripts: Growth Cooldown, Slot Activation I, Weapon Boon, Spell Volley, Critical Refund."
    },
-   "r9": "untested",
+   "r9": "checked",
    "prev": [
     "broken"
    ],
    "gem": [
-    "Element share"
-   ]
+    "Magazine share"
+   ],
+   "ev": "checked"
   },
   {
    "h": "li",
@@ -5205,27 +5261,32 @@
    "chk": "Season 8, Dec 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Fire Mastery"
+     "Bullet Rain Sigil",
+     "Meteor Sigil",
+     "Freeze Copy",
+     "All Haste",
+     "Copy Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Elemental Orb"
+     "Growth Cooldown",
+     "Slot Activation I",
+     "Spell Volley",
+     "Rapid Cooldown",
+     "Spell Enhance"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Fire Mastery. Cloud Scripts: Weapon Boon, Boon Extension, Elemental Orb."
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 8% less damage than predicted.",
+    "pri": "Guns: Scorching Rounds with the Exclusive inscription with +1 projectile, Bloody Drill off-hand. First blessing: Painkiller. Ascensions: Furious Flame, Flame Forged, Molten Meteor, Flare Calling. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, Meteor Sigil, Freeze Copy, All Haste, Copy Sigil. Cloud Scripts: Growth Cooldown, Slot Activation I, Spell Volley, Rapid Cooldown, Spell Enhance."
    },
-   "r9": "untested",
+   "r9": "checked",
    "prev": [
     "strong"
    ],
    "gem": [
-    "Element share"
-   ]
+    "One shot magazine"
+   ],
+   "ev": "checked"
   },
   {
    "h": "li",
@@ -5318,24 +5379,32 @@
    "chk": "Season 8, Dec 2026",
    "sig": [
     [
-     "Spirit Enhance",
-     "Spirit Recovery",
-     "Spirit-Burn Arcana"
+     "Meteor Sigil",
+     "Freeze Copy",
+     "Spirit-Burn Arcana",
+     "Corrosion Mastery",
+     "Spell Combo"
     ],
     [
-     "Spirit Reserve",
+     "Growth Cooldown",
+     "Slot Activation I",
+     "Yin-Yang Spell",
      "Secondary Arcana",
-     "Boon Extension"
+     "Spell Enhance"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 6% less damage than predicted.",
+    "pri": "Guns: Meltpaint with the Exclusive inscription that adds 50% Lucky Shot chance, Flowing Light off-hand. First blessing: Painkiller. Ascensions: Spiritual Meteor, Blazing Rain, Accurate Crush, Nourishing Fire, Flame Resonance, Flare Calling, Furious Flame, Energetic Spirit. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Corrosion Mastery, Spell Combo. Cloud Scripts: Growth Cooldown, Slot Activation I, Yin-Yang Spell, Secondary Arcana, Spell Enhance."
    },
-   "r9": "untested",
+   "r9": "checked",
    "prev": [
     "strong"
-   ]
+   ],
+   "gem": [
+    "Element share"
+   ],
+   "ev": "checked"
   },
   {
    "h": "li",
@@ -5437,26 +5506,31 @@
    "sig": [
     [
      "Magic Enhance",
-     "Mana Haste",
-     "Spell Refresh"
+     "All Haste",
+     "Spell Combo",
+     "Lightning Mastery",
+     "Lightning Sigil"
     ],
     [
-     "Primary Haste",
+     "Growth Cooldown",
+     "Slot Activation I",
+     "Elemental Orb",
      "Primary Enhance",
      "Primary Arcana"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 3% less damage than predicted on average, with big swings between runs.",
+    "pri": "Guns: Porcupine with the Exclusive inscription that fires extra projectiles every 25 hits, Piercing Flame off-hand. First blessing: Painkiller. Ascensions: Conflagration, Energetic Spirit, Firefox Blessing, Molten Meteor, Fiery Heart, Furious Flame, Flame Resonance, Flame Forged. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Magic Enhance, All Haste, Spell Combo, Lightning Mastery, Lightning Sigil. Cloud Scripts: Growth Cooldown, Slot Activation I, Elemental Orb, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "checked",
    "prev": [
     "ok"
    ],
    "gem": [
-    "Element share"
-   ]
+    "CritX share"
+   ],
+   "ev": "checked"
   },
   {
    "h": "zx",
@@ -5573,10 +5647,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "zx",
@@ -5687,10 +5762,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "zx",
@@ -5804,13 +5880,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "One shot magazine"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "zx",
@@ -5921,10 +5998,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Skill Sigil, Inner Force Recovery, Meteor Sigil. Cloud Scripts: Spell Enhance, Growth Cooldown, Rapid Cooldown."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "nona",
@@ -6043,13 +6121,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "CritX share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "nona",
@@ -6156,10 +6235,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Fire Mastery. Cloud Scripts: Spirit Reserve, Secondary Arcana, Elemental Orb."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "nona",
@@ -6277,10 +6357,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "nona",
@@ -6399,10 +6480,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "lyn",
@@ -6509,10 +6591,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "lyn",
@@ -6628,10 +6711,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "lyn",
@@ -6750,10 +6834,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "lyn",
@@ -6868,13 +6953,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "CritX share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "lyn",
@@ -6983,10 +7069,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "momo",
@@ -7102,10 +7189,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "momo",
@@ -7211,13 +7299,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "Weapon Skill share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "momo",
@@ -7334,10 +7423,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "momo",
@@ -7444,10 +7534,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "cj",
@@ -7561,11 +7652,12 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "draft",
+   "r9": "theory",
    "gem": [
     "One shot magazine",
     "CritX share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "cj",
@@ -7681,7 +7773,8 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "draft"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "yoyo",
@@ -7799,10 +7892,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Corrosion Mastery. Cloud Scripts: Primary Haste, Primary Enhance, Elemental Orb."
    },
-   "r9": "draft",
+   "r9": "theory",
    "gem": [
     "Element share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "yoyo",
@@ -7918,7 +8012,8 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "draft"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "xz",
@@ -8011,10 +8106,11 @@
    "only": 8,
    "id": "xz-pole-monarch-orb-pendant",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "gem": [
     "One shot magazine"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "xz",
@@ -8131,13 +8227,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
    ],
    "gem": [
     "One shot magazine"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ll",
@@ -8233,10 +8330,11 @@
    "only": 8,
    "id": "ll-wind-god-pendant-secondary-spam",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ll",
@@ -8340,27 +8438,32 @@
    "chk": "Season 8, Dec 2026",
    "sig": [
     [
-     "Weapon Sigil",
-     "Crit Damage Talisman",
-     "Level Talisman"
+     "Bullet Rain Sigil",
+     "All Haste",
+     "Sigil Combo",
+     "Meteor Sigil",
+     "Copy Sigil"
     ],
     [
-     "Weapon Boon",
-     "Boon Extension",
-     "Magazine Arcana"
+     "Growth Cooldown",
+     "Slot Activation I",
+     "Spell Volley",
+     "Yin-Yang Spell",
+     "Rapid Cooldown"
     ]
    ],
    "s9": {
-    "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/23): the game dealt 11% more damage than predicted.",
+    "pri": "Guns: Drift Shard with the Exclusive inscription with +1 projectile, Strike Wing off-hand. First blessing: Midas Talisman. Ascensions: Magical Supply, Storm Blast, Thunder Turbo, Bolt From the Blue, Shadow Knight, Voltage Surge, Fulminous Zap, Eye of the Storm. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Sigil Combo, Meteor Sigil, Copy Sigil. Cloud Scripts: Growth Cooldown, Slot Activation I, Spell Volley, Yin-Yang Spell, Rapid Cooldown."
    },
-   "r9": "untested",
+   "r9": "checked",
    "prev": [
     "ok"
    ],
    "gem": [
     "CritX share"
-   ]
+   ],
+   "ev": "checked"
   },
   {
    "h": "cp",
@@ -8466,10 +8569,11 @@
    "only": 8,
    "id": "cp-corrosion-orb-pendant",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "gem": [
     "Element share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "zx",
@@ -8568,7 +8672,8 @@
    "mnote": "Luck points and scroll pulls build up over a long run.",
    "id": "zx-dragon-pendant-scroll-control",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "cj",
@@ -8686,10 +8791,11 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "cj",
@@ -8808,14 +8914,15 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
    ],
    "gem": [
     "Spores",
     "CritX share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "tao",
@@ -8936,14 +9043,15 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
    "gem": [
     "Spores",
     "Magazine share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "momo",
@@ -9048,13 +9156,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
    ],
    "gem": [
     "Weapon Skill share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "lyn",
@@ -9171,13 +9280,14 @@
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "ok"
    ],
    "gem": [
     "CritX share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "qy",
@@ -9266,7 +9376,8 @@
    "only": 8,
    "id": "qy-gluttony-leap",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "yoyo",
@@ -9355,10 +9466,11 @@
    "only": 8,
    "id": "yoyo-lu-wu-shield-leaf-spirits",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "gem": [
     "Element share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "cp",
@@ -9455,10 +9567,11 @@
    "only": 8,
    "id": "cp-jellyfish-elemental-prince",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "gem": [
     "Element share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ll",
@@ -9550,7 +9663,8 @@
    "only": 8,
    "id": "ll-jellyfish-chain-lightning",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "momo",
@@ -9640,7 +9754,8 @@
    "only": 8,
    "id": "momo-corrosion-orb-momo",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "lyn",
@@ -9739,10 +9854,11 @@
    "only": 8,
    "id": "lyn-golem-laser-weak-spot",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "gem": [
     "CritX share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "lyn",
@@ -9795,7 +9911,8 @@
     "why": "Wiki build, untested in Season 9.",
     "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "nona",
@@ -9894,7 +10011,8 @@
    "only": 8,
    "id": "nona-jellyfish-iron-wing",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "yoyo",
@@ -9945,11 +10063,12 @@
      "Primary Arcana"
     ]
    ],
-   "r9": "draft",
+   "r9": "theory",
    "gem": [
     "Weapon Skill share",
     "Element share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "xz",
@@ -9997,11 +10116,12 @@
      "Magazine Arcana"
     ]
    ],
-   "r9": "draft",
+   "r9": "theory",
    "gem": [
     "CritX share",
     "Weapon Skill share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ab",
@@ -10054,7 +10174,8 @@
    "gem": [
     "Magazine share",
     "Weapon Skill share"
-   ]
+   ],
+   "ev": "checked"
   },
   {
    "h": "li",
@@ -10150,10 +10271,11 @@
    "only": 8,
    "id": "li-ember-tide",
    "chk": "Season 8, Dec 2026",
-   "r9": "draft",
+   "r9": "theory",
    "gem": [
     "Element share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ab",
@@ -10254,7 +10376,8 @@
    },
    "id": "ab-blood-pact-devourer",
    "chk": "Season 8, Dec 2026",
-   "r9": "draft"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "qy",
@@ -10353,10 +10476,11 @@
    },
    "id": "qy-oppressor-blood-pact-leap",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "bad"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "tao",
@@ -10471,7 +10595,8 @@
    "mnote": "Weak in stages 1-2 and slow to start; the creator benchmarks it on the Endless bear.",
    "id": "tao-flying-sword-tao",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "tao",
@@ -10584,10 +10709,11 @@
    "ascnote": "From the creator's tier sheet: tier 1 first, then 2, then 3.",
    "id": "tao-feral-hunt-tao",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "gem": [
     "Magazine share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "tao",
@@ -10697,7 +10823,8 @@
    "mnote": "Same slow-starting orb engine as flying-sword Tao; benchmarked on the Endless bear.",
    "id": "tao-flower-sword-tao",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "ll",
@@ -10814,7 +10941,8 @@
    "ascnote": "The sheet writes the first one as 电磁雷引; read as Bolt from the blue (电激雷引). \"Element boost\" scroll read as Lightning Enthusiast (guess).",
    "id": "ll-thunder-tiger",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "xz",
@@ -10929,10 +11057,11 @@
    "ascnote": "Only Wombo Combo is on the sheet; the rest are guessed from our Sniper Soul Strike build.",
    "id": "xz-rubber-band-soul-strike",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "gem": [
     "Multi explosion"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "nona",
@@ -11043,10 +11172,11 @@
    "ascnote": "Guessed: the sheet shows no ascensions, so these are from our Pistol Crit build.",
    "id": "nona-star-ring-crit",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "gem": [
     "CritX share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "qs",
@@ -11159,10 +11289,11 @@
    },
    "id": "qs-tornado-slam",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "prev": [
     "broken"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "cj",
@@ -11283,10 +11414,11 @@
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "cj-lu-wu-gunner",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "gem": [
     "Magazine share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "li",
@@ -11395,10 +11527,11 @@
    "mnote": "Flat weapon or skill damage with nothing that stacks or breaks the damage cap, so it falls off deep in Endless.",
    "id": "li-lu-wu-weapon",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "gem": [
     "Magazine share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "momo",
@@ -11498,10 +11631,11 @@
    "mnote": "A beginner build.",
    "id": "momo-tempest-orb-starter",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested",
+   "r9": "theory",
    "gem": [
     "Multi explosion"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "zx",
@@ -11610,7 +11744,8 @@
    "ascnote": "Guessed: the description lists jades only, so ascensions and blessings are from our Twisted Fate (Cards) build.",
    "id": "zx-auto-cards-orb",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "yoyo",
@@ -11720,7 +11855,8 @@
    "mnote": "Lucky Points and Copper pile up over the run; the longer it goes, the stronger it gets.",
    "id": "yoyo-lucky-dragon-farm",
    "chk": "Season 8, Dec 2026",
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "yoyo",
@@ -11766,7 +11902,8 @@
     "why": "Theorized build, untested.",
     "pri": "Sigil Arts: Spirit Enhance, Spirit Recovery, Spirit-Burn Arcana. Cloud Scripts: Spirit Reserve, Secondary Arcana, Boon Extension."
    },
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "yoyo",
@@ -11815,7 +11952,8 @@
     "why": "Theorized build, untested.",
     "pri": "Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   },
   {
    "h": "ly",
@@ -11868,12 +12006,13 @@
      "Magazine Arcana"
     ]
    ],
-   "r9": "draft",
+   "r9": "theory",
    "id": "ly-presto-charged-shots",
    "gem": [
     "CritX share",
     "Weapon Skill share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ly",
@@ -11923,8 +12062,9 @@
      "Boon Extension"
     ]
    ],
-   "r9": "draft",
-   "id": "ly-rhapsody-notes"
+   "r9": "theory",
+   "id": "ly-rhapsody-notes",
+   "ev": "theory"
   },
   {
    "h": "ly",
@@ -11973,8 +12113,9 @@
      "Primary Arcana"
     ]
    ],
-   "r9": "draft",
-   "id": "ly-note-bubble-chain"
+   "r9": "theory",
+   "id": "ly-note-bubble-chain",
+   "ev": "theory"
   },
   {
    "h": "loong",
@@ -12024,7 +12165,8 @@
     ]
    ],
    "r9": "broken",
-   "id": "loong-moonburst-flight"
+   "id": "loong-moonburst-flight",
+   "ev": "played"
   },
   {
    "h": "loong",
@@ -12075,7 +12217,8 @@
     ]
    ],
    "r9": "broken",
-   "id": "loong-star-pivot-toss"
+   "id": "loong-star-pivot-toss",
+   "ev": "played"
   },
   {
    "h": "loong",
@@ -12130,11 +12273,12 @@
      "Spell Enhance"
     ]
    ],
-   "r9": "untested",
+   "r9": "theory",
    "id": "loong-moonlit-launcher",
    "gem": [
     "Multi explosion"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "loong",
@@ -12185,12 +12329,13 @@
      "Critical Refund"
     ]
    ],
-   "r9": "untested",
+   "r9": "theory",
    "id": "loong-meltpaint-crit-flight",
    "gem": [
     "CritX share",
     "Weapon Skill share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "loong",
@@ -12241,12 +12386,13 @@
      "Spell Enhance"
     ]
    ],
-   "r9": "untested",
+   "r9": "theory",
    "id": "loong-wolfbrush-thunder-storm",
    "gem": [
     "Element share",
     "Weapon Skill share"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ly",
@@ -12297,11 +12443,12 @@
      "Elemental Orb"
     ]
    ],
-   "r9": "untested",
+   "r9": "theory",
    "id": "ly-charged-launcher-bubbles",
    "gem": [
     "Multi explosion"
-   ]
+   ],
+   "ev": "theory"
   },
   {
    "h": "ly",
@@ -12353,7 +12500,8 @@
     "why": "Theorized build, untested.",
     "pri": "Links worth chasing: Taut Tuning (the charge speed bonus works outside Ensemble) and Lucky Fingers. Sigil Arts: Weapon Sigil, Crit Damage Talisman, Level Talisman. Cloud Scripts: Weapon Boon, Boon Extension, Magazine Arcana."
    },
-   "r9": "untested"
+   "r9": "theory",
+   "ev": "theory"
   }
  ],
  "scrolls": [
@@ -14773,7 +14921,15 @@
   "killswap": "Gemini inscription (both weapons need it): Killing an enemy with the held weapon gives the off-hand weapon's next shot +50% base damage (up to 6 shots).",
   "oneshotmagazine": "Gemini inscription (both weapons need it): Magazine fixed at 1. Reloading gives +50% total weapon damage for 5s (up to 150%). The higher-damage weapon reloads 50% faster; the lower one gets +70% Lucky Shot.",
   "multiexplosion": "Gemini inscription (both weapons need it): Explosion range scales with ammo left in the magazine (0.8m minimum). Extra explosions = the other weapon's range / this weapon's range, rounded down.",
-  "weaponskillshare": "Gemini inscription (both weapons need it): Weapon skill resource cap becomes half of both caps combined. Each 5% of resource spent gives a stack of +6% Final Weapon DMG (up to +150%) for 15s."
+  "weaponskillshare": "Gemini inscription (both weapons need it): Weapon skill resource cap becomes half of both caps combined. Each 5% of resource spent gives a stack of +6% Final Weapon DMG (up to +150%) for 15s.",
+  "allhaste": "Season 9 Sigil Art (level 3): Grants all Sigil Arts Yin-Yang . Yin: Adjacent Sigil Arts gain Haste for 4s, and itself and adjacent Sigil Arts switch to Yang; Yang: All other Sigil Arts switch to Yang and gain Haste for 8s.",
+  "sigilcombo": "Season 9 Sigil Art (level 3): The next 1 other Sigil Art triggered gains 2 stacks of temporary Multiple Release (capacity up to 6).",
+  "copysigil": "Season 9 Sigil Art (level 3): Randomly activates 2 equipped non-Special Sigil Arts.",
+  "slotactivationi": "Season 9 Cloud Script: Sigil Art in slot 1 gains 1 stack of Multiple Release.",
+  "quickreload": "Season 9 Sigil Art (level 3): +20% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed -1% Reload Time (up to 50%).",
+  "spellcombo": "Season 9 Sigil Art (level 3): 30% chance (non-stackable) for Skills and Spell Sigil Arts to deal 1 extra instance of DMG for 12s.",
+  "freezecopy": "Season 9 Sigil Art (level 3): Triggers the Sigil Art on the left 2 times, and self gains Freeze for 10s.",
+  "lightningsigil": "Season 9 Sigil Art (level 3): Fires 1 Lightning projectile at the nearest enemy, dealing (800+240*Ascension Level) Lightning DMG."
  },
  "wnames": [
   "Radioactive Gauntlet",
