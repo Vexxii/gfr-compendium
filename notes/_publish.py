@@ -25,24 +25,47 @@ SCR = 'Needs script luck: without good scripts it is several times slower.'
 PUB = {
  ('cp', 'Smoke Grenade'): ('Smoke Grenade + Elemental Orb', DOT), ('cp', 'Painkiller'): (0, DOT),
  ('cp', 'Energy Blade'): (0, BULLET),
- ('ab', 'Explosive Weapon'): (0, DOT), ('ab', 'Dual-Wield'): ('Blood Pact Devourer', 'About half its damage comes from the Bullet Rain Sigil. Our dual-wield damage has not been matched to the game yet.'),
- ('ab', 'Unkillable Infinite Dual-Wield'): (0, BULLET + ' Our dual-wield damage has not been matched to the game yet.'),
+ ('ab', 'Explosive Weapon'): (0, DOT), ('ab', 'Dual-Wield'): ('Blood Pact Devourer', BULLET),
+ ('ab', 'Unkillable Infinite Dual-Wield'): (0, BULLET),
  ('qy', 'Hail of Bullets'): (0, ARGUS), ('qy', 'Shotgun + Double Tap'): (0, ARGUS), ('qy', 'All or Nothing Leap Chain'): (0, 'You have to keep Leaping into enemies: almost all of the damage is the landing.'),
  ('ll', 'Drift Shard Sniper'): (0, ''), ('ll', 'Powerful Weapon (Sniper)'): (0, ''), ('ll', 'Chain Lightning'): (0, 'Slower than the sniper builds unless you find All Haste or an Arcana script.'), ('ll', 'Miasma Spam'): (0, DOT),
  ('tao', 'Flower Sword Tao'): (0, 'More than half its damage is the bloom when the mark ends, so enemies must stay marked.'), ('tao', 'Fatal Bloom'): (0, 'Nearly all the damage is the bloom when the mark ends, so enemies must stay marked.'),
  ('tao', 'Feral Hunt Tao'): (0, 'Over half its damage comes from the Bullet Rain Sigil. The rest is Big Hippo, so keep its ammo up.'), ('tao', 'Swords Out'): (0, 'Slow on bosses. ' + DOT),
  ('qs', 'Libra Warrior'): (0, ARGUS), ('qs', 'Striking Punch'): (0, 'You have to stay in melee range.'),
- ('xz', 'Red Prime Soul Strike'): (0, "Over 70% of its damage is Bloody Drill's bleed, which has not been checked in game."), ('xz', 'Launcher Soul Strike'): ('Rubber-band Soul Strike', BULLET),
+ ('xz', 'Red Prime Soul Strike'): (0, "Over 70% of its damage is Bloody Drill's bleed, so you need the gun."), ('xz', 'Launcher Soul Strike'): ('Rubber-band Soul Strike', BULLET),
  ('xz', 'Essence Chain'): (0, DOT), ('xz', 'Weapon Boosting (Qi)'): (0, BULLET + ' Each copy of Haste Engine I speeds it up.'),
  ('li', 'Energy Draining'): (0, ''), ('li', 'Blazing Meteor'): (0, ''), ('li', 'Spiritual Flame'): (0, ''), ('li', 'Fire Weapon'): (0, ''),
  ('zx', 'One-Shot (Last Star)'): (0, ARGUS), ('zx', 'Falling Star (Curse Stack)'): (0, 'Much slower than One-Shot in our simulator.'), ('zx', 'Twisted Fate (Cards)'): (0, 'Much slower than One-Shot in our simulator. All Haste nearly doubles its speed.'),
  ('nona', 'Strike Mode'): (0, DOT), ('nona', 'Pistol Crit'): (0, BULLET), ('nona', 'Hardwood Missile'): (0, 'Three quarters of the damage is missiles, and only All Haste speeds it up much.'), ('nona', 'Mecha Drop'): ('Mecha Drop + Suicide Device', DOT),
  ('lyn', 'Frost Burial Reset'): (0, 'You have to hit Weak Spots; our score assumes 70% of shots do.'), ('lyn', 'Lethal Line'): (0, 'You have to hit Weak Spots; our score assumes 70% of shots do.'), ('lyn', 'Weapon Weak Spot'): (0, 'Over half its damage comes from the Bullet Rain Sigil.'),
  ('momo', 'Ink Splash'): (0, SCR), ('momo', 'Drawing Come True'): (0, SCR), ('momo', 'Ink Domain + Speed'): (0, SCR),
- ('cj', 'Shadowbind Shotgun'): (0, BULLET), ('cj', 'Vigour Immolation Gunner (draft)'): (0, BULLET), ('cj', 'Rage Morph Punch'): (0, DOT),
+ ('cj', 'Shadowbind Shotgun'): (0, BULLET), ('cj', 'Rage Morph Punch'): (0, DOT),
  ('yoyo', 'Forest Spirit Swarm (draft)'): (0, 'Takes 250 summons to get its big spirits, so it starts slowly.'), ('yoyo', 'Corrosion Staff (draft)'): (0, DOT), ('yoyo', 'Leaf Essence Parasite'): (0, DOT),
  ('ly', 'Presto Charged Shots'): (0, DOT), ('ly', 'Sustained Presto Chord Engine'): (0, 'Over 80% of its damage is charged Firefly shots, so misses cost a lot.'), ('ly', 'Note Bubble Chain'): (0, 'Nearly all the damage is bubbles, so enemies must stay near them.'),
  ('loong', 'Star Pivot Toss'): None, ('loong', 'Moonburst Flight'): None, ('loong', 'Meltpaint Crit Flight'): (0, 'All of its damage is Meltpaint, and it needs crits to feed the weapon skill.'), ('loong', 'Moonlit Launcher'): (0, BULLET)}
+# 12/24: game damage vs prediction in % on a 30 s boss dummy, 2-3 runs each (gfr-mod docs/parity/live-1224.md)
+LIVE = {('ll', 'Drift Shard Sniper'): -6, ('ll', 'Powerful Weapon (Sniper)'): 2, ('ll', 'Chain Lightning'): -5, ('ll', 'Miasma Spam'): -21,
+        ('li', 'Energy Draining'): 10, ('li', 'Blazing Meteor'): -10, ('li', 'Spiritual Flame'): -16, ('li', 'Fire Weapon'): -7,
+        ('xz', 'Red Prime Soul Strike'): -24, ('xz', 'Launcher Soul Strike'): 3, ('xz', 'Essence Chain'): -3, ('zx', 'One-Shot (Last Star)'): 7, ('zx', 'Twisted Fate (Cards)'): 14,
+        ('qy', 'Hail of Bullets'): 3, ('qy', 'Shotgun + Double Tap'): -12, ('qy', 'All or Nothing Leap Chain'): 23, ('qs', 'Libra Warrior'): -22, ('qs', 'Striking Punch'): -24,
+        ('tao', 'Flower Sword Tao'): -24, ('tao', 'Fatal Bloom'): -5, ('tao', 'Feral Hunt Tao'): 20, ('tao', 'Swords Out'): -4, ('cp', 'Energy Blade'): -8, ('cp', 'Smoke Grenade'): 0, ('cp', 'Painkiller'): -4,
+        ('nona', 'Pistol Crit'): 5, ('nona', 'Strike Mode'): -1, ('nona', 'Mecha Drop'): 7, ('nona', 'Hardwood Missile'): 7, ('cj', 'Rage Morph Punch'): -7,
+        ('ab', 'Dual-Wield'): 2, ('ab', 'Unkillable Infinite Dual-Wield'): 14, ('ly', 'Presto Charged Shots'): -17, ('ly', 'Note Bubble Chain'): 18, ('ly', 'Sustained Presto Chord Engine'): -21,
+        ('lyn', 'Weapon Weak Spot'): -16, ('yoyo', 'Corrosion Staff (draft)'): -11, ('yoyo', 'Forest Spirit Swarm (draft)'): -4, ('yoyo', 'Leaf Essence Parasite'): -6,
+        ('momo', 'Ink Splash'): 4, ('momo', 'Ink Domain + Speed'): -1, ('momo', 'Drawing Come True'): -9, ('loong', 'Moonlit Launcher'): -3}
+NOTE = {('ll', 'Miasma Spam'): ' Counted from the first shot: the gun started late in the test.', ('li', 'Energy Draining'): ' The off-hand gun and one ascension were re-picked after that check.'}
+# tested 12/24 but the damage was too far from the prediction, or the test could not play the build: still Theoretical
+OFF = {('cj', 'Shadowbind Shotgun'): '41% less damage than predicted, with big swings between runs', ('zx', 'Falling Star (Curse Stack)'): '46% less damage than predicted',
+       ('loong', 'Meltpaint Crit Flight'): '46% more damage than predicted'}
+NOFAIR = {('ab', 'Explosive Weapon'), ('lyn', 'Frost Burial Reset'), ('lyn', 'Lethal Line'), ('xz', 'Weapon Boosting (Qi)')}
+def theorytxt(k):
+    t = 'Tuned in our fight simulator, then scored on random script runs (12/24). '
+    if k in OFF: return t + 'In game on a boss dummy it dealt %s, so treat it as theoretical.' % OFF[k]
+    return t + ('Our in-game test could not play it properly (the gun barely fired), so its damage is not confirmed.' if k in NOFAIR else 'Not tested in game.')
+def livetxt(k):
+    p = LIVE[k]; date = '12/23' if k[0] == 'li' or (k[0] == 'll' and k[1] != 'Miasma Spam') else '12/24'
+    r = 'the game matched the prediction.' if abs(p) < 1 else 'the game dealt %d%% %s damage than predicted.' % (abs(p), 'more' if p > 0 else 'less')
+    return 'Tuned in our fight simulator, then checked in game on a boss dummy (%s): ' % date + r + NOTE.get(k, '')
 CUT = {('ab', 'Meltpaint Reload Bombs'): 'Season 9'}
 RENAME = {('xz', 'Red Prime Soul Strike'): 'Bloody Drill Soul Strike'}
 TEXT = {('tao', 'Flower Sword Tao'): 'Fatal Bloom marks enemies, and every mark sends out flying swords. Thorny Bloom adds the sword hits back into the burst when the mark ends. Keep shooting: spent ammo builds Blade Heart.',
@@ -83,7 +106,7 @@ for k, v in PUB.items():
     sa = [TX.text('sigil', i, l)[0] for i, l in L['sigils']]; g1, g2 = GUN[L['weapon']], GUN[L['weapon2']]; gm, ex = L['inscriptions'][:2]
     if k in TEXT and b.get('only') == 9: b['t'] = TEXT[k]
     if k in RENAME: b['n0'], b['n'] = k[1], RENAME[k]
-    why = b['s9']['why'] if b['ev'] == 'checked' else 'Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.'
+    why = livetxt(k) if b['ev'] == 'checked' else theorytxt(k)
     rest = [x for x in ([] if b.get('only') == 9 and not b['bls'] else b['bls']) if key(x) != key(bn)]
     b['sig'] = [sa, cs]; b['gem'] = [GEM[gm]]
     pri = f"Guns: {g1} main, {g2} off-hand. Exclusive inscription to look for on {g1}: {EXC[ex]}."

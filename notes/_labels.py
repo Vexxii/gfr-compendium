@@ -9,10 +9,19 @@ PLAYED = {('loong', 'Star Pivot Toss'), ('loong', 'Moonburst Flight')}      # th
 CHECKED = {('ll', 'Drift Shard Sniper'), ('ll', 'Powerful Weapon (Sniper)'), ('ll', 'Chain Lightning'),
            ('li', 'Energy Draining'), ('li', 'Blazing Meteor'), ('li', 'Spiritual Flame'), ('li', 'Fire Weapon'),
            ('ab', 'Meltpaint Reload Bombs')}      # the last one: bench only, but the user rated it Bad, so it keeps that rating
+# 12/24 live check of the published builds (gfr-mod docs/parity/live-1224.md): only the ones within about 25% of the prediction
+CHECKED |= {('ll', 'Miasma Spam'), ('xz', 'Bloody Drill Soul Strike'), ('xz', 'Launcher Soul Strike'), ('xz', 'Essence Chain'),
+            ('zx', 'One-Shot (Last Star)'), ('zx', 'Twisted Fate (Cards)'), ('qy', 'Hail of Bullets'), ('qy', 'Shotgun + Double Tap'), ('qy', 'All or Nothing Leap Chain'),
+            ('qs', 'Libra Warrior'), ('qs', 'Striking Punch'), ('tao', 'Flower Sword Tao'), ('tao', 'Fatal Bloom'), ('tao', 'Feral Hunt Tao'), ('tao', 'Swords Out'),
+            ('cp', 'Energy Blade'), ('cp', 'Smoke Grenade'), ('cp', 'Painkiller'), ('nona', 'Pistol Crit'), ('nona', 'Strike Mode'), ('nona', 'Mecha Drop'), ('nona', 'Hardwood Missile'),
+            ('cj', 'Rage Morph Punch'), ('ab', 'Dual-Wield'), ('ab', 'Unkillable Infinite Dual-Wield'),
+            ('ly', 'Presto Charged Shots'), ('ly', 'Note Bubble Chain'), ('ly', 'Sustained Presto Chord Engine'), ('lyn', 'Weapon Weak Spot'),
+            ('yoyo', 'Corrosion Staff (draft)'), ('yoyo', 'Forest Spirit Swarm (draft)'), ('yoyo', 'Leaf Essence Parasite'),
+            ('momo', 'Ink Splash'), ('momo', 'Ink Domain + Speed'), ('momo', 'Drawing Come True'), ('loong', 'Moonlit Launcher')}
 have = {(b['h'], b['n']) for b in B}
 assert PLAYED | CHECKED <= have, (PLAYED | CHECKED) - have
 for b in B:
-    k = (b['h'], b['n']); b['ev'] = 'played' if k in PLAYED else 'checked' if k in CHECKED else 'theory'
+    k = (b['h'], b['n']); b['ev'] = 'played' if k in PLAYED else 'checked' if k in CHECKED and b.get('only') != 8 else 'theory'
     if b['r9'] not in RATED: b['r9'] = b['ev']
     assert b['ev'] != 'theory' or b['r9'] == 'theory', k      # a rated build must say how it was tested
     assert b['r9'] != 'played', k                              # a played build needs a rating
