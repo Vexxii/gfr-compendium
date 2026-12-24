@@ -13,6 +13,7 @@ GEM = {4838: 'CritX share', 4839: 'Element share', 4841: 'Spores', 13051: 'Magaz
 EXC = {4849: '+1 projectile', 4820: '+65% weapon damage against enemies under an elemental effect', 4889: '+15% total weapon damage per elemental effect triggered (up to 150%)',
        4883: 'crits have an 80% chance to summon a fire ball', 4884: 'crits have an 80% chance to summon a corrosion ball', 4891: '+10% Lucky Shot chance per projectile that hits (up to 150%)',
        4872: 'double projectiles on the next shot after hitting 2 targets', 4966: '+25% mark damage per detonation (up to 300%)', 4981: '+5% Lucky Shot chance per 10% Weapon Skill resource used',
+       13061: 'Weapon Skill damage gives +10% Lucky Shot chance for 2s, stacking up to 200%',
        13032: 'a spirit that hits enemies in a line', 13062: 'extra projectiles every 25 hits', 13076: 'faster fire rate during the weapon skill', 13084: '+50% total damage to enemies hit by hero skills',
        13146: '+2m explosion range and cannon ammo refunds', 13149: '+50% Lucky Shot chance and paint that reappears'}
 IDLE = {'Presto Charged Shots': ['Unending Melody'], 'Powerful Weapon (Sniper)': ['Thunderbolt Converter', 'Electric circuit'], 'Energy Draining': ['Nourishing Fire'],
@@ -44,20 +45,20 @@ PUB = {
  ('ly', 'Presto Charged Shots'): (0, DOT), ('ly', 'Sustained Presto Chord Engine'): (0, 'Over 80% of its damage is charged Firefly shots, so misses cost a lot.'), ('ly', 'Note Bubble Chain'): (0, 'Nearly all the damage is bubbles, so enemies must stay near them.'),
  ('loong', 'Star Pivot Toss'): None, ('loong', 'Moonburst Flight'): None, ('loong', 'Meltpaint Crit Flight'): (0, 'All of its damage is Meltpaint, and it needs crits to feed the weapon skill.'), ('loong', 'Moonlit Launcher'): (0, BULLET)}
 # 12/24: game damage vs prediction in % on a 30 s boss dummy, 2-3 runs each (gfr-mod docs/parity/live-1224.md)
-LIVE = {('ll', 'Drift Shard Sniper'): -6, ('ll', 'Powerful Weapon (Sniper)'): 2, ('ll', 'Chain Lightning'): -5, ('ll', 'Miasma Spam'): -21,
+LIVE = {('ll', 'Drift Shard Sniper'): -6, ('ll', 'Powerful Weapon (Sniper)'): 2, ('ll', 'Chain Lightning'): -5, ('ll', 'Miasma Spam'): -7,
         ('li', 'Energy Draining'): 10, ('li', 'Blazing Meteor'): -10, ('li', 'Spiritual Flame'): -16, ('li', 'Fire Weapon'): -7,
-        ('xz', 'Red Prime Soul Strike'): -24, ('xz', 'Launcher Soul Strike'): 3, ('xz', 'Essence Chain'): -3, ('zx', 'One-Shot (Last Star)'): 7, ('zx', 'Twisted Fate (Cards)'): 14,
-        ('qy', 'Hail of Bullets'): 3, ('qy', 'Shotgun + Double Tap'): -12, ('qy', 'All or Nothing Leap Chain'): 23, ('qs', 'Libra Warrior'): -22, ('qs', 'Striking Punch'): -24,
+        ('xz', 'Red Prime Soul Strike'): -22, ('xz', 'Weapon Boosting (Qi)'): -2, ('xz', 'Launcher Soul Strike'): 3, ('xz', 'Essence Chain'): -3, ('zx', 'One-Shot (Last Star)'): 7, ('zx', 'Twisted Fate (Cards)'): 14,
+        ('qy', 'Hail of Bullets'): 3, ('qy', 'Shotgun + Double Tap'): -12, ('qy', 'All or Nothing Leap Chain'): 23, ('qs', 'Libra Warrior'): -24,
         ('tao', 'Flower Sword Tao'): -24, ('tao', 'Fatal Bloom'): -5, ('tao', 'Feral Hunt Tao'): 20, ('tao', 'Swords Out'): -4, ('cp', 'Energy Blade'): -8, ('cp', 'Smoke Grenade'): 0, ('cp', 'Painkiller'): -4,
-        ('nona', 'Pistol Crit'): 5, ('nona', 'Strike Mode'): -1, ('nona', 'Mecha Drop'): 7, ('nona', 'Hardwood Missile'): 7, ('cj', 'Rage Morph Punch'): -7,
+        ('nona', 'Pistol Crit'): 5, ('nona', 'Strike Mode'): -1, ('nona', 'Mecha Drop'): 7, ('nona', 'Hardwood Missile'): 7, ('cj', 'Rage Morph Punch'): -7, ('cj', 'Shadowbind Shotgun'): 18,
         ('ab', 'Dual-Wield'): 2, ('ab', 'Unkillable Infinite Dual-Wield'): 14, ('ly', 'Presto Charged Shots'): -17, ('ly', 'Note Bubble Chain'): 18, ('ly', 'Sustained Presto Chord Engine'): -21,
-        ('lyn', 'Weapon Weak Spot'): -16, ('yoyo', 'Corrosion Staff (draft)'): -11, ('yoyo', 'Forest Spirit Swarm (draft)'): -4, ('yoyo', 'Leaf Essence Parasite'): -6,
+        ('lyn', 'Weapon Weak Spot'): -5, ('lyn', 'Lethal Line'): -4, ('lyn', 'Frost Burial Reset'): 25, ('yoyo', 'Corrosion Staff (draft)'): -11, ('yoyo', 'Forest Spirit Swarm (draft)'): -4, ('yoyo', 'Leaf Essence Parasite'): -6,
         ('momo', 'Ink Splash'): 4, ('momo', 'Ink Domain + Speed'): -1, ('momo', 'Drawing Come True'): -9, ('loong', 'Moonlit Launcher'): -3}
-NOTE = {('ll', 'Miasma Spam'): ' Counted from the first shot: the gun started late in the test.', ('li', 'Energy Draining'): ' The off-hand gun and one ascension were re-picked after that check.'}
+NOTE = {('li', 'Energy Draining'): ' The off-hand gun and one ascension were re-picked after that check.'}
 # tested 12/24 but the damage was too far from the prediction, or the test could not play the build: still Theoretical
-OFF = {('cj', 'Shadowbind Shotgun'): '41% less damage than predicted, with big swings between runs', ('zx', 'Falling Star (Curse Stack)'): '46% less damage than predicted',
+OFF = {('qs', 'Striking Punch'): '27% less damage than predicted', ('ab', 'Explosive Weapon'): 'about 30% less damage than predicted', ('zx', 'Falling Star (Curse Stack)'): '46% less damage than predicted',
        ('loong', 'Meltpaint Crit Flight'): '46% more damage than predicted'}
-NOFAIR = {('ab', 'Explosive Weapon'), ('lyn', 'Frost Burial Reset'), ('lyn', 'Lethal Line'), ('xz', 'Weapon Boosting (Qi)')}
+NOFAIR = set()   # 12/24 afternoon: the four builds here got fair runs after the bench fix (rot gun_beat)
 def theorytxt(k):
     t = 'Tuned in our fight simulator, then scored on random script runs (12/24). '
     if k in OFF: return t + 'In game on a boss dummy it dealt %s, so treat it as theoretical.' % OFF[k]

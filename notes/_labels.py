@@ -12,12 +12,14 @@ CHECKED = {('ll', 'Drift Shard Sniper'), ('ll', 'Powerful Weapon (Sniper)'), ('l
 # 12/24 live check of the published builds (gfr-mod docs/parity/live-1224.md): only the ones within about 25% of the prediction
 CHECKED |= {('ll', 'Miasma Spam'), ('xz', 'Bloody Drill Soul Strike'), ('xz', 'Launcher Soul Strike'), ('xz', 'Essence Chain'),
             ('zx', 'One-Shot (Last Star)'), ('zx', 'Twisted Fate (Cards)'), ('qy', 'Hail of Bullets'), ('qy', 'Shotgun + Double Tap'), ('qy', 'All or Nothing Leap Chain'),
-            ('qs', 'Libra Warrior'), ('qs', 'Striking Punch'), ('tao', 'Flower Sword Tao'), ('tao', 'Fatal Bloom'), ('tao', 'Feral Hunt Tao'), ('tao', 'Swords Out'),
+            ('qs', 'Libra Warrior'), ('tao', 'Flower Sword Tao'), ('tao', 'Fatal Bloom'), ('tao', 'Feral Hunt Tao'), ('tao', 'Swords Out'),
             ('cp', 'Energy Blade'), ('cp', 'Smoke Grenade'), ('cp', 'Painkiller'), ('nona', 'Pistol Crit'), ('nona', 'Strike Mode'), ('nona', 'Mecha Drop'), ('nona', 'Hardwood Missile'),
             ('cj', 'Rage Morph Punch'), ('ab', 'Dual-Wield'), ('ab', 'Unkillable Infinite Dual-Wield'),
             ('ly', 'Presto Charged Shots'), ('ly', 'Note Bubble Chain'), ('ly', 'Sustained Presto Chord Engine'), ('lyn', 'Weapon Weak Spot'),
             ('yoyo', 'Corrosion Staff (draft)'), ('yoyo', 'Forest Spirit Swarm (draft)'), ('yoyo', 'Leaf Essence Parasite'),
             ('momo', 'Ink Splash'), ('momo', 'Ink Domain + Speed'), ('momo', 'Drawing Come True'), ('loong', 'Moonlit Launcher')}
+# 12/24 afternoon: fair runs after the bench stopped resting clicked guns on every key press
+CHECKED |= {('xz', 'Weapon Boosting (Qi)'), ('cj', 'Shadowbind Shotgun'), ('lyn', 'Lethal Line'), ('lyn', 'Frost Burial Reset')}
 have = {(b['h'], b['n']) for b in B}
 assert PLAYED | CHECKED <= have, (PLAYED | CHECKED) - have
 for b in B:

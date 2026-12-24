@@ -1427,7 +1427,7 @@
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Our in-game test could not play it properly (the gun barely fired), so its damage is not confirmed.",
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). In game on a boss dummy it dealt about 30% less damage than predicted, so treat it as theoretical.",
     "pri": "Guns: Scorching Rounds main, Bloody Drill off-hand. Exclusive inscription to look for on Scorching Rounds: +15% total weapon damage per elemental effect triggered (up to 150%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Critical Sigil, Spell Combo, Quick Reload. Cloud Scripts: Primary Arcana, Weapon Boon, Secondary Arcana.",
     "so": 1,
     "core": 0,
@@ -3535,7 +3535,7 @@
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 21% less damage than predicted. Counted from the first shot: the gun started late in the test.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 7% less damage than predicted.",
     "pri": "Guns: Porcupine main, Bloody Drill off-hand. Exclusive inscription to look for on Porcupine: +65% weapon damage against enemies under an elemental effect. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, Meteor Sigil, Freeze Copy, All Haste, Copy Sigil. Cloud Scripts: All Haste, Haste Engine I, Slot Cooldown I, Double Echo I, Secondary Arcana, Primary Arcana, Spell Volley.",
     "so": 1,
     "core": 0,
@@ -4592,7 +4592,7 @@
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 24% less damage than predicted.",
+    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). In game on a boss dummy it dealt 27% less damage than predicted, so treat it as theoretical.",
     "pri": "Guns: Wolfbrush main, Aura of Venom off-hand. Exclusive inscription to look for on Wolfbrush: +50% total damage to enemies hit by hero skills. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Copy Sigil, Spell Combo. Cloud Scripts: All Haste, Secondary Arcana, Primary Arcana.",
     "so": 1,
     "core": 0,
@@ -4617,16 +4617,16 @@
     ],
     "risk": "You have to stay in melee range."
    },
-   "r9": "checked",
+   "r9": "theory",
    "prev": [
     "strong"
    ],
-   "ev": "checked",
+   "ev": "theory",
    "gem": [
     "Element share"
    ],
    "pub": 1,
-   "rk": 2.0
+   "rk": 2.36
   },
   {
    "h": "qs",
@@ -4865,7 +4865,7 @@
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 22% less damage than predicted.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 24% less damage than predicted.",
     "pri": "Guns: Argus main, Strike Wing off-hand. Exclusive inscription to look for on Argus: a spirit that hits enemies in a line. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Haste Engine I, Slot Cooldown I, Double Echo I, Slot Activation I, All Haste, High Velocity Combo, Spell Volley.",
     "so": 1,
     "core": 0,
@@ -5564,7 +5564,7 @@
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Our in-game test could not play it properly (the gun barely fired), so its damage is not confirmed.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 2% less damage than predicted.",
     "pri": "Guns: Hell main, Piercing Flame off-hand. Exclusive inscription to look for on Hell: +65% weapon damage against enemies under an elemental effect. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Double Echo I, Haste Engine I, Slot Cooldown I, Slot Activation I, All Haste, High Velocity Combo, Spell Volley.",
     "so": 1,
     "core": 0,
@@ -5589,14 +5589,14 @@
     ],
     "risk": "Most of its damage comes from the Bullet Rain Sigil, so it slows down a lot without haste or cooldown scripts. Each copy of Haste Engine I speeds it up."
    },
-   "r9": "theory",
+   "r9": "checked",
    "prev": [
     "ok"
    ],
    "gem": [
     "One shot magazine"
    ],
-   "ev": "theory",
+   "ev": "checked",
    "pub": 1,
    "rk": 2.03
   },
@@ -7572,19 +7572,19 @@
     [
      "Meteor Sigil",
      "Freeze Copy",
-     "Copy Sigil",
+     "Spirit-Burn Arcana",
      "Fire Mastery",
      "Spell Combo"
     ],
     [
-     "Spell Volley",
-     "Secondary Arcana",
-     "Primary Arcana"
+     "All Haste",
+     "Critical Refund",
+     "Spell Enhance"
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Our in-game test could not play it properly (the gun barely fired), so its damage is not confirmed.",
-    "pri": "Guns: Porcupine main, Illusion off-hand. Exclusive inscription to look for on Porcupine: +65% weapon damage against enemies under an elemental effect. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Copy Sigil, Fire Mastery, Spell Combo. Cloud Scripts: Spell Volley, Secondary Arcana, Primary Arcana.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 25% more damage than predicted.",
+    "pri": "Guns: Porcupine main, Storm Chaser off-hand. Exclusive inscription to look for on Porcupine: Weapon Skill damage gives +10% Lucky Shot chance for 2s, stacking up to 200%. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Freeze Copy, Spirit-Burn Arcana, Fire Mastery, Spell Combo. Cloud Scripts: All Haste, Critical Refund, Spell Enhance.",
     "so": 1,
     "core": 0,
     "asc": [
@@ -7598,26 +7598,26 @@
     ],
     "wpn": [
      "Porcupine",
-     "Illusion (off-hand)"
+     "Storm Chaser (off-hand)"
     ],
     "bls": [
-     "Crippling Torment (must)",
+     "Midas Talisman (must)",
      "Ultimate Execution",
      "Shiver in Bone",
      "Full of Flaws"
     ],
     "risk": "You have to hit Weak Spots; our score assumes 70% of shots do."
    },
-   "r9": "theory",
+   "r9": "checked",
    "prev": [
     "broken"
    ],
-   "ev": "theory",
+   "ev": "checked",
    "gem": [
-    "Spores"
+    "Magazine share"
    ],
    "pub": 1,
-   "rk": 1.03
+   "rk": 1.24
   },
   {
    "h": "lyn",
@@ -7848,18 +7848,17 @@
      "Lightning Sigil"
     ],
     [
-     "Double Echo I",
      "Haste Engine I",
+     "Double Echo I",
      "Slot Cooldown I",
-     "Yin-Yang Spell",
-     "All Haste",
-     "High Velocity Combo",
-     "Secondary Arcana"
+     "Critical Refund",
+     "Slot Activation I",
+     "Yin-Yang Spell"
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 16% less damage than predicted.",
-    "pri": "Guns: Tracker main, Piercing Flame off-hand. Exclusive inscription to look for on Tracker: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Double Echo I, Haste Engine I, Slot Cooldown I, Yin-Yang Spell, All Haste, High Velocity Combo, Secondary Arcana.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 5% less damage than predicted.",
+    "pri": "Guns: Tracker main, Piercing Flame off-hand. Exclusive inscription to look for on Tracker: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Haste Engine I, Double Echo I, Slot Cooldown I, Critical Refund, Slot Activation I, Yin-Yang Spell.",
     "so": 1,
     "core": 0,
     "asc": [
@@ -7892,7 +7891,7 @@
    ],
    "ev": "checked",
    "pub": 1,
-   "rk": 1.55
+   "rk": 1.05
   },
   {
    "h": "lyn",
@@ -9973,7 +9972,7 @@
     "Magazine share"
    ],
    "pub": 1,
-   "rk": 2.34
+   "rk": 2.72
   },
   {
    "h": "cj",
@@ -10095,7 +10094,7 @@
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). In game on a boss dummy it dealt 41% less damage than predicted, with big swings between runs, so treat it as theoretical.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 18% more damage than predicted.",
     "pri": "Guns: Argus main, Bone Dragon off-hand. Exclusive inscription to look for on Argus: a spirit that hits enemies in a line. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Weapon Sigil, Spell Combo. Cloud Scripts: Slot Cooldown I, Haste Engine I, Double Echo I, All Haste, Slot Activation I, High Velocity Combo, Spell Volley.",
     "so": 1,
     "core": 0,
@@ -10119,14 +10118,14 @@
     ],
     "risk": "Most of its damage comes from the Bullet Rain Sigil, so it slows down a lot without haste or cooldown scripts."
    },
-   "r9": "theory",
+   "r9": "checked",
    "prev": [
     "ok"
    ],
    "gem": [
     "One shot magazine"
    ],
-   "ev": "theory",
+   "ev": "checked",
    "pub": 1,
    "rk": 1.0
   },
@@ -11110,14 +11109,16 @@
      "Spell Surge"
     ],
     [
+     "Secondary Arcana",
      "High Velocity Combo",
-     "Double Echo I",
-     "Critical Refund"
+     "Spell Volley",
+     "Critical Refund",
+     "Primary Arcana"
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Our in-game test could not play it properly (the gun barely fired), so its damage is not confirmed.",
-    "pri": "Guns: Porcupine main, Strike Wing off-hand. Exclusive inscription to look for on Porcupine: +15% total weapon damage per elemental effect triggered (up to 150%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Spell Combo, Meteor Sigil, Spell Surge. Cloud Scripts: High Velocity Combo, Double Echo I, Critical Refund.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 4% less damage than predicted.",
+    "pri": "Guns: Porcupine main, Flowing Light off-hand. Exclusive inscription to look for on Porcupine: Weapon Skill damage gives +10% Lucky Shot chance for 2s, stacking up to 200%. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Spell Combo, Meteor Sigil, Spell Surge. Cloud Scripts: Secondary Arcana, High Velocity Combo, Spell Volley, Critical Refund, Primary Arcana.",
     "so": 1,
     "core": 0,
     "asc": [
@@ -11132,7 +11133,7 @@
     ],
     "wpn": [
      "Porcupine",
-     "Strike Wing (off-hand)"
+     "Flowing Light (off-hand)"
     ],
     "bls": [
      "Crippling Torment (must)",
@@ -11141,10 +11142,10 @@
     ],
     "risk": "You have to hit Weak Spots; our score assumes 70% of shots do."
    },
-   "r9": "theory",
-   "ev": "theory",
+   "r9": "checked",
+   "ev": "checked",
    "gem": [
-    "CritX share"
+    "Element share"
    ],
    "pub": 1,
    "rk": 1.0
@@ -11333,7 +11334,7 @@
    "t": "Soul Strike copies the held weapon's base damage, and Bloody Drill stacks bleed on top. It beat Red Prime in the same build.",
    "core": 2,
    "s9": {
-    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 24% less damage than predicted.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 22% less damage than predicted.",
     "pri": "Guns: Bloody Drill main, Strike Wing off-hand. Exclusive inscription to look for on Bloody Drill: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Slot Cooldown I, Haste Engine I, Double Echo I, Slot Activation I, All Haste, High Velocity Combo, Growth Cooldown.",
     "so": 1,
     "core": 0,
