@@ -10,7 +10,7 @@ CHECKED = {('ll', 'Drift Shard Sniper'), ('ll', 'Powerful Weapon (Sniper)'), ('l
            ('li', 'Energy Draining'), ('li', 'Blazing Meteor'), ('li', 'Spiritual Flame'), ('li', 'Fire Weapon'),
            ('ab', 'Meltpaint Reload Bombs')}      # the last one: bench only, but the user rated it Bad, so it keeps that rating
 # 12/24 live check of the published builds (gfr-mod docs/parity/live-1224.md): only the ones within about 25% of the prediction
-CHECKED |= {('ll', 'Miasma Spam'), ('xz', 'Bloody Drill Soul Strike'), ('xz', 'Launcher Soul Strike'), ('xz', 'Essence Chain'),
+CHECKED |= {('ll', 'Miasma Spam'), ('xz', 'Launcher Soul Strike'), ('xz', 'Essence Chain'),
             ('zx', 'One-Shot (Last Star)'), ('zx', 'Twisted Fate (Cards)'), ('qy', 'Hail of Bullets'), ('qy', 'Shotgun + Double Tap'), ('qy', 'All or Nothing Leap Chain'),
             ('qs', 'Libra Warrior'), ('tao', 'Flower Sword Tao'), ('tao', 'Fatal Bloom'), ('tao', 'Feral Hunt Tao'), ('tao', 'Swords Out'),
             ('cp', 'Energy Blade'), ('cp', 'Smoke Grenade'), ('cp', 'Painkiller'), ('nona', 'Pistol Crit'), ('nona', 'Strike Mode'), ('nona', 'Mecha Drop'), ('nona', 'Hardwood Missile'),
@@ -20,6 +20,8 @@ CHECKED |= {('ll', 'Miasma Spam'), ('xz', 'Bloody Drill Soul Strike'), ('xz', 'L
             ('momo', 'Ink Splash'), ('momo', 'Ink Domain + Speed'), ('momo', 'Drawing Come True'), ('loong', 'Moonlit Launcher')}
 # 12/24 afternoon: fair runs after the bench stopped resting clicked guns on every key press
 CHECKED |= {('xz', 'Weapon Boosting (Qi)'), ('cj', 'Shadowbind Shotgun'), ('cj', 'Vigour Immolation Gunner (draft)'), ('lyn', 'Lethal Line'), ('lyn', 'Frost Burial Reset')}
+# 12/25: rerun with spare charges; Bloody Drill Soul Strike dropped out (28% under over six runs)
+CHECKED |= {('zx', 'Falling Star (Curse Stack)'), ('qs', 'Striking Punch'), ('ab', 'Explosive Weapon')}
 have = {(b['h'], b['n']) for b in B}
 assert PLAYED | CHECKED <= have, (PLAYED | CHECKED) - have
 for b in B:
