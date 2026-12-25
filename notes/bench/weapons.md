@@ -46,7 +46,7 @@ Generated 2026-12-10 from the game's weapon table (benchdump/weapon.json, 77 wea
 | 1001 | **Sting** | 1508 | single | 9 |  |  |  | hold fire | |
 | 1001 | **Storm Chaser** | 1606 | auto | 80 |  |  |  | hold fire | |
 | 1001 | **Talisman** | 1212 | single | 2 |  | Fire / Corrosion / Lightning | Fires multiple talismans consecutively. Fire DMG|Corrosion DMG|Lightning DMG | hold fire | |
-| 1001 | **Tiger Cannon** | 1401 | single | 1 |  |  |  | TODO: tiger cannon fire mode | |
+| 1001 | **Tiger Cannon** | 1401 | single | 1 |  |  |  | one click per shot | |
 | 1001 | **Tracker** | 1017 | auto | 40 |  | Pulling Ability: Medium / Pulling Ability: Strong / Pulling Ability: Slight | Resource Cap:$num. Hold to auto-target marked enemies. Fire rate +50% during this time, and every 5 shots fire an extra projectile that causes slow effect | hold fire | |
 | 1001 | **Wheel Saw** | 1310 | single | 5 |  |  | Fire a saw blade that deals continuous DMG and complete reload | hold fire | |
 | 1001 | **Wild Hunt** | 1306 | down_up | 2 |  |  |  | hold fire | |

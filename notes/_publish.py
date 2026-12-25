@@ -40,7 +40,7 @@ PUB = {
  ('nona', 'Strike Mode'): (0, DOT), ('nona', 'Pistol Crit'): (0, BULLET), ('nona', 'Hardwood Missile'): (0, 'Three quarters of the damage is missiles, and only All Haste speeds it up much.'), ('nona', 'Mecha Drop'): ('Mecha Drop + Suicide Device', DOT),
  ('lyn', 'Frost Burial Reset'): (0, 'You have to hit Weak Spots; our score assumes 70% of shots do.'), ('lyn', 'Lethal Line'): (0, 'You have to hit Weak Spots; our score assumes 70% of shots do.'), ('lyn', 'Weapon Weak Spot'): (0, 'Over half its damage comes from the Bullet Rain Sigil.'),
  ('momo', 'Ink Splash'): (0, SCR), ('momo', 'Drawing Come True'): (0, SCR), ('momo', 'Ink Domain + Speed'): (0, SCR),
- ('cj', 'Shadowbind Shotgun'): (0, BULLET), ('cj', 'Rage Morph Punch'): (0, DOT),
+ ('cj', 'Shadowbind Shotgun'): (0, BULLET), ('cj', 'Vigour Immolation Gunner (draft)'): (0, BULLET), ('cj', 'Rage Morph Punch'): (0, DOT),
  ('yoyo', 'Forest Spirit Swarm (draft)'): (0, 'Takes 250 summons to get its big spirits, so it starts slowly.'), ('yoyo', 'Corrosion Staff (draft)'): (0, DOT), ('yoyo', 'Leaf Essence Parasite'): (0, DOT),
  ('ly', 'Presto Charged Shots'): (0, DOT), ('ly', 'Sustained Presto Chord Engine'): (0, 'Over 80% of its damage is charged Firefly shots, so misses cost a lot.'), ('ly', 'Note Bubble Chain'): (0, 'Nearly all the damage is bubbles, so enemies must stay near them.'),
  ('loong', 'Star Pivot Toss'): None, ('loong', 'Moonburst Flight'): None, ('loong', 'Meltpaint Crit Flight'): (0, 'All of its damage is Meltpaint, and it needs crits to feed the weapon skill.'), ('loong', 'Moonlit Launcher'): (0, BULLET)}
@@ -50,7 +50,7 @@ LIVE = {('ll', 'Drift Shard Sniper'): -6, ('ll', 'Powerful Weapon (Sniper)'): 2,
         ('xz', 'Red Prime Soul Strike'): -22, ('xz', 'Weapon Boosting (Qi)'): -2, ('xz', 'Launcher Soul Strike'): 3, ('xz', 'Essence Chain'): -3, ('zx', 'One-Shot (Last Star)'): 7, ('zx', 'Twisted Fate (Cards)'): 14,
         ('qy', 'Hail of Bullets'): 3, ('qy', 'Shotgun + Double Tap'): -12, ('qy', 'All or Nothing Leap Chain'): 23, ('qs', 'Libra Warrior'): -24,
         ('tao', 'Flower Sword Tao'): -24, ('tao', 'Fatal Bloom'): -5, ('tao', 'Feral Hunt Tao'): 20, ('tao', 'Swords Out'): -4, ('cp', 'Energy Blade'): -8, ('cp', 'Smoke Grenade'): 0, ('cp', 'Painkiller'): -4,
-        ('nona', 'Pistol Crit'): 5, ('nona', 'Strike Mode'): -1, ('nona', 'Mecha Drop'): 7, ('nona', 'Hardwood Missile'): 7, ('cj', 'Rage Morph Punch'): -7, ('cj', 'Shadowbind Shotgun'): 18,
+        ('nona', 'Pistol Crit'): 5, ('nona', 'Strike Mode'): -1, ('nona', 'Mecha Drop'): 7, ('nona', 'Hardwood Missile'): 7, ('cj', 'Rage Morph Punch'): -7, ('cj', 'Shadowbind Shotgun'): 16, ('cj', 'Vigour Immolation Gunner (draft)'): -17,
         ('ab', 'Dual-Wield'): 2, ('ab', 'Unkillable Infinite Dual-Wield'): 14, ('ly', 'Presto Charged Shots'): -17, ('ly', 'Note Bubble Chain'): 18, ('ly', 'Sustained Presto Chord Engine'): -21,
         ('lyn', 'Weapon Weak Spot'): -5, ('lyn', 'Lethal Line'): -4, ('lyn', 'Frost Burial Reset'): 25, ('yoyo', 'Corrosion Staff (draft)'): -11, ('yoyo', 'Forest Spirit Swarm (draft)'): -4, ('yoyo', 'Leaf Essence Parasite'): -6,
         ('momo', 'Ink Splash'): 4, ('momo', 'Ink Domain + Speed'): -1, ('momo', 'Drawing Come True'): -9, ('loong', 'Moonlit Launcher'): -3}

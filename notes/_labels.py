@@ -19,7 +19,7 @@ CHECKED |= {('ll', 'Miasma Spam'), ('xz', 'Bloody Drill Soul Strike'), ('xz', 'L
             ('yoyo', 'Corrosion Staff (draft)'), ('yoyo', 'Forest Spirit Swarm (draft)'), ('yoyo', 'Leaf Essence Parasite'),
             ('momo', 'Ink Splash'), ('momo', 'Ink Domain + Speed'), ('momo', 'Drawing Come True'), ('loong', 'Moonlit Launcher')}
 # 12/24 afternoon: fair runs after the bench stopped resting clicked guns on every key press
-CHECKED |= {('xz', 'Weapon Boosting (Qi)'), ('cj', 'Shadowbind Shotgun'), ('lyn', 'Lethal Line'), ('lyn', 'Frost Burial Reset')}
+CHECKED |= {('xz', 'Weapon Boosting (Qi)'), ('cj', 'Shadowbind Shotgun'), ('cj', 'Vigour Immolation Gunner (draft)'), ('lyn', 'Lethal Line'), ('lyn', 'Frost Burial Reset')}
 have = {(b['h'], b['n']) for b in B}
 assert PLAYED | CHECKED <= have, (PLAYED | CHECKED) - have
 for b in B:

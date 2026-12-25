@@ -8673,18 +8673,18 @@
      "Lightning Sigil"
     ],
     [
-     "Haste Engine I",
      "Slot Cooldown I",
+     "Haste Engine I",
      "Double Echo I",
-     "Slot Activation I",
      "All Haste",
+     "Slot Activation I",
      "High Velocity Combo",
      "Spell Volley"
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). Not tested in game.",
-    "pri": "Guns: Red Prime main, Strike Wing off-hand. Exclusive inscription to look for on Red Prime: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Haste Engine I, Slot Cooldown I, Double Echo I, Slot Activation I, All Haste, High Velocity Combo, Spell Volley.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 17% less damage than predicted.",
+    "pri": "Guns: Tiger Cannon main, Bloody Drill off-hand. Exclusive inscription to look for on Tiger Cannon: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Slot Cooldown I, Haste Engine I, Double Echo I, All Haste, Slot Activation I, High Velocity Combo, Spell Volley.",
     "so": 1,
     "core": 0,
     "asc": [
@@ -8698,8 +8698,8 @@
      "Spirit Flow"
     ],
     "wpn": [
-     "Red Prime",
-     "Strike Wing (off-hand)"
+     "Tiger Cannon",
+     "Bloody Drill (off-hand)"
     ],
     "bls": [
      "Vigour Immolation (must)",
@@ -8708,11 +8708,13 @@
     ],
     "risk": "Most of its damage comes from the Bullet Rain Sigil, so it slows down a lot without haste or cooldown scripts."
    },
-   "r9": "theory",
+   "r9": "checked",
    "gem": [
-    "CritX share"
+    "One shot magazine"
    ],
-   "ev": "theory"
+   "ev": "checked",
+   "pub": 1,
+   "rk": 2.25
   },
   {
    "h": "cj",
@@ -9972,7 +9974,7 @@
     "Magazine share"
    ],
    "pub": 1,
-   "rk": 2.72
+   "rk": 3.13
   },
   {
    "h": "cj",
@@ -10084,9 +10086,9 @@
      "Spell Combo"
     ],
     [
-     "Slot Cooldown I",
      "Haste Engine I",
      "Double Echo I",
+     "Slot Cooldown I",
      "All Haste",
      "Slot Activation I",
      "High Velocity Combo",
@@ -10094,8 +10096,8 @@
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 18% more damage than predicted.",
-    "pri": "Guns: Argus main, Bone Dragon off-hand. Exclusive inscription to look for on Argus: a spirit that hits enemies in a line. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Weapon Sigil, Spell Combo. Cloud Scripts: Slot Cooldown I, Haste Engine I, Double Echo I, All Haste, Slot Activation I, High Velocity Combo, Spell Volley.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 16% more damage than predicted.",
+    "pri": "Guns: Argus main, Bone Dragon off-hand. Exclusive inscription to look for on Argus: a spirit that hits enemies in a line. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Weapon Sigil, Spell Combo. Cloud Scripts: Haste Engine I, Double Echo I, Slot Cooldown I, All Haste, Slot Activation I, High Velocity Combo, Spell Volley.",
     "so": 1,
     "core": 0,
     "asc": [
