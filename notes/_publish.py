@@ -57,7 +57,8 @@ LIVE = {('ll', 'Drift Shard Sniper'): -6, ('ll', 'Powerful Weapon (Sniper)'): 2,
 # 12/25: rerun after the test script learned to use spare skill charges (gfr-mod docs/parity/live-1225.md)
 D25 = {('qy', 'All or Nothing Leap Chain'), ('tao', 'Flower Sword Tao'), ('tao', 'Fatal Bloom'), ('tao', 'Swords Out'), ('nona', 'Strike Mode'), ('nona', 'Hardwood Missile'), ('ly', 'Note Bubble Chain'), ('ly', 'Sustained Presto Chord Engine'),
        ('lyn', 'Lethal Line'), ('lyn', 'Frost Burial Reset'), ('yoyo', 'Forest Spirit Swarm (draft)'), ('yoyo', 'Leaf Essence Parasite'), ('xz', 'Essence Chain'), ('zx', 'Falling Star (Curse Stack)'), ('qs', 'Striking Punch')}
-NOTE = {('li', 'Energy Draining'): ' The off-hand gun and one ascension were re-picked after that check.'}
+NOTE = {('li', 'Energy Draining'): ' The off-hand gun and one ascension were re-picked after that check.',
+        ('yoyo', 'Corrosion Staff (draft)'): ' One sigil was swapped for Spell Combo after that check.'}
 # tested 12/24 but the damage was too far from the prediction, or the test could not play the build: still Theoretical
 OFF = {('xz', 'Red Prime Soul Strike'): '28% less damage than predicted over six runs',
        ('loong', 'Meltpaint Crit Flight'): 'about 38% more damage than predicted'}

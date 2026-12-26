@@ -205,7 +205,7 @@ SIG = json.load(open('C:/dev/GFR Compendium/notes/s9_sigils.json', encoding='utf
 SA, CS = set(SIG['sigil_arts']), set(SIG['cloud_scripts'])
 PLAN = {
  'Weapon': (['Weapon Sigil', 'Crit Damage Talisman', 'Level Talisman'], ['Weapon Boon', 'Boon Extension', 'Magazine Arcana']),
- 'Primary skill': (['Magic Enhance', 'Mana Haste', 'Spell Refresh'], ['Primary Haste', 'Primary Enhance', 'Primary Arcana']),
+ 'Primary skill': (['Magic Enhance', 'Spell Combo', 'Spell Refresh'], ['Primary Haste', 'Primary Enhance', 'Primary Arcana']),
  'Secondary skill': (['Spirit Enhance', 'Spirit Recovery', 'Spirit-Burn Arcana'], ['Spirit Reserve', 'Secondary Arcana', 'Boon Extension']),
  'Season skill': (['Skill Sigil', 'Inner Force Recovery', 'Meteor Sigil'], ['Spell Enhance', 'Growth Cooldown', 'Rapid Cooldown']),
  'Other': (['Skill Sigil', 'Inner Force Recovery', 'Meteor Sigil'], ['Spell Enhance', 'Growth Cooldown', 'Rapid Cooldown']),
@@ -248,7 +248,7 @@ for b in B:
         src = SIG['sigil_arts'].get(n) or SIG['cloud_scripts'][n]
         t = ('Season 9 Sigil Art (level 3): ' if n in SA else 'Season 9 Cloud Script: ') + sigtxt(src)
         d['desc'][k] = t + (' Season 8 Soul Jade: ' + d['desc'][k] if k in d['desc'] else '')
-d['season']['facts'].insert(2, 'The game text lists 60 Sigil Arts and 150 Cloud Scripts. Sigil Arts trigger on a cooldown; Cloud Scripts modify them by family (Spell, Boon, Fury/Rage, Yin-Yang, Freeze) or by slot position (Chain Release, Double Echo, Linked Engine). Full list: notes/season9-sigils.md in the repo.')
+d['season']['facts'].insert(2, '50 Sigil Arts and about 120 Cloud Scripts can drop. Sigil Arts trigger on a cooldown; Cloud Scripts modify them by family (Spell, Boon, Fury/Rage, Yin-Yang, Freeze) or by slot position (Chain Release, Double Echo, Linked Engine). Full list: notes/season9-sigils.md in the repo.')
 d['season']['watch'][1] = 'Boon Sigil Arts (Weapon Sigil, Skill Sigil, Magic Enhance, Spirit Enhance) stack to 30 and overflow into a second bonus. Boon Extension and Yin-Yang Boon make them last longer.'
 
 # Season 9 is a new season (user, 2026-12-08): known builds (wiki or community) -> untested, since nobody has

@@ -408,5 +408,19 @@
 "lingeringecho": "game:lingeringecho",
 "unbiddennotes": "game:unbiddennotes",
 "prestorain": "game:prestorain",
-"sustainedpresto": "game:sustainedpresto"
+"sustainedpresto": "game:sustainedpresto",
+"sigil_weapon": "game:sigil_weapon",
+"sigil_primary": "game:sigil_primary",
+"sigil_secondary": "game:sigil_secondary",
+"sigil_boon": "game:sigil_boon",
+"sigil_spell": "game:sigil_spell",
+"sigil_haste": "game:sigil_haste",
+"script_weapon": "game:script_weapon",
+"script_haste": "game:script_haste",
+"script_primary": "game:script_primary",
+"script_secondary": "game:script_secondary",
+"script_boon": "game:script_boon",
+"script_spell": "game:script_spell",
+"hero_ly": "game:hero_ly",
+"hero_loong": "game:hero_loong"
 }

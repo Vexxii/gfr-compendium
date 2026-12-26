@@ -840,7 +840,7 @@
    "sig": [
     [
      "Magic Enhance",
-     "Mana Haste",
+     "Spell Combo",
      "Spell Refresh"
     ],
     [
@@ -851,7 +851,7 @@
    ],
    "s9": {
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "pri": "Sigil Arts: Magic Enhance, Spell Combo, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "theory",
    "prev": [
@@ -4221,7 +4221,7 @@
    "sig": [
     [
      "Magic Enhance",
-     "Mana Haste",
+     "Spell Combo",
      "Spell Refresh"
     ],
     [
@@ -4232,7 +4232,7 @@
    ],
    "s9": {
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "pri": "Sigil Arts: Magic Enhance, Spell Combo, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "theory",
    "prev": [
@@ -4342,7 +4342,7 @@
    "sig": [
     [
      "Magic Enhance",
-     "Mana Haste",
+     "Spell Combo",
      "Spell Refresh"
     ],
     [
@@ -4353,7 +4353,7 @@
    ],
    "s9": {
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "pri": "Sigil Arts: Magic Enhance, Spell Combo, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "theory",
    "prev": [
@@ -4467,7 +4467,7 @@
    "sig": [
     [
      "Magic Enhance",
-     "Mana Haste",
+     "Spell Combo",
      "Spell Refresh"
     ],
     [
@@ -4478,7 +4478,7 @@
    ],
    "s9": {
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "pri": "Sigil Arts: Magic Enhance, Spell Combo, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "theory",
    "prev": [
@@ -4733,7 +4733,7 @@
    "sig": [
     [
      "Magic Enhance",
-     "Mana Haste",
+     "Spell Combo",
      "Spell Refresh"
     ],
     [
@@ -4744,7 +4744,7 @@
    ],
    "s9": {
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "pri": "Sigil Arts: Magic Enhance, Spell Combo, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "theory",
    "prev": [
@@ -7724,7 +7724,7 @@
    "sig": [
     [
      "Magic Enhance",
-     "Mana Haste",
+     "Spell Combo",
      "Spell Refresh"
     ],
     [
@@ -7735,7 +7735,7 @@
    ],
    "s9": {
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "pri": "Sigil Arts: Magic Enhance, Spell Combo, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "theory",
    "prev": [
@@ -8818,7 +8818,7 @@
    "sig": [
     [
      "Magic Enhance",
-     "Mana Haste",
+     "Spell Combo",
      "Spell Refresh"
     ],
     [
@@ -8829,7 +8829,7 @@
    ],
    "s9": {
     "why": "Our pick from the Season 9 game text, untested: boon Sigil Arts for this build's damage type, and Cloud Scripts that extend or refresh them.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "pri": "Sigil Arts: Magic Enhance, Spell Combo, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "r9": "theory",
    "ev": "theory"
@@ -8939,7 +8939,7 @@
      "Meteor Sigil",
      "Spell Refresh",
      "Spirit-Burn Arcana",
-     "Mana Haste",
+     "Spell Combo",
      "Magic Enhance"
     ],
     [
@@ -8953,8 +8953,8 @@
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 11% less damage than predicted.",
-    "pri": "Guns: Phoenix Roar main, Lightning Ksana off-hand. Exclusive inscription to look for on Phoenix Roar: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Spell Refresh, Spirit-Burn Arcana, Mana Haste, Magic Enhance. Cloud Scripts: All Haste, Secondary Arcana, Primary Arcana, Double Echo I, Slot Activation V, Magazine Arcana, Growth Cooldown.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 11% less damage than predicted. One sigil was swapped for Spell Combo after that check.",
+    "pri": "Guns: Phoenix Roar main, Lightning Ksana off-hand. Exclusive inscription to look for on Phoenix Roar: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Spell Refresh, Spirit-Burn Arcana, Spell Combo, Magic Enhance. Cloud Scripts: All Haste, Secondary Arcana, Primary Arcana, Double Echo I, Slot Activation V, Magazine Arcana, Growth Cooldown.",
     "so": 1,
     "core": 0,
     "asc": [
@@ -8984,7 +8984,7 @@
    ],
    "ev": "checked",
    "pub": 1,
-   "rk": 1.42
+   "rk": 1.36
   },
   {
    "h": "yoyo",
@@ -11285,7 +11285,7 @@
    "core": 0,
    "s9": {
     "why": "Official: marks and the Enhanced buff cover all summons within 25m.",
-    "pri": "The exclusive inscription refunds energy per summon hit, so more Leaf Spirits means more Enhanced uptime. Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "pri": "The exclusive inscription refunds energy per summon hit, so more Leaf Spirits means more Enhanced uptime. Sigil Arts: Magic Enhance, Spell Combo, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "only": 9,
    "id": "yoyo-wolfbrush-summon-army",
@@ -11293,7 +11293,7 @@
    "sig": [
     [
      "Magic Enhance",
-     "Mana Haste",
+     "Spell Combo",
      "Spell Refresh"
     ],
     [
@@ -13513,14 +13513,14 @@
    "ascnote": "From the 12/8 game text. Our pick order, untested.",
    "s9": {
     "why": "Both damage blessings stack on the same flight window. Tested with both Moon Detonation and Moonfall. Primary skill cooldown is a must. It is a slow roll: the build takes a long time to scale.",
-    "pri": "Sigil Arts: Magic Enhance, Mana Haste, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
+    "pri": "Sigil Arts: Magic Enhance, Spell Combo, Spell Refresh. Cloud Scripts: Primary Haste, Primary Enhance, Primary Arcana."
    },
    "only": 9,
    "chk": "Season 9 launch notes, Dec 8 2026",
    "sig": [
     [
      "Magic Enhance",
-     "Mana Haste",
+     "Spell Combo",
      "Spell Refresh"
     ],
     [
@@ -14179,7 +14179,7 @@
   "facts": [
    "Live December 8. Season 8 (Myriad Souls) ended; older seasons are still playable from the Season panel in the Ready room.",
    "Wonder Sigils is only on Nightmare and Reincarnation. Collect Sigil Arts and Cloud Scripts during the run and pair them for effects, while fighting enhanced Special enemies.",
-   "The game text lists 60 Sigil Arts and 150 Cloud Scripts. Sigil Arts trigger on a cooldown; Cloud Scripts modify them by family (Spell, Boon, Fury/Rage, Yin-Yang, Freeze) or by slot position (Chain Release, Double Echo, Linked Engine). Full list: notes/season9-sigils.md in the repo.",
+   "50 Sigil Arts and about 120 Cloud Scripts can drop. Sigil Arts trigger on a cooldown; Cloud Scripts modify them by family (Spell, Boon, Fury/Rage, Yin-Yang, Freeze) or by slot position (Chain Release, Double Echo, Linked Engine). Full list: notes/season9-sigils.md in the repo.",
    "Lunar Melody DLC: Lang Yao (Ensemble, Chord Strike; charged weapons and Note Bubbles) and Loong (Wind Rider flight, Star Toss; launchers and explosion range).",
    "New weapons: Firefly (charged laser ejector, dual-wield), Red Prime (sniper; Artillery Form always crits), Wolfbrush (staff; General Wolf buffs all summons), Meltpaint (SMG, dual-wield; reload throws an exploding magazine).",
    "Act 5 Ancient Emberreach opens after the Act 4 boss. Enemy and terrain damage stacks Scorch; clearing Act 5 ends the run (no more Endless Journey or Boundless Dream). Final boss: Zhulong.",
@@ -16991,5 +16991,207 @@
     "Per 1500 [Moon Radiance] consumed, +33% chance for Launcher Exclusive Inscriptions and +33% [Moonburst] charge speed (up to 3 stacks)"
    ]
   ]
+ },
+ "sg": {
+  "a": {
+   "bulletrainsigil": [
+    "weapon",
+    "Season 9 Sigil Art (level 3): Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 200% primary Weapon DMG."
+   ],
+   "allhaste": [
+    "haste",
+    "Season 9 Sigil Art (level 3): Grants all Sigil Arts Yin-Yang. Yin: Adjacent Sigil Arts gain Haste for 4s, and itself and adjacent Sigil Arts switch to Yang. Yang: All other Sigil Arts switch to Yang and gain Haste for 8s."
+   ],
+   "freezecopy": [
+    "haste",
+    "Season 9 Sigil Art (level 3): Triggers the Sigil Art on the left 2 times, and self gains Freeze for 10s."
+   ],
+   "spellcombo": [
+    "boon",
+    "Season 9 Sigil Art (level 3): 30% chance (non-stackable) for Skills and Spell Sigil Arts to deal 1 extra instance of DMG for 12s."
+   ],
+   "copysigil": [
+    "haste",
+    "Season 9 Sigil Art (level 3): Randomly activates 2 equipped non-Special Sigil Arts."
+   ],
+   "spiritenhance": [
+    "secondary",
+    "Season 9 Sigil Art (level 3): Secondary Skill DMG +12% (up to 30 stacks), lasting 12s. Every 3 overflow stacks grant a fixed 1% chance to Refund the cost when casting a Secondary Skill (up to 70%)."
+   ],
+   "spiritrecovery": [
+    "secondary",
+    "Season 9 Sigil Art (level 3): (Non-stackable) Recovers 1 Secondary Skill use every 2s for 10s. Gains Freeze for 12s."
+   ],
+   "firemastery": [
+    "boon",
+    "Season 9 Sigil Art (level 3): +50% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Fire Element counter effect."
+   ],
+   "meteorsigil": [
+    "spell",
+    "Season 9 Sigil Art (level 3): Summons 1 Meteor projectile, which explodes on hitting an enemy, dealing (1800+540*Ascension Level) Fire DMG to enemies within 4m."
+   ],
+   "spiritburnarcana": [
+    "secondary",
+    "Season 9 Sigil Art (level 3): Costs 1 Secondary Skill use and gains 1 stack (up to 20 stacks). Actively using the Secondary Skill consumes all stacks, each stack grants +20% Secondary Skill DMG for 2s."
+   ],
+   "skillsigil": [
+    "boon",
+    "Season 9 Sigil Art (level 3): +50% Skill DMG (up to 30 stacks) for 12s. Every 1 stack of overflow stacks grants a fixed +1% Spell Combo chance."
+   ],
+   "innerforcerecovery": [
+    "primary",
+    "Season 9 Sigil Art (level 3): Restores 3% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +8% skill DMG."
+   ],
+   "magicenhance": [
+    "primary",
+    "Season 9 Sigil Art (level 3): +12% Primary Skill DMG (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)."
+   ],
+   "spellrefresh": [
+    "primary",
+    "Season 9 Sigil Art (level 3): 3% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 3)."
+   ],
+   "critdamagetalisman": [
+    "weapon",
+    "Season 9 Sigil Art (level 3): +0.4x CritX (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed 1% chance to Crit on shot."
+   ],
+   "criticalsigil": [
+    "weapon",
+    "Season 9 Sigil Art (level 3): (Non-stackable) Weapon DMG has a 30% chance to Critical, lasts 12s."
+   ],
+   "quickreload": [
+    "weapon",
+    "Season 9 Sigil Art (level 3): +20% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed -1% Reload Time (up to 50%)."
+   ],
+   "weaponsigil": [
+    "weapon",
+    "Season 9 Sigil Art (level 3): +50% Weapon DMG (up to 30 stacks) for 12s. Every 1 excess stack grants a fixed +3% Lucky Shot Chance."
+   ],
+   "leveltalisman": [
+    "weapon",
+    "Season 9 Sigil Art (level 3): +3 temporary Weapon Levels (up to 30 stacks) for 12s. Each overflow stack grants a fixed +5% Weapon DMG."
+   ],
+   "spikesigil": [
+    "spell",
+    "Season 9 Sigil Art (level 3): Stores 2 Corrosive Spikes (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (900+270*Ascension Level) Corrosion DMG."
+   ],
+   "corrosionmastery": [
+    "boon",
+    "Season 9 Sigil Art (level 3): +50% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Corrosive Element counter effect."
+   ],
+   "lightningsigil": [
+    "spell",
+    "Season 9 Sigil Art (level 3): Fires 1 Lightning projectile at the nearest enemy, dealing (800+240*Ascension Level) Lightning DMG."
+   ],
+   "sigilcombo": [
+    "haste",
+    "Season 9 Sigil Art (level 3): The next 1 other Sigil Art triggered gains 2 stacks of temporary Multiple Release (capacity up to 6)."
+   ],
+   "spiritsigil": [
+    "secondary",
+    "Season 9 Sigil Art (level 3): Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 80% Final DMG."
+   ],
+   "lightningmastery": [
+    "boon",
+    "Season 9 Sigil Art (level 3): +50% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Lightning Element counter effect."
+   ],
+   "spellsurge": [
+    "spell",
+    "Season 9 Sigil Art (level 3): +40% Spell Sigil Art DMG (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed +1% Spell Sigil Art Projectiles."
+   ]
+  },
+  "c": {
+   "hasteenginei": [
+    "haste",
+    "Season 9 Cloud Script: Haste effect obtained by the Sigil Art in slot 1 increased by X% (each copy of this Cloud Script additionally increases Haste effect by 100%)."
+   ],
+   "slotcooldowni": [
+    "haste",
+    "Season 9 Cloud Script: Sigil Art in slot 1 CD -X%."
+   ],
+   "allhaste": [
+    "haste",
+    "Season 9 Cloud Script: Haste effect of all Sigil Arts +100%, and Obtain 2s of Haste when triggered."
+   ],
+   "doubleechoi": [
+    "haste",
+    "Season 9 Cloud Script: When the Sigil Art in slot 1 triggers, has a X% chance to gain 1 stack of temporary Multiple Release (+50% chance per 1 of this Cloud Script)."
+   ],
+   "primaryarcana": [
+    "haste",
+    "Season 9 Cloud Script: When using the Primary Skill, all Sigil Arts gain Xs of Haste (Cooldown 5s) (Haste duration +10s for each Cloud Script)."
+   ],
+   "growthcooldown": [
+    "haste",
+    "Season 9 Cloud Script: All Sigil Arts' CD -15%, an extra -0.1% per Sigil Art triggered (up to an extra -10%), Reset when switching stages."
+   ],
+   "highvelocitycombo": [
+    "haste",
+    "Season 9 Cloud Script: Sigil Arts with a base CD of 6s or less have a X% chance to gain 1 temporary stack of Multiple Release when triggered (per copy of this Cloud Script, the chance to gain a temporary Multiple Release is additionally increased by 35%)."
+   ],
+   "spiritreserve": [
+    "secondary",
+    "Season 9 Cloud Script: Per 3 Cloud Scripts carried, Secondary Skill capacity +X (per copy of this Cloud Script, Secondary Skill capacity +1)."
+   ],
+   "secondaryarcana": [
+    "haste",
+    "Season 9 Cloud Script: When using the Secondary Skill, all Sigil Arts gain Xs of Haste (Cooldown 1s) (Haste duration +2s for each Cloud Script)."
+   ],
+   "elementalorb": [
+    "boon",
+    "Season 9 Cloud Script: When inflicting an Elemental Effect, triggers X Elemental Orbs of the same Element, with a 5s CD; after triggering an Element Sigil Art, the CD is immediately Reset (per copy of this Cloud Script, +1 Elemental Orb generated on trigger)."
+   ],
+   "spellvolley": [
+    "spell",
+    "Season 9 Cloud Script: Spell Sigil Art Projectiles +X% (Each Cloud Script of this kind grants an extra 10% Projectiles)."
+   ],
+   "spellenhance": [
+    "spell",
+    "Season 9 Cloud Script: All Spell Sigil Arts equally share a X% DMG Bonus (per Cloud Script of this type, an extra +50% DMG)."
+   ],
+   "rapidcooldown": [
+    "haste",
+    "Season 9 Cloud Script: Sigil Art CD reduced by X% (per Cloud Script of this type, an extra -5% CD)."
+   ],
+   "primaryhaste": [
+    "primary",
+    "Season 9 Cloud Script: Per Cloud Script carried, Primary Skill CD -X% (up to 60%) (Each Cloud Script of this kind grants an extra 1% CD reduction)."
+   ],
+   "primaryenhance": [
+    "primary",
+    "Season 9 Cloud Script: Each time 1 Sigil Art is Refunded or Hasted, Primary Skill DMG +X%, lasting 5s (up to X%) (+2.5% Primary Skill DMG and +50% bonus limit per copy of this Cloud Script)."
+   ],
+   "criticalrefund": [
+    "haste",
+    "Season 9 Cloud Script: On Critical hit, a random Sigil Art Refunds Xs of CD (CD 1s) (For each of this Cloud Script, additionally Refund 1s)."
+   ],
+   "slotactivationv": [
+    "haste",
+    "Season 9 Cloud Script: Sigil Art in slot 5 gains 1 stack of Multiple Release."
+   ],
+   "slotactivationi": [
+    "haste",
+    "Season 9 Cloud Script: Sigil Art in slot 1 gains 1 stack of Multiple Release."
+   ],
+   "weaponboon": [
+    "weapon",
+    "Season 9 Cloud Script: Per active boon Sigil Art, +X% Weapon Accuracy and Stability, +X% Final DMG of Weapon DMG (per copy of this Cloud Script, +10% Weapon Accuracy and Stability, +2% Final DMG)."
+   ],
+   "boonextension": [
+    "boon",
+    "Season 9 Cloud Script: +X% duration for boon Sigil Arts (per copy of this Cloud Script, +10% duration)."
+   ],
+   "magazinearcana": [
+    "haste",
+    "Season 9 Cloud Script: Per 200% Magazine Ammo cost, all Sigil Arts gain Xs of Haste (CD 1s) (Per 1 of this Cloud Script, Haste duration +2s)."
+   ],
+   "yinyanghaste": [
+    "haste",
+    "Season 9 Cloud Script: When a Sigil Art enters Yin, gain Xs of Haste; when a Sigil Art enters Yang, gain Xs of Haste (additionally gain 1/3s of Haste when entering Yin/Yang per copy of this Cloud Script owned)."
+   ],
+   "yinyangspell": [
+    "spell",
+    "Season 9 Cloud Script: Spell Sigil Arts are granted Yin-Yang:. Yin: switches to Yang after taking effect. Yang: Spell Sigil Arts' projectile count +X% (+25% projectile count per copy of this Cloud Script owned)."
+   ]
+  }
  }
 }

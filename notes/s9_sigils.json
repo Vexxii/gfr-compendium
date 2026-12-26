@@ -8,7 +8,9 @@
      "2": "Fires 1 [Lightning] projectile at the nearest enemy, dealing (480+144*Ascension Level) Lightning DMG",
      "3": "Fires 1 [Lightning] projectile at the nearest enemy, dealing (800+240*Ascension Level) Lightning DMG"
     },
-    "name": "Lightning Sigil"
+    "name": "Lightning Sigil",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Weapon Sigil": [
@@ -19,7 +21,9 @@
      "2": "+30% Weapon DMG, +0.3x CritX, +18% Lucky Shot Chance for 12s",
      "3": "+50% Weapon DMG, +0.5x CritX, +30% Lucky Shot Chance for 12s"
     },
-    "name": "Weapon Sigil"
+    "name": "Weapon Sigil",
+    "drop": 0,
+    "fam": "weapon"
    },
    {
     "id": "52263",
@@ -28,7 +32,9 @@
      "2": "+30% Weapon DMG (up to 30 stacks) for 12s. Every 1 excess stack grants a fixed +2% Lucky Shot Chance",
      "3": "+50% Weapon DMG (up to 30 stacks) for 12s. Every 1 excess stack grants a fixed +3% Lucky Shot Chance"
     },
-    "name": "Weapon Sigil"
+    "name": "Weapon Sigil",
+    "drop": 1,
+    "fam": "weapon"
    }
   ],
   "Skill Sigil": [
@@ -39,7 +45,9 @@
      "2": "+48% Skill DMG for 12s",
      "3": "+80% Skill DMG for 12s"
     },
-    "name": "Skill Sigil"
+    "name": "Skill Sigil",
+    "drop": 0,
+    "fam": "primary"
    },
    {
     "id": "52272",
@@ -48,7 +56,9 @@
      "2": "+30% skill DMG (up to 30 stacks), lasting 12s. Every 2 excess stacks grant a fixed +1% Spell Combo chance",
      "3": "+50% Skill DMG (up to 30 stacks) for 12s. Every 1 stack of overflow stacks grants a fixed +1% Spell Combo chance"
     },
-    "name": "Skill Sigil"
+    "name": "Skill Sigil",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Impact Sigil": [
@@ -59,7 +69,9 @@
      "2": "Releases 1 [Shock Ring] within a 12m radius centered on self, dealing (1440+432*Ascension Level) normal DMG",
      "3": "Releases 1 [Shock Ring] within a 12m radius centered on self, dealing (2400+720*Ascension Level) normal DMG"
     },
-    "name": "Impact Sigil"
+    "name": "Impact Sigil",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Spike Sigil": [
@@ -70,7 +82,9 @@
      "2": "Stores 2 [Corrosive Spikes] (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (540+162*Ascension Level) Corrosion DMG.",
      "3": "Stores 2 [Corrosive Spikes] (up to 20). When enemies are nearby, automatically fires 30% of current spikes as homing projectiles, each dealing (900+270*Ascension Level) Corrosion DMG."
     },
-    "name": "Spike Sigil"
+    "name": "Spike Sigil",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Glaze Sigil": [
@@ -81,7 +95,9 @@
      "2": "Obtain 1 stack of [Crystal Shield] (capacity up to 2 stacks)",
      "3": "Obtain 1 stack of [Crystal Shield] (capacity up to 3 stacks)"
     },
-    "name": "Glaze Sigil"
+    "name": "Glaze Sigil",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Full Refund": [
@@ -92,7 +108,9 @@
      "2": "Self Obtains 9s of [Freeze], and all Sigil Arts on the left [Refund] 9% of their CD",
      "3": "Self gains [Freeze] for 9s, and all Sigil Arts on the left [Refund] 15% of their CD"
     },
-    "name": "Full Refund"
+    "name": "Full Refund",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Meteor Sigil": [
@@ -103,7 +121,9 @@
      "2": "Summons 1 [Meteor] projectile, which explodes on hitting an enemy, dealing (1080+324*Ascension Level) Fire DMG to enemies within 4m",
      "3": "Summons 1 [Meteor] projectile, which explodes on hitting an enemy, dealing (1800+540*Ascension Level) Fire DMG to enemies within 4m"
     },
-    "name": "Meteor Sigil"
+    "name": "Meteor Sigil",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Copy Sigil": [
@@ -113,7 +133,9 @@
      "3": "Randomly activates 1 equipped non-[Special] Sigil Art",
      "4": "Randomly activates 2 equipped non-[Special] Sigil Arts"
     },
-    "name": "Copy Sigil"
+    "name": "Copy Sigil",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Bullet Rain Sigil": [
@@ -124,7 +146,9 @@
      "2": "Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 120% primary Weapon DMG",
      "3": "Fires projectiles that auto-track enemies' weak points at the nearest enemy. When the primary weapon's Ammo Type is Standard/Large/Special Ammo, fires 3/2/1 projectiles respectively, dealing 200% primary Weapon DMG"
     },
-    "name": "Bullet Rain Sigil"
+    "name": "Bullet Rain Sigil",
+    "drop": 1,
+    "fam": "weapon"
    }
   ],
   "Spirit Sigil": [
@@ -135,7 +159,9 @@
      "2": "Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 48% Final DMG",
      "3": "Fires 1 projectile at the nearest enemy, which can trigger the Secondary Skill effect 1 time for 80% Final DMG"
     },
-    "name": "Spirit Sigil"
+    "name": "Spirit Sigil",
+    "drop": 1,
+    "fam": "secondary"
    }
   ],
   "Mana Haste": [
@@ -146,7 +172,9 @@
      "2": "Yin: -24% Primary Skill CD, 60% chance to switch to [Yang] after triggering\\nYang: Obtain 1 temporary use of the Primary Skill (up to 2)",
      "3": "Yin: -40% Primary Skill CD, 100% chance to switch to [Yang] after triggering\\nYang: Obtain 2 temporary uses of the Primary Skill (up to 2)"
     },
-    "name": "Mana Haste"
+    "name": "Mana Haste",
+    "drop": 0,
+    "fam": "primary"
    }
   ],
   "Magic Enhance": [
@@ -157,7 +185,9 @@
      "2": "+12% Primary Skill DMG for 8s\\nYin: Switches to [Yang] after triggering\\nYang: +8s to the bonus effect duration",
      "3": "+20% Primary Skill DMG for 8s\\nYin: Switches to [Yang] after triggering\\nYang: +8s to the bonus effect duration"
     },
-    "name": "Magic Enhance"
+    "name": "Magic Enhance",
+    "drop": 0,
+    "fam": "primary"
    },
    {
     "id": "52274",
@@ -166,7 +196,9 @@
      "2": "+7.2% Primary Skill DMG (up to 30 stacks) for 8s. Every 5 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)",
      "3": "+12% Primary Skill DMG (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed -1% Primary Skill CD (up to 70%)"
     },
-    "name": "Magic Enhance"
+    "name": "Magic Enhance",
+    "drop": 1,
+    "fam": "primary"
    }
   ],
   "Inner Force Recovery": [
@@ -177,7 +209,9 @@
      "2": "Restores Hero Skill resources based on the current [Yin-Yang] state (Compatible Heroes: Li, Momo, Cang Jue, Xing Zhe, Qian Sui, Tao, Loong, Lang Yao)\\nYin: Restores 12%, with a 60% chance to switch to [Yang] after triggering\\nYang: Restores 100%",
      "3": "Restores Hero Skill resources based on the current [Yin-Yang] state (Compatible Heroes: Li, Momo, Cang Jue, Xing Zhe, Qian Sui, Tao, Loong, Lang Yao)\\nYin: Restores 20%, with a 100% chance to switch to [Yang] after triggering\\nYang: Restores 100%"
     },
-    "name": "Inner Force Recovery"
+    "name": "Inner Force Recovery",
+    "drop": 0,
+    "fam": "primary"
    },
    {
     "id": "52279",
@@ -186,7 +220,9 @@
      "2": "Restores 2% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +4.8% skill DMG",
      "3": "Restores 3% Hero Skill resources per second (up to 30 stacks) for 8s. Every 1 overflow stack grants a fixed +8% skill DMG"
     },
-    "name": "Inner Force Recovery"
+    "name": "Inner Force Recovery",
+    "drop": 1,
+    "fam": "primary"
    }
   ],
   "Fire Mastery": [
@@ -197,7 +233,9 @@
      "2": "+30% Fire DMG for 12s",
      "3": "+50% Fire DMG for 12s"
     },
-    "name": "Fire Mastery"
+    "name": "Fire Mastery",
+    "drop": 0,
+    "fam": "boon"
    },
    {
     "id": "52276",
@@ -206,7 +244,9 @@
      "2": "+30% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed +0.3% Fire Element counter effect",
      "3": "+50% Fire DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Fire Element counter effect"
     },
-    "name": "Fire Mastery"
+    "name": "Fire Mastery",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Lightning Mastery": [
@@ -217,7 +257,9 @@
      "2": "+30% Lightning DMG for 12s",
      "3": "+50% Lightning DMG for 12s"
     },
-    "name": "Lightning Mastery"
+    "name": "Lightning Mastery",
+    "drop": 0,
+    "fam": "boon"
    },
    {
     "id": "52277",
@@ -226,7 +268,9 @@
      "2": "+30% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.3% Lightning Element counter effect",
      "3": "+50% Lightning DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Lightning Element counter effect"
     },
-    "name": "Lightning Mastery"
+    "name": "Lightning Mastery",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Corrosion Mastery": [
@@ -237,7 +281,9 @@
      "2": "+30% Corrosion DMG for 12s",
      "3": "+50% Corrosion DMG for 12s"
     },
-    "name": "Corrosion Mastery"
+    "name": "Corrosion Mastery",
+    "drop": 0,
+    "fam": "boon"
    },
    {
     "id": "52278",
@@ -246,7 +292,9 @@
      "2": "+30% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.3% Corrosive Element counter effect",
      "3": "+50% Corrosion DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +0.5% Corrosive Element counter effect"
     },
-    "name": "Corrosion Mastery"
+    "name": "Corrosion Mastery",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Spirit Enhance": [
@@ -257,7 +305,9 @@
      "2": "+12% Secondary Skill DMG for 12s. Gains 12s of [Freeze]",
      "3": "+20% Secondary Skill DMG for 12s. Gain 12s of [Freeze]"
     },
-    "name": "Spirit Enhance"
+    "name": "Spirit Enhance",
+    "drop": 0,
+    "fam": "secondary"
    },
    {
     "id": "52273",
@@ -266,7 +316,9 @@
      "2": "+7.2% Secondary Skill DMG (up to 30 stacks) for 12s. Every 5 overflow stacks grant a fixed 1% chance to Refund the cost when casting a Secondary Skill (up to 70%)",
      "3": "Secondary Skill DMG +12% (up to 30 stacks), lasting 12s. Every 3 overflow stacks grant a fixed 1% chance to Refund the cost when casting a Secondary Skill (up to 70%)"
     },
-    "name": "Spirit Enhance"
+    "name": "Spirit Enhance",
+    "drop": 1,
+    "fam": "secondary"
    }
   ],
   "Thaw Sigil": [
@@ -277,7 +329,9 @@
      "2": "Reduces the Freeze duration by 6s for all Sigil Arts in [Freeze]. Each time a Sigil Art enters [Freeze], this Sigil Art [Refunds] 1s of its CD",
      "3": "All Sigil Arts under [Freeze] have their Freeze time reduced by 10s. Each time a Sigil Art enters [Freeze], this Sigil Art gets a 1s CD [Refund]"
     },
-    "name": "Thaw Sigil"
+    "name": "Thaw Sigil",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Freeze Copy": [
@@ -287,7 +341,9 @@
      "3": "Triggers the Sigil Art on the left 1 time, and self gains [Freeze] for 10s",
      "4": "Triggers the Sigil Art on the left 2 times, and self gains [Freeze] for 10s"
     },
-    "name": "Freeze Copy"
+    "name": "Freeze Copy",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Weapon Level": [
@@ -298,7 +354,9 @@
      "2": "+2 temporary Weapon Level for 12s",
      "3": "+3 temporary Weapon Level for 12s"
     },
-    "name": "Weapon Level"
+    "name": "Weapon Level",
+    "drop": 0,
+    "fam": "weapon"
    }
   ],
   "Fire Rate Sigil": [
@@ -309,7 +367,9 @@
      "2": "+9% RoF for 12s",
      "3": "+15% RoF for 12s"
     },
-    "name": "Fire Rate Sigil"
+    "name": "Fire Rate Sigil",
+    "drop": 0,
+    "fam": "weapon"
    },
    {
     "id": "52266",
@@ -318,7 +378,9 @@
      "2": "+2% RoF (up to 30 stacks) for 12s. Every 3 excess stacks grant a fixed +0.02 Projectiles (up to +2)",
      "3": "+3% RoF (up to 30 stacks) for 12s. Every 1 excess stack grants a fixed +0.01 Projectiles (up to +2)"
     },
-    "name": "Fire Rate Sigil"
+    "name": "Fire Rate Sigil",
+    "drop": 1,
+    "fam": "weapon"
    }
   ],
   "Critical Sigil": [
@@ -329,11 +391,15 @@
      "2": "(Non-stackable) Weapon DMG has an 18% chance to Critical, lasts 12s",
      "3": "(Non-stackable) Weapon DMG has a 30% chance to Critical, lasts 12s"
     },
-    "name": "Critical Sigil"
+    "name": "Critical Sigil",
+    "drop": 1,
+    "fam": "weapon"
    },
    {
     "id": "52232",
-    "name": "Critical Sigil"
+    "name": "Critical Sigil",
+    "drop": 0,
+    "fam": "weapon"
    }
   ],
   "Spell Combo": [
@@ -344,7 +410,9 @@
      "2": "18% chance (non-stackable) for Skills and [Spell] Sigil Arts to deal 1 extra instance of DMG for 12s",
      "3": "30% chance (non-stackable) for Skills and [Spell] Sigil Arts to deal 1 extra instance of DMG for 12s"
     },
-    "name": "Spell Combo"
+    "name": "Spell Combo",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Melee Master": [
@@ -355,7 +423,9 @@
      "2": "+24% Final DMG dealt to enemies within 8m (non-stackable) for 12s",
      "3": "+40% Final DMG dealt to enemies within 8m (not stackable) for 12s"
     },
-    "name": "Melee Master"
+    "name": "Melee Master",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Ammo Sigil": [
@@ -366,7 +436,9 @@
      "2": "Restores 3% Magazine ammo per second for 8s",
      "3": "Restores 5% Magazine ammo per second for 8s"
     },
-    "name": "Ammo Sigil"
+    "name": "Ammo Sigil",
+    "drop": 0,
+    "fam": "weapon"
    },
    {
     "id": "52270",
@@ -375,7 +447,9 @@
      "2": "Restore 1.8% Magazine Ammo per second (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed +1% Magazine Capacity",
      "3": "Restore 3% Magazine Ammo per second (up to 30 stacks) for 8s. Every 2 overflow stacks grant a fixed +1% Magazine Capacity"
     },
-    "name": "Ammo Sigil"
+    "name": "Ammo Sigil",
+    "drop": 1,
+    "fam": "weapon"
    }
   ],
   "Weapon Recharge": [
@@ -386,7 +460,9 @@
      "2": "Restores 6% weapon skill resource per second for 8s",
      "3": "Restores 10% weapon skill resource per second for 8s"
     },
-    "name": "Weapon Recharge"
+    "name": "Weapon Recharge",
+    "drop": 0,
+    "fam": "weapon"
    },
    {
     "id": "52271",
@@ -395,7 +471,9 @@
      "2": "Restore 2% Weapon Skill resources per second (up to 30 stacks) for 8s. Each overflow stack grants a fixed +1.2% Weapon Skill DMG",
      "3": "Restore 3% Weapon Skill resources per second (up to 30 stacks) for 8s. Each overflow stack grants a fixed +2% Weapon Skill DMG"
     },
-    "name": "Weapon Recharge"
+    "name": "Weapon Recharge",
+    "drop": 1,
+    "fam": "weapon"
    }
   ],
   "Spirit Recovery": [
@@ -406,7 +484,9 @@
      "2": "(Not stackable) Restores 1 Secondary Skill use every 3s for 10s. Gain [Freeze] for 12s",
      "3": "(Non-stackable) Recovers 1 Secondary Skill use every 2s for 10s. Gains [Freeze] for 12s"
     },
-    "name": "Spirit Recovery"
+    "name": "Spirit Recovery",
+    "drop": 1,
+    "fam": "secondary"
    }
   ],
   "Sigil Combo": [
@@ -416,7 +496,9 @@
      "1": "The next 1 other Sigil Art triggered gains 1 stack of temporary [Multiple Release] (capacity up to 6)",
      "2": "The next 1 other Sigil Art triggered gains 2 stacks of temporary [Multiple Release] (capacity up to 6)"
     },
-    "name": "Sigil Combo"
+    "name": "Sigil Combo",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Copper Sigil": [
@@ -426,7 +508,9 @@
      "1": "Obtain 35 Copper; discarded after 60 total triggers. When discarded, Obtain the Cloud Script [Copper Firepower]",
      "2": "Obtain 50 Copper, discard after being triggered 60 times in total. Upon discard, obtain the Cloud Script [Copper Firepower]"
     },
-    "name": "Copper Sigil"
+    "name": "Copper Sigil",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Life Bloom": [
@@ -437,7 +521,9 @@
      "2": "Max HP +18, restore 9 HP per second for 6s",
      "3": "Max HP +30, restore 15 HP per second for 6s"
     },
-    "name": "Life Bloom"
+    "name": "Life Bloom",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Qi Armor": [
@@ -448,7 +534,9 @@
      "2": "Max Shield/Armor +12, restore 12 Shield/Armor per second for 6s",
      "3": "Max Shield/Armor +20, restore 20 Shield/Armor per second for 6s"
     },
-    "name": "Qi Armor"
+    "name": "Qi Armor",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Void Sigil": [
@@ -457,7 +545,9 @@
     "intro": {
      "1": "Deals damage equal to 1% of current Total HP to self"
     },
-    "name": "Void Sigil"
+    "name": "Void Sigil",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Occult Scroll Sigil": [
@@ -466,7 +556,9 @@
     "intro": {
      "1": "Discarded after triggering 60 times in total. When discarded, obtain 1 [Curiosity Box] and Cloud Script [Occult Firepower]"
     },
-    "name": "Occult Scroll Sigil"
+    "name": "Occult Scroll Sigil",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Life Sigil": [
@@ -476,7 +568,9 @@
      "1": "Restore 15 HP, discard after triggering 60 times in total. When discarded, Obtain the Cloud Script [Life Firepower]",
      "2": "Recovers 30 HP, discarded after 60 total triggers. Obtain [Cloud Script] [Life Firepower] after being discarded"
     },
-    "name": "Life Sigil"
+    "name": "Life Sigil",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Yin-Yang Combo": [
@@ -486,7 +580,9 @@
      "1": "1 Sigil Art on the left is granted [Yin-Yang]. Switch 1 Sigil Art on the left to [Yang] and gain the effect:\\nYang: Gain 1 temporary stack of [Multiple Release]",
      "2": "The 2 Sigil Arts on the left are granted [Yin-Yang]. Switch the 2 Sigil Arts on the left to [Yang] and gain the effect:\\nYang: Gain 1 temporary stack of [Multiple Release]"
     },
-    "name": "Yin-Yang Combo"
+    "name": "Yin-Yang Combo",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "All Haste": [
@@ -497,7 +593,9 @@
      "2": "Grants [Yin-Yang] to all Sigil Arts.\\nYin: adjacent Sigil Arts gain [Haste] for 2s, self and adjacent Sigil Arts switch to [Yang];\\nYang: all other Sigil Arts switch to [Yang] and gain [Haste] for 4s",
      "3": "Grants all Sigil Arts [ Yin-Yang ].\\nYin: Adjacent Sigil Arts gain [ Haste ] for 4s, and itself and adjacent Sigil Arts switch to [Yang];\\nYang: All other Sigil Arts switch to [Yang] and gain [ Haste ] for 8s"
     },
-    "name": "All Haste"
+    "name": "All Haste",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Rage Refund": [
@@ -508,7 +606,9 @@
      "2": "[Refund] 36% CD for the Sigil Art with the most remaining CD; during [Fury], [Refund] 60% CD",
      "3": "[Refund] 60% of CD for the Sigil Art with the highest remaining CD; during [Fury], [Refund] 100% of CD"
     },
-    "name": "Rage Refund"
+    "name": "Rage Refund",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Spell Surge": [
@@ -519,7 +619,9 @@
      "2": "+24% Sigil Art DMG, +6% Projectiles, lasting 12s",
      "3": "+40% Sigil Art DMG, +10% Projectiles, lasting 12s"
     },
-    "name": "Spell Surge"
+    "name": "Spell Surge",
+    "drop": 0,
+    "fam": "spell"
    },
    {
     "id": "52281",
@@ -528,7 +630,9 @@
      "2": "+24% [Spell] Sigil Art DMG (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +1% [Spell] Sigil Art Projectiles",
      "3": "+40% [Spell] Sigil Art DMG (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed +1% [Spell] Sigil Art Projectiles"
     },
-    "name": "Spell Surge"
+    "name": "Spell Surge",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Rage Talisman": [
@@ -539,11 +643,15 @@
      "2": "Recover 2 [Rage] per second (up to 30 stacks), lasts 8s. Every 3 overflow stacks increase [Rage] cap by +2 (up to +120)",
      "3": "Recover 3 [Rage] per second (up to 30 stacks), lasts 8s. Each overflow stack increases [Rage] cap by +1 (up to +200)"
     },
-    "name": "Rage Talisman"
+    "name": "Rage Talisman",
+    "drop": 1,
+    "fam": "haste"
    },
    {
     "id": "52201",
-    "name": "Rage Talisman"
+    "name": "Rage Talisman",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Spirit-Burn Arcana": [
@@ -554,7 +662,9 @@
      "2": "Costs 1 Secondary Skill use and gains 1 stack (up to 20 stacks). Actively using the Secondary Skill consumes all stacks, each stack grants +12% Secondary Skill DMG for 2s",
      "3": "Costs 1 Secondary Skill use and gains 1 stack (up to 20 stacks). Actively using the Secondary Skill consumes all stacks, each stack grants +20% Secondary Skill DMG for 2s"
     },
-    "name": "Spirit-Burn Arcana"
+    "name": "Spirit-Burn Arcana",
+    "drop": 1,
+    "fam": "secondary"
    }
   ],
   "Spell Extension": [
@@ -565,7 +675,9 @@
      "2": "(Non-stackable) When casting the Primary Skill, Primary Skill duration +12%, lasts 12s.\\nYin: Switches to [Yang] after triggering;\\nYang: Bonus effect base value +100%",
      "3": "(Non-stackable) When casting the Primary Skill, Primary Skill duration +20%, lasts 12s.\\nYin: Switches to [Yang] after triggering;\\nYang: Bonus effect base value +100%"
     },
-    "name": "Spell Extension"
+    "name": "Spell Extension",
+    "drop": 1,
+    "fam": "primary"
    }
   ],
   "Spell Refresh": [
@@ -576,7 +688,9 @@
      "2": "When casting the Primary Skill, has a 3% chance to reset the Primary Skill cooldown, lasting 8s.\\nYin: Switches to [Yang] after triggering;\\nYang: +8s to the enhancement effect duration",
      "3": "When casting the Primary Skill, has a 5% chance to reset the Primary Skill cooldown, lasting 8s.\\nYin: Switches to [Yang] after triggering;\\nYang: +8s to the enhancement effect duration"
     },
-    "name": "Spell Refresh"
+    "name": "Spell Refresh",
+    "drop": 0,
+    "fam": "primary"
    },
    {
     "id": "52275",
@@ -585,7 +699,9 @@
      "2": "1.8% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 5 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 2)",
      "3": "3% chance to reset Primary Skill CD after using a Primary Skill (up to 30 stacks) for 8s. Every 3 overflow stacks grant a fixed 1% chance to gain 1 temporary Primary Skill use when this Sigil Art takes effect (capacity of 3)"
     },
-    "name": "Spell Refresh"
+    "name": "Spell Refresh",
+    "drop": 1,
+    "fam": "primary"
    }
   ],
   "Left Refund": [
@@ -596,7 +712,9 @@
      "2": "The 2 leftmost Sigil Arts get an 18% CD [Refund] and are [Frozen] for 1s. Obtain [Freeze] for 9s.",
      "3": "The 2 Sigil Arts on the left [Refund] 30% of their CD and are [Freeze] for 1s. Obtain [Freeze] for 9s."
     },
-    "name": "Left Refund"
+    "name": "Left Refund",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Spirit Focus": [
@@ -607,7 +725,9 @@
      "2": "Secondary Skill DMG +3% for 12s. Gain [Freeze] lasting 12s",
      "3": "+5% Secondary Skill DMG for 12s. Obtain [Freeze] for 12s"
     },
-    "name": "Spirit Focus"
+    "name": "Spirit Focus",
+    "drop": 0,
+    "fam": "secondary"
    }
   ],
   "Spirit Refund": [
@@ -618,7 +738,9 @@
      "2": "When a Secondary Skill use is consumed, 6% chance to Refund that use, lasting 12s. Gains [Freeze] for 12s",
      "3": "When a Secondary Skill Use is Cost, there is a 10% chance to Refund that Use, lasting 12s. Gain [Freeze] for 12s"
     },
-    "name": "Spirit Refund"
+    "name": "Spirit Refund",
+    "drop": 0,
+    "fam": "secondary"
    }
   ],
   "Crit Damage Talisman": [
@@ -629,7 +751,9 @@
      "2": "+0.2x CritX (up to 30 stacks) for 12s. Every 4 overflow stacks grant a fixed 1% chance to Crit on shot",
      "3": "+0.4x CritX (up to 30 stacks) for 12s. Every 3 overflow stacks grant a fixed 1% chance to Crit on shot"
     },
-    "name": "Crit Damage Talisman"
+    "name": "Crit Damage Talisman",
+    "drop": 1,
+    "fam": "weapon"
    }
   ],
   "Level Talisman": [
@@ -640,7 +764,9 @@
      "2": "+2 temporary Weapon Levels (up to 30 stacks) for 12s. Each overflow stack grants a fixed +3% Weapon DMG",
      "3": "+3 temporary Weapon Levels (up to 30 stacks) for 12s. Each overflow stack grants a fixed +5% Weapon DMG"
     },
-    "name": "Level Talisman"
+    "name": "Level Talisman",
+    "drop": 1,
+    "fam": "weapon"
    }
   ],
   "Quick Reload": [
@@ -651,7 +777,9 @@
      "2": "+12% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed -1% Reload Time (up to 50%)",
      "3": "+20% Final DMG dealt by the first shot after reloading (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed -1% Reload Time (up to 50%)"
     },
-    "name": "Quick Reload"
+    "name": "Quick Reload",
+    "drop": 1,
+    "fam": "weapon"
    }
   ],
   "Swiftstep": [
@@ -662,7 +790,9 @@
      "2": "+1.2% Movement Speed (up to 30 stacks) for 12s. Every 5 overflow stacks grants a fixed 1% chance while this Sigil Art is active to Obtain 1 temporary Dash charge (capacity up to 1)",
      "3": "+2% Movement Speed (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed 1% chance while this Sigil Art is active to Obtain 1 temporary Dash charge (capacity up to 2)"
     },
-    "name": "Swiftstep"
+    "name": "Swiftstep",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Speed Talisman": [
@@ -671,7 +801,9 @@
     "intro": {
      "1": "Discarded after being triggered 60 times in total. Upon discard, Obtain Cloud Script [Speed Firepower]"
     },
-    "name": "Speed Talisman"
+    "name": "Speed Talisman",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Spirit Expansion": [
@@ -682,11 +814,15 @@
      "2": "+1.8% Secondary Skill range and target count (up to 30 stacks) for 12s. Every 3 overflow stacks grants a fixed +1% DMG per enemy hit by that Secondary Skill cast",
      "3": "+3% Secondary Skill range and target count (up to 30 stacks) for 12s. Every 2 overflow stacks grants a fixed +1% DMG per enemy hit by that Secondary Skill cast"
     },
-    "name": "Spirit Expansion"
+    "name": "Spirit Expansion",
+    "drop": 1,
+    "fam": "secondary"
    },
    {
     "id": "52236",
-    "name": "Spirit Expansion"
+    "name": "Spirit Expansion",
+    "drop": 0,
+    "fam": "secondary"
    }
   ],
   "Weakness Talisman": [
@@ -695,7 +831,9 @@
     "intro": {
      "1": "Movement Speed -1% (up to 20 stacks), lasts 12s"
     },
-    "name": "Weakness Talisman"
+    "name": "Weakness Talisman",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Deceit Talisman": [
@@ -704,47 +842,63 @@
     "intro": {
      "1": "-1% Final DMG dealt (up to 20 stacks) for 12s"
     },
-    "name": "Deceit Talisman"
+    "name": "Deceit Talisman",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Damage Talisman": [
    {
     "id": "52205",
-    "name": "Damage Talisman"
+    "name": "Damage Talisman",
+    "drop": 0,
+    "fam": "weapon"
    }
   ],
   "Lucky Talisman": [
    {
     "id": "52206",
-    "name": "Lucky Talisman"
+    "name": "Lucky Talisman",
+    "drop": 0,
+    "fam": "weapon"
    },
    {
     "id": "52265",
-    "name": "Lucky Talisman"
+    "name": "Lucky Talisman",
+    "drop": 0,
+    "fam": "weapon"
    }
   ],
   "Yin-Yang Refund": [
    {
     "id": "52223",
-    "name": "Yin-Yang Refund"
+    "name": "Yin-Yang Refund",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Quick Charge": [
    {
     "id": "52227",
-    "name": "Quick Charge"
+    "name": "Quick Charge",
+    "drop": 0,
+    "fam": "weapon"
    }
   ],
   "Minion Summon": [
    {
     "id": "52268",
-    "name": "Minion Summon"
+    "name": "Minion Summon",
+    "drop": 0,
+    "fam": "weapon"
    }
   ],
   "Forged Fortune": [
    {
     "id": "52269",
-    "name": "Forged Fortune"
+    "name": "Forged Fortune",
+    "drop": 0,
+    "fam": "weapon"
    }
   ]
  },
@@ -755,7 +909,9 @@
     "intro": {
      "1": "Sigil Art CD reduced by $ChangeColdTime*0.01%\\n(per [Cloud Script] of this type, an extra -5% CD)"
     },
-    "name": "Rapid Cooldown"
+    "name": "Rapid Cooldown",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Furious Reload": [
@@ -764,7 +920,9 @@
     "intro": {
      "1": "During [Fury], weapon Reload Time is reduced by $SwitchBulletReduceRate%\\n (for each duplicate [Cloud Script], Reload Time is additionally reduced by 30%)"
     },
-    "name": "Furious Reload"
+    "name": "Furious Reload",
+    "drop": 0,
+    "fam": "weapon"
    }
   ],
   "Spell Buildup": [
@@ -773,7 +931,9 @@
     "intro": {
      "1": "For each non-[Spell] Sigil Art carried, the leftmost [Spell] Sigil Art's DMG increases by $PerDamAdd*0.01*Ascension Level\\n(+50 DMG per copy of this [Cloud Script])"
     },
-    "name": "Spell Buildup"
+    "name": "Spell Buildup",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Spell Enhance": [
@@ -782,7 +942,9 @@
     "intro": {
      "1": "All [Spell] Sigil Arts equally share a $DamAddRatio% DMG Bonus\\n(per [Cloud Script] of this type, an extra +50% DMG)"
     },
-    "name": "Spell Enhance"
+    "name": "Spell Enhance",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Element Conversion": [
@@ -791,7 +953,9 @@
     "intro": {
      "1": "Non-attribute Primary and Secondary Skills' DMG Type is converted to match the leftmost [Element] Sigil Art, and that DMG Type's Element counter effect increases by $ElementRestraint*0.01%\\n(+20% Element counter effect per copy of this [Cloud Script])"
     },
-    "name": "Element Conversion"
+    "name": "Element Conversion",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Spell Core": [
@@ -800,7 +964,9 @@
     "intro": {
      "1": "After a [Spell] Sigil Art hits the same enemy 3 times, imprisons it for $ControlTime seconds; if the enemy is already under a control effect (Imprison, Launch, Stagger), deals $AddDam*0.01% Sigil Art DMG\\n(Each [Cloud Script] of this kind grants an extra 100% Sigil Art DMG)"
     },
-    "name": "Spell Core"
+    "name": "Spell Core",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Fury Blast": [
@@ -809,7 +975,9 @@
     "intro": {
      "1": "During [Fury], the primary weapon's Magazine is replaced with a Special Ammo Magazine (excluding charge weapons, Melee Weapons, Ejectors, Staffs, etc.); firing shoots out all bullets in the Special Ammo Magazine, and weapon Final DMG -40%. The Special Ammo Magazine holds $BulletNum bullets\\n(Each of this [Cloud Script] grants 2 extra bullets)"
     },
-    "name": "Fury Blast"
+    "name": "Fury Blast",
+    "drop": 1,
+    "fam": "weapon"
    }
   ],
   "Critical Refund": [
@@ -818,7 +986,9 @@
     "intro": {
      "1": "On Critical hit, a random Sigil Art [Refund]s $ColdTimeMul*0.01s of CD (CD 1s)\\n(For each of this [Cloud Script], additionally [Refund] 1s)"
     },
-    "name": "Critical Refund"
+    "name": "Critical Refund",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Weapon Boon": [
@@ -827,7 +997,9 @@
     "intro": {
      "1": "Per active [boon] Sigil Art, +$PrecisionAndStabilityAdd*0.01% Weapon Accuracy and Stability, +$DamAdd*0.01% Final DMG of Weapon DMG\\n(per copy of this [Cloud Script], +10% Weapon Accuracy and Stability, +2% Final DMG)"
     },
-    "name": "Weapon Boon"
+    "name": "Weapon Boon",
+    "drop": 1,
+    "fam": "weapon"
    }
   ],
   "Spell Volley": [
@@ -836,7 +1008,9 @@
     "intro": {
      "1": "[Spell] Sigil Art Projectiles +$PerAddNumRatio%\\n(Each [Cloud Script] of this kind grants an extra 10% Projectiles)"
     },
-    "name": "Spell Volley"
+    "name": "Spell Volley",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Spirit Reserve": [
@@ -845,7 +1019,9 @@
     "intro": {
      "1": "Per 3 [Cloud Scripts] carried, Secondary Skill capacity +$ExtraAdd\\n(per copy of this [Cloud Script], Secondary Skill capacity +1)"
     },
-    "name": "Spirit Reserve"
+    "name": "Spirit Reserve",
+    "drop": 1,
+    "fam": "secondary"
    }
   ],
   "Boon Extension": [
@@ -854,7 +1030,9 @@
     "intro": {
      "1": "+$Extension% duration for [boon] Sigil Arts\\n(per copy of this [Cloud Script], +10% duration)"
     },
-    "name": "Boon Extension"
+    "name": "Boon Extension",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Primary Enhance": [
@@ -863,7 +1041,9 @@
     "intro": {
      "1": "Each time 1 Sigil Art is [Refunded] or [Hasted], Primary Skill DMG +$DamAdd%, lasting 5s (up to $MaxLimit%)\\n(+2.5% Primary Skill DMG and +50% bonus limit per copy of this [Cloud Script])"
     },
-    "name": "Primary Enhance"
+    "name": "Primary Enhance",
+    "drop": 1,
+    "fam": "primary"
    }
   ],
   "Multiple Spells": [
@@ -872,7 +1052,9 @@
     "intro": {
      "1": "When carrying only 1 [Spell] Sigil Art, that Sigil Art gains 2 stacks of [Multiple Release]"
     },
-    "name": "Multiple Spells"
+    "name": "Multiple Spells",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Survival Enhance": [
@@ -881,7 +1063,9 @@
     "intro": {
      "1": "+$AddRatio% base value for all [General] Sigil Arts\\n(For each identical [Cloud Script], +50% additional base value)"
     },
-    "name": "Survival Enhance"
+    "name": "Survival Enhance",
+    "drop": 0,
+    "fam": "boon"
    }
   ],
   "Elemental Orb": [
@@ -890,7 +1074,9 @@
     "intro": {
      "1": "When inflicting an Elemental Effect, triggers $BallCount Elemental Orbs of the same Element, with a 5s CD; after triggering an [Element] Sigil Art, the CD is immediately Reset\\n(per copy of this [Cloud Script], +1 Elemental Orb generated on trigger)"
     },
-    "name": "Elemental Orb"
+    "name": "Elemental Orb",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Fury Extension": [
@@ -899,7 +1085,9 @@
     "intro": {
      "1": "During [Fury], Refunds $EnergyAdd [Rage] per second\\n(For each of this [Cloud Script], additionally Refunds 2 [Rage] per second)"
     },
-    "name": "Fury Extension"
+    "name": "Fury Extension",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Elemental Effect": [
@@ -908,7 +1096,9 @@
     "intro": {
      "1": "Elemental Effect Chance increased by ($AddRatio%+$ExtraRatio%*number of Sigil Arts with [Haste])\\n (each copy of this [Cloud Script] additionally increases Elemental Effect Chance by (20%+5%*number of Sigil Arts with [Haste]))"
     },
-    "name": "Elemental Effect"
+    "name": "Elemental Effect",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Furious Volley": [
@@ -917,7 +1107,9 @@
     "intro": {
      "1": "During [Fury], actively using a Secondary Skill will consume 1 [Rage] and additionally cast 1 Secondary Skill dealing $DamRatio*0.01% Final DMG (up to 5 extra casts per single use). For every 5 Secondary Skills actively used, the [Rage] cost of subsequent casts doubles\\n (for each of this [Cloud Script], the Final DMG of additionally cast Secondary Skills +50%)"
     },
-    "name": "Furious Volley"
+    "name": "Furious Volley",
+    "drop": 1,
+    "fam": "secondary"
    }
   ],
   "Fury Duration": [
@@ -926,7 +1118,9 @@
     "intro": {
      "1": "After [Fury] ends, the bonus effect of [Fury] lasts for an additional $ExtraTime*0.01s\\n(Per 1 of this [Cloud Script], the bonus effect lasts 4s longer)"
     },
-    "name": "Fury Duration"
+    "name": "Fury Duration",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Boon Execute": [
@@ -935,7 +1129,9 @@
     "intro": {
      "1": "Each time a [boon] Sigil Art is triggered, gain 1 stack of [Execute] lasting as long as that Sigil Art's effect (up to 20 stacks). Final DMG dealt to Bosses increases by (10 x [Execute] stacks)%; when dealing DMG to Normal enemies/Elites, if their HP is below ([Execute] stacks)%, finish them off. Default $BaseCnt stacks of [Execute]\\n(per copy of this [Cloud Script], +5 default [Execute] stacks)"
     },
-    "name": "Boon Execute"
+    "name": "Boon Execute",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Yin-Yang Boon": [
@@ -944,7 +1140,9 @@
     "intro": {
      "1": "[boon] Sigil Arts are granted [Yin-Yang]:\\nYin: switches to [Yang] after triggering;\\nYang: buff duration +$AddStateTimeRate*0.01%\\n(Each of this [Cloud Script] additionally increases buff duration by 40%)"
     },
-    "name": "Yin-Yang Boon"
+    "name": "Yin-Yang Boon",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Freeze Refund": [
@@ -953,7 +1151,9 @@
     "intro": {
      "1": "When a Sigil Art enters [Freeze], CD [Refund] $SubCDTime*0.01%\\n(Per 1 of this [Cloud Script], CD [Refund] an extra 20%)"
     },
-    "name": "Freeze Refund"
+    "name": "Freeze Refund",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Fury Core": [
@@ -962,7 +1162,9 @@
     "intro": {
      "1": "During [Fury], Sigil Art CD additionally -15%, and [Rage] can be recovered"
     },
-    "name": "Fury Core"
+    "name": "Fury Core",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Yin-Yang Switch": [
@@ -971,7 +1173,9 @@
     "intro": {
      "1": "After a Sigil Art enters [Yin], has a $Prob*0.01% chance to immediately switch to [Yang]\\n(per copy of this [Cloud Script], +10% switch chance)"
     },
-    "name": "Yin-Yang Switch"
+    "name": "Yin-Yang Switch",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Weapon Resources": [
@@ -980,7 +1184,9 @@
     "intro": {
      "1": "Per [Cloud Script] carried, Weapon Skill resource cap -$PerCount% (up to -60%)\\n(per copy of this [Cloud Script], Weapon resource cap -1% additionally)"
     },
-    "name": "Weapon Resources"
+    "name": "Weapon Resources",
+    "drop": 1,
+    "fam": "weapon"
    }
   ],
   "Boon Core": [
@@ -989,7 +1195,9 @@
     "intro": {
      "1": "Every 6 [Boon] Sigil Arts triggered, the 2 Sigil Arts with the longest remaining CD [Refund] 100% of their CD"
     },
-    "name": "Boon Core"
+    "name": "Boon Core",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Slot Expansion": [
@@ -998,7 +1206,9 @@
     "intro": {
      "1": "Obtain 1 Sigil Art slot"
     },
-    "name": "Slot Expansion"
+    "name": "Slot Expansion",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Freeze Boon": [
@@ -1007,11 +1217,15 @@
     "intro": {
      "1": "When a Sigil Art enters or exits [Freeze], all DMG dealt by the player +$DamAdd% (up to $DamMax%), lasting 5s\\n (For each of this [Cloud Script], DMG Bonus additionally increased by 10%, and the bonus cap increased by 100%)"
     },
-    "name": "Freeze Boon"
+    "name": "Freeze Boon",
+    "drop": 1,
+    "fam": "boon"
    },
    {
     "id": "52492",
-    "name": "Freeze Boon"
+    "name": "Freeze Boon",
+    "drop": 0,
+    "fam": "boon"
    }
   ],
   "Rage Recovery": [
@@ -1020,7 +1234,9 @@
     "intro": {
      "1": "[Rage] cap +50; when a Sigil Art triggers, gain 3 [Rage]"
     },
-    "name": "Rage Recovery"
+    "name": "Rage Recovery",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Furious Haste": [
@@ -1029,7 +1245,9 @@
     "intro": {
      "1": "Upon entering [Fury], all Sigil Arts gain [Haste] for $EnterAccel*0.01s; per 10 [Rage] consumed, all Sigil Arts gain [Haste] for $PerCostAccel*0.01s\\n (for each of this [Cloud Script], the [Haste] duration increases by 4s/1s respectively)"
     },
-    "name": "Furious Haste"
+    "name": "Furious Haste",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Primary Haste": [
@@ -1038,7 +1256,9 @@
     "intro": {
      "1": "Per [Cloud Script] carried, Primary Skill CD -$PerReduceRate% (up to 60%)\\n(Each [Cloud Script] of this kind grants an extra 1% CD reduction)"
     },
-    "name": "Primary Haste"
+    "name": "Primary Haste",
+    "drop": 1,
+    "fam": "primary"
    }
   ],
   "Chain Release II": [
@@ -1047,7 +1267,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 2 triggers, the Sigil Art in slot 1 [ Refund ]s 100% of its CD"
     },
-    "name": "Chain Release II"
+    "name": "Chain Release II",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Chain Release III": [
@@ -1056,7 +1278,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 3 triggers, the Sigil Art in slot 2 [ Refund ]s 100% of its CD"
     },
-    "name": "Chain Release III"
+    "name": "Chain Release III",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Chain Release IV": [
@@ -1065,7 +1289,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 4 triggers, the Sigil Art in slot 3 [Refund]s 100% of its CD"
     },
-    "name": "Chain Release IV"
+    "name": "Chain Release IV",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Chain Release V": [
@@ -1074,7 +1300,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 5 triggers, the Sigil Art in slot 4 [Refund]s 100% of its CD"
     },
-    "name": "Chain Release V"
+    "name": "Chain Release V",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Multiple Release": [
@@ -1083,7 +1311,9 @@
     "intro": {
      "1": "After a Sigil Art triggers, there is a $Rate*0.01% chance to gain 1 stack of temporary [Multiple Release] and gain [Freeze] lasting 80% of its own CD\\n(For each of this [Cloud Script], chance +50%)"
     },
-    "name": "Multiple Release"
+    "name": "Multiple Release",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "High Velocity Combo": [
@@ -1092,7 +1322,9 @@
     "intro": {
      "1": "Sigil Arts with a base CD of 6s or less have a $Prob% chance to gain 1 temporary stack of [Multiple Release] when triggered\\n (per copy of this [Cloud Script], the chance to gain a temporary [Multiple Release] is additionally increased by 35%)"
     },
-    "name": "High Velocity Combo"
+    "name": "High Velocity Combo",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Slow Refund": [
@@ -1101,7 +1333,9 @@
     "intro": {
      "1": "For Sigil Arts with a base CD of no less than 12s, after triggering, has a $Prob% chance to [Refund] 50% of the CD\\n (for each of this [Cloud Script], the [Refund] chance increases by an additional 35%)"
     },
-    "name": "Slow Refund"
+    "name": "Slow Refund",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Double Echo I": [
@@ -1110,7 +1344,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 1 triggers, has a $Prob% chance to gain 1 stack of temporary [Multiple Release]\\n(+50% chance per 1 of this [Cloud Script])"
     },
-    "name": "Double Echo I"
+    "name": "Double Echo I",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Double Echo II": [
@@ -1119,7 +1355,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 2 triggers, has a $Prob% chance to gain 1 temporary stack of [Multiple Release]\\n (for each of this [Cloud Script], the chance increases by 50%)"
     },
-    "name": "Double Echo II"
+    "name": "Double Echo II",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Double Echo III": [
@@ -1128,7 +1366,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 3 triggers, there is a $Prob% chance to gain 1 temporary stack of [Multiple Release]\\n (per copy of this [Cloud Script], the chance increases by 50%)"
     },
-    "name": "Double Echo III"
+    "name": "Double Echo III",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Double Echo IV": [
@@ -1137,7 +1377,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 4 is triggered, $Prob% chance to gain 1 temporary stack of [Multiple Release]\\n(For each of this [Cloud Script], chance +50%)"
     },
-    "name": "Double Echo IV"
+    "name": "Double Echo IV",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Double Echo V": [
@@ -1146,7 +1388,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 5 triggers, $Prob% chance to Obtain 1 temporary [Multiple Release] stack\\n (per 1 of this [Cloud Script], +50% chance)"
     },
-    "name": "Double Echo V"
+    "name": "Double Echo V",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Linked Engine I": [
@@ -1155,7 +1399,9 @@
     "intro": {
      "1": "When the slot 1 Sigil Art triggers, other Sigil Arts [Refund] $ReduceCDRatio*0.01% of CD\\n (For each of this [Cloud Script], additionally [Refund] 10% of CD)"
     },
-    "name": "Linked Engine I"
+    "name": "Linked Engine I",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Linked Engine II": [
@@ -1164,7 +1410,9 @@
     "intro": {
      "1": "When the slot 2 Sigil Art triggers, other Sigil Arts [Refund] $ReduceCDRatio*0.01% of CD\\n (For each of this [Cloud Script], additionally [Refund] 10% of CD)"
     },
-    "name": "Linked Engine II"
+    "name": "Linked Engine II",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Linked Engine III": [
@@ -1173,7 +1421,9 @@
     "intro": {
      "1": "When the slot 3 Sigil Art triggers, other Sigil Arts [Refund] $ReduceCDRatio*0.01% of CD\\n(For each of this [Cloud Script], additionally [Refund] 10% of CD)"
     },
-    "name": "Linked Engine III"
+    "name": "Linked Engine III",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Linked Engine IV": [
@@ -1182,7 +1432,9 @@
     "intro": {
      "1": "When the slot 4 Sigil Art triggers, other Sigil Arts [Refund] $ReduceCDRatio*0.01% of CD\\n(For each of this [Cloud Script], additionally [Refund] 10% of CD)"
     },
-    "name": "Linked Engine IV"
+    "name": "Linked Engine IV",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Linked Engine V": [
@@ -1191,7 +1443,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 5 triggers, other Sigil Arts [ Refund] $ReduceCDRatio*0.01% of their CD\\n (for each copy of this [Cloud Script], additionally [ Refund] 10% of CD)"
     },
-    "name": "Linked Engine V"
+    "name": "Linked Engine V",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Freeze Reduction": [
@@ -1200,7 +1454,9 @@
     "intro": {
      "1": "Reduces the [Freeze] duration gained by Sigil Arts by $ReduceTimeRate*0.01%\\n (for each of this [Cloud Script], additionally reduces Freeze duration by 15%)"
     },
-    "name": "Freeze Reduction"
+    "name": "Freeze Reduction",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Charging Bullet": [
@@ -1209,7 +1465,9 @@
     "intro": {
      "1": "If no Sigil Art is triggered within 1s, gain 1 stack of [Momentum] (up to 40 stacks), Reset when switching stages"
     },
-    "name": "Charging Bullet"
+    "name": "Charging Bullet",
+    "drop": 1,
+    "fam": "primary"
    }
   ],
   "Copper Firepower": [
@@ -1218,7 +1476,9 @@
     "intro": {
      "1": "For every 200 Copper Coins, Final DMG +$HarmRaido*0.01%\\n(Final DMG additionally +0.1% for each [Cloud Script])"
     },
-    "name": "Copper Firepower"
+    "name": "Copper Firepower",
+    "drop": 0,
+    "fam": "boon"
    }
   ],
   "Slot Activation I": [
@@ -1227,7 +1487,9 @@
     "intro": {
      "1": "Sigil Art in slot 1 gains 1 stack of [Multiple Release]"
     },
-    "name": "Slot Activation I"
+    "name": "Slot Activation I",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Slot Activation II": [
@@ -1236,7 +1498,9 @@
     "intro": {
      "1": "Sigil Art in slot 2 gains 1 stack of [Multiple Release]"
     },
-    "name": "Slot Activation II"
+    "name": "Slot Activation II",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Slot Activation III": [
@@ -1245,7 +1509,9 @@
     "intro": {
      "1": "Sigil Art in slot 3 gains 1 stack of [Multiple Release]"
     },
-    "name": "Slot Activation III"
+    "name": "Slot Activation III",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Slot Activation IV": [
@@ -1254,7 +1520,9 @@
     "intro": {
      "1": "Sigil Art in slot 4 gains 1 stack of [Multiple Release]"
     },
-    "name": "Slot Activation IV"
+    "name": "Slot Activation IV",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Slot Activation V": [
@@ -1263,7 +1531,9 @@
     "intro": {
      "1": "Sigil Art in slot 5 gains 1 stack of [Multiple Release]"
     },
-    "name": "Slot Activation V"
+    "name": "Slot Activation V",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Lucky Seven": [
@@ -1272,7 +1542,9 @@
     "intro": {
      "1": "When a Sigil Art triggers, there is a 7% chance to obtain 7 stacks of temporary [ Multiple Release ]"
     },
-    "name": "Lucky Seven"
+    "name": "Lucky Seven",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Sigil Chest": [
@@ -1281,7 +1553,9 @@
     "intro": {
      "1": "Discarded immediately upon obtainment, and randomly obtain 3 different Sigil Arts"
     },
-    "name": "Sigil Chest"
+    "name": "Sigil Chest",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Cloud Script Copy": [
@@ -1290,7 +1564,9 @@
     "intro": {
      "1": "Immediately discarded after obtaining, and Obtain 5 copies of Owned [Cloud Scripts] that have not reached their quantity cap"
     },
-    "name": "Cloud Script Copy"
+    "name": "Cloud Script Copy",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Cloud Script Pouch": [
@@ -1299,7 +1575,9 @@
     "intro": {
      "1": "Immediately discarded upon Obtaining, while randomly Obtaining 3 different [Cloud Scripts] of random quality. High chance of Obtaining high-quality [Cloud Scripts]"
     },
-    "name": "Cloud Script Pouch"
+    "name": "Cloud Script Pouch",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Cloud Script Gift Box": [
@@ -1308,7 +1586,9 @@
     "intro": {
      "1": "Immediately discarded upon Obtaining, while randomly Obtaining 3 different [Cloud Scripts] of random quality. Low chance of Obtaining high-quality [Cloud Scripts]"
     },
-    "name": "Cloud Script Gift Box"
+    "name": "Cloud Script Gift Box",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Occult Firepower": [
@@ -1317,7 +1597,9 @@
     "intro": {
      "1": "For each Normal/Rare/Legendary Occult Scroll owned, all DMG dealt increases by $ComHarmRaido*0.01%/$RareHarmRaido*0.01%/$TaleHarmRaido*0.01%\\n(all DMG dealt additionally +0.5%/1%/2% for each [Cloud Script])"
     },
-    "name": "Occult Firepower"
+    "name": "Occult Firepower",
+    "drop": 0,
+    "fam": "boon"
    }
   ],
   "Life Firepower": [
@@ -1326,7 +1608,9 @@
     "intro": {
      "1": "For each 1 point of HP owned, all DMG dealt increases by $HarmRaido*0.01%\\n(all DMG dealt +0.3% for each [Cloud Script])"
     },
-    "name": "Life Firepower"
+    "name": "Life Firepower",
+    "drop": 0,
+    "fam": "boon"
    }
   ],
   "Thaw Nexus": [
@@ -1335,7 +1619,9 @@
     "intro": {
      "1": "When a Sigil Art gains [Freeze], there is a $UnColdRaido% chance to unfreeze immediately\\n(Per 1 of this [Cloud Script], unfreeze chance +10%)"
     },
-    "name": "Thaw Nexus"
+    "name": "Thaw Nexus",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Freeze Haste": [
@@ -1344,7 +1630,9 @@
     "intro": {
      "1": "After a Sigil Art unfreezes, gain [Haste] for $Time*0.01s\\n (for each identical [Cloud Script], the [Haste] duration increases by 3s)"
     },
-    "name": "Freeze Haste"
+    "name": "Freeze Haste",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Freeze Release": [
@@ -1353,11 +1641,15 @@
     "intro": {
      "1": "Sigil Arts gain 1/3 points of count on trigger/unfreeze respectively. After reaching 10 points of count, the next Sigil Art to trigger gains $TriggerTimes stacks of temporary [Multiple Release]"
     },
-    "name": "Freeze Release"
+    "name": "Freeze Release",
+    "drop": 1,
+    "fam": "haste"
    },
    {
     "id": "52450",
-    "name": "Freeze Release"
+    "name": "Freeze Release",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Extreme Yin": [
@@ -1366,7 +1658,9 @@
     "intro": {
      "1": "When a Sigil Art enters [Yin], there is a $Prob% chance to [Refund] $Ratio*0.01% of its own CD\\n(For each of this [Cloud Script], additionally gain a 30% chance)"
     },
-    "name": "Extreme Yin"
+    "name": "Extreme Yin",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Extreme Yin Release": [
@@ -1375,7 +1669,9 @@
     "intro": {
      "1": "When a Sigil Art is in [Yang], it has a $Rate*0.01% chance to Obtain 1 stack of temporary [Multiple Release] when triggered\\n(chance of obtaining temporary [Multiple Release] +50% per 1 of this [Cloud Script])"
     },
-    "name": "Extreme Yin Release"
+    "name": "Extreme Yin Release",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Spell Expansion": [
@@ -1384,7 +1680,9 @@
     "intro": {
      "1": "[Spell] Sigil Art gains an additional enhancement effect"
     },
-    "name": "Spell Expansion"
+    "name": "Spell Expansion",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Boon Enhance": [
@@ -1393,11 +1691,15 @@
     "intro": {
      "1": "[Boon] Sigil Arts' base values +$BaseAttMul*0.01%, and additionally +$AttMul*0.01% during [Fury]\\n(per copy of this [Cloud Script], base values +10%/10% additionally)"
     },
-    "name": "Boon Enhance"
+    "name": "Boon Enhance",
+    "drop": 1,
+    "fam": "boon"
    },
    {
     "id": "52424",
-    "name": "Boon Enhance"
+    "name": "Boon Enhance",
+    "drop": 0,
+    "fam": "boon"
    }
   ],
   "Yin-Yang Haste": [
@@ -1406,7 +1708,9 @@
     "intro": {
      "1": "When a Sigil Art enters [Yin], gain $YangTime*0.01s of Haste; when a Sigil Art enters [Yang], gain $YinTime*0.01s of Haste\\n(additionally gain 1/3s of Haste when entering [Yin]/[Yang] per copy of this [Cloud Script] owned)"
     },
-    "name": "Yin-Yang Haste"
+    "name": "Yin-Yang Haste",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Extreme Yang": [
@@ -1415,7 +1719,9 @@
     "intro": {
      "1": "Per 1 Sigil Art in [Yang], all DMG dealt +$PerDamRatio%\\n(Per 1 of this [Cloud Script], DMG dealt +20%)"
     },
-    "name": "Extreme Yang"
+    "name": "Extreme Yang",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Yin-Yang Release": [
@@ -1424,7 +1730,9 @@
     "intro": {
      "1": "All Sigil Arts are granted [Yin-Yang]:\\nYin: Switches to [Yang] after taking effect\\nYang: 40% chance to gain 1 temporary [Multiple Release] stack when triggered"
     },
-    "name": "Yin-Yang Release"
+    "name": "Yin-Yang Release",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Trigger Thaw": [
@@ -1433,7 +1741,9 @@
     "intro": {
      "1": "If the Sigil Art is triggered while [Freeze], it immediately thaws"
     },
-    "name": "Trigger Thaw"
+    "name": "Trigger Thaw",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Haste Core": [
@@ -1442,7 +1752,9 @@
     "intro": {
      "1": "+50% [Haste] effect. For every 5s of [Haste] a Sigil Art has, additionally lose 1s of [Haste] per second, while the [Haste] effect is additionally increased by 10%"
     },
-    "name": "Haste Core"
+    "name": "Haste Core",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Multiple Boons": [
@@ -1451,7 +1763,9 @@
     "intro": {
      "1": "When a [Boon] Sigil Art's state stacks are below $StateCount, Obtain $TriggerAdd stacks of [Multiple Release]\\n (For each of this [Cloud Script], stack cap +5, and additionally Obtain 1 stack of [Multiple Release])"
     },
-    "name": "Multiple Boons"
+    "name": "Multiple Boons",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Yin-Yang Spell": [
@@ -1460,7 +1774,9 @@
     "intro": {
      "1": "[Spell] Sigil Arts are granted Yin-Yang:\\nYin: switches to [Yang] after taking effect\\nYang: [Spell] Sigil Arts' projectile count +$AddCount*0.01%\\n(+25% projectile count per copy of this [Cloud Script] owned)"
     },
-    "name": "Yin-Yang Spell"
+    "name": "Yin-Yang Spell",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Fury Enhance": [
@@ -1469,7 +1785,9 @@
     "intro": {
      "1": "Per 1 [Fury] Cloud Script (up to 8 counted), during [Fury], Final DMG dealt additionally increased by $ResDamAdd*0.01% and Movement Speed additionally increased by $ResSpeedAdd*0.01%\\n(+2.5% Final DMG and +2% Movement Speed per 1 of this [Cloud Script])"
     },
-    "name": "Fury Enhance"
+    "name": "Fury Enhance",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Fury Spell": [
@@ -1478,7 +1796,9 @@
     "intro": {
      "1": "[Spell] Sigil Arts' DMG +$BaseAttMul*0.01%; during [Fury], DMG additionally +$AttMul*0.01%\\n (For each of this [Cloud Script], DMG additionally +10%/10%)"
     },
-    "name": "Fury Spell"
+    "name": "Fury Spell",
+    "drop": 1,
+    "fam": "spell"
    }
   ],
   "Chain Refund II": [
@@ -1487,7 +1807,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 2 triggers, the Sigil Art in slot 1 [Refund]s 50% of its CD"
     },
-    "name": "Chain Refund II"
+    "name": "Chain Refund II",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Chain Refund III": [
@@ -1496,7 +1818,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 3 triggers, the Sigil Art in slot 2 [Refund]s 50% of its CD"
     },
-    "name": "Chain Refund III"
+    "name": "Chain Refund III",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Chain Refund IV": [
@@ -1505,7 +1829,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 4 triggers, the Sigil Art in slot 3 [Refund]s 50% of its CD"
     },
-    "name": "Chain Refund IV"
+    "name": "Chain Refund IV",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Chain Refund V": [
@@ -1514,7 +1840,9 @@
     "intro": {
      "1": "When the Sigil Art in slot 5 triggers, the Sigil Art in slot 4 [Refund]s 50% of its CD"
     },
-    "name": "Chain Refund V"
+    "name": "Chain Refund V",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "?": [
@@ -1522,7 +1850,9 @@
     "id": "52514",
     "intro": {
      "1": "+$Time% to [Haste] effect\\n(+50% additional [Haste] effect for each identical [Cloud Script])"
-    }
+    },
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Rage Boon": [
@@ -1531,7 +1861,9 @@
     "intro": {
      "1": "[Boon] Sigil Arts' base value increases by $BaseAttMul*0.01%. For every 10 [Rage] consumed, the base value additionally increases by $AttMul*0.01% for 1s (for each of this [Cloud Script], the base value additionally increases by 10%/5%)"
     },
-    "name": "Rage Boon"
+    "name": "Rage Boon",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Haste Engine I": [
@@ -1540,7 +1872,9 @@
     "intro": {
      "1": "[Haste] effect obtained by the Sigil Art in slot 1 increased by $Time%\\n (each copy of this [Cloud Script] additionally increases [Haste] effect by 100%)"
     },
-    "name": "Haste Engine I"
+    "name": "Haste Engine I",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Turbo Engine II": [
@@ -1549,7 +1883,9 @@
     "intro": {
      "1": "The [Haste] effect gained by the slot 2 Sigil Art is increased by $Time%\\n(Per this [Cloud Script], [Haste] effect is additionally increased by 100%)"
     },
-    "name": "Turbo Engine II"
+    "name": "Turbo Engine II",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Turbo Engine III": [
@@ -1558,7 +1894,9 @@
     "intro": {
      "1": "The [Haste] effect obtained by the Sigil Art in slot 3 is increased by $Time%\\n (for each copy of this [Cloud Script], the [Haste] effect is additionally increased by 100%)"
     },
-    "name": "Turbo Engine III"
+    "name": "Turbo Engine III",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Turbo Engine IV": [
@@ -1567,7 +1905,9 @@
     "intro": {
      "1": "The [Haste] effect obtained by the Sigil Art in slot 4 increases by $Time%\\n (for each of this [Cloud Script], the [Haste] effect additionally increases by 100%)"
     },
-    "name": "Turbo Engine IV"
+    "name": "Turbo Engine IV",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Turbo Engine V": [
@@ -1576,7 +1916,9 @@
     "intro": {
      "1": "[Haste] effect obtained by the Sigil Art in slot 5 +$Time%\\n(for each of this [Cloud Script], [Haste] effect additionally +100%)"
     },
-    "name": "Turbo Engine V"
+    "name": "Turbo Engine V",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Dual-Shot Freeze I": [
@@ -1585,7 +1927,9 @@
     "intro": {
      "1": "The slot 1 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD"
     },
-    "name": "Dual-Shot Freeze I"
+    "name": "Dual-Shot Freeze I",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Dual-Shot Freeze II": [
@@ -1594,7 +1938,9 @@
     "intro": {
      "1": "The slot 2 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD"
     },
-    "name": "Dual-Shot Freeze II"
+    "name": "Dual-Shot Freeze II",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Dual-Shot Freeze III": [
@@ -1603,7 +1949,9 @@
     "intro": {
      "1": "The slot 3 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD"
     },
-    "name": "Dual-Shot Freeze III"
+    "name": "Dual-Shot Freeze III",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Dual-Shot Freeze IV": [
@@ -1612,7 +1960,9 @@
     "intro": {
      "1": "The slot 4 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD"
     },
-    "name": "Dual-Shot Freeze IV"
+    "name": "Dual-Shot Freeze IV",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Dual-Shot Freeze V": [
@@ -1621,7 +1971,9 @@
     "intro": {
      "1": "The slot 5 Sigil Art gains 1 stack of [Multiple Release]. After the Sigil Art triggers, gain [Freeze] lasting 80% of its own CD"
     },
-    "name": "Dual-Shot Freeze V"
+    "name": "Dual-Shot Freeze V",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Dual Yin-Yang I": [
@@ -1630,7 +1982,9 @@
     "intro": {
      "1": "The slot 1 Sigil Art is granted [Yin-Yang]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered"
     },
-    "name": "Dual Yin-Yang I"
+    "name": "Dual Yin-Yang I",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Dual Yin-Yang II": [
@@ -1639,7 +1993,9 @@
     "intro": {
      "1": "The slot 2 Sigil Art is granted [Yin-Yang]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered"
     },
-    "name": "Dual Yin-Yang II"
+    "name": "Dual Yin-Yang II",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Dual Yin-Yang III": [
@@ -1648,7 +2004,9 @@
     "intro": {
      "1": "The slot 3 Sigil Art is granted [Yin-Yang]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered"
     },
-    "name": "Dual Yin-Yang III"
+    "name": "Dual Yin-Yang III",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Dual Yin-Yang IV": [
@@ -1657,7 +2015,9 @@
     "intro": {
      "1": "The slot 4 Sigil Art is granted [Yin-Yang]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered"
     },
-    "name": "Dual Yin-Yang IV"
+    "name": "Dual Yin-Yang IV",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Dual Yin-Yang V": [
@@ -1666,7 +2026,9 @@
     "intro": {
      "1": "The slot 5 Sigil Art is granted [Yin-Yang]:\\nYin: Switches to [Yang] after triggering;\\nYang: 40% chance to gain 1 stack of temporary [Multiple Release] when triggered"
     },
-    "name": "Dual Yin-Yang V"
+    "name": "Dual Yin-Yang V",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Aggressive Boost": [
@@ -1675,7 +2037,9 @@
     "intro": {
      "1": "[boon] Sigil Art's base value +$BaseAddProb*0.01%, but this bonus is reduced by 2% per stack on itself (down to a minimum of $MinAddProb*0.01%)\\n(For each of this [Cloud Script] owned, base value additionally +70%, minimum value +10%)"
     },
-    "name": "Aggressive Boost"
+    "name": "Aggressive Boost",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Discard Ritual": [
@@ -1684,7 +2048,9 @@
     "intro": {
      "1": "Obtain 5 random [discard] Sigil Arts, and gain 5 stacks of [One More Time]. When the stacks are exhausted, discard this Cloud Script"
     },
-    "name": "Discard Ritual"
+    "name": "Discard Ritual",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Multiple Arcana": [
@@ -1693,7 +2059,9 @@
     "intro": {
      "1": "All Sigil Arts lose all sources of CD reduction effects. For every 1% lost by each Sigil Art, there is a $Prob% chance to Obtain 1 stack of temporary [Multiple Release] when triggered\\n(Per 1 of this [Cloud Script], chance +2%)"
     },
-    "name": "Multiple Arcana"
+    "name": "Multiple Arcana",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Rare Transmutation": [
@@ -1702,7 +2070,9 @@
     "intro": {
      "1": "Discarded immediately after obtaining, then obtain 1 random Rare [Cloud Script]"
     },
-    "name": "Rare Transmutation"
+    "name": "Rare Transmutation",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Legendary Transmutation": [
@@ -1711,7 +2081,9 @@
     "intro": {
      "1": "Discarded immediately after obtaining, then obtain 1 random Legendary [Cloud Script]"
     },
-    "name": "Legendary Transmutation"
+    "name": "Legendary Transmutation",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Mythic Transmutation": [
@@ -1720,7 +2092,9 @@
     "intro": {
      "1": "Discarded immediately after obtaining, then obtain 1 random Mythic [Cloud Script]"
     },
-    "name": "Mythic Transmutation"
+    "name": "Mythic Transmutation",
+    "drop": 1,
+    "fam": "boon"
    }
   ],
   "Combo Rhythm I": [
@@ -1729,7 +2103,9 @@
     "intro": {
      "1": "When participating in defeating an enemy, the Sigil Art in slot 1 [Refund] 100% of its CD (CD 1s)"
     },
-    "name": "Combo Rhythm I"
+    "name": "Combo Rhythm I",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Combo Rhythm II": [
@@ -1738,7 +2114,9 @@
     "intro": {
      "1": "When participating in defeating an enemy, the Sigil Art in slot 2 [ Refund ]s 100% of its CD (1s cooldown)"
     },
-    "name": "Combo Rhythm II"
+    "name": "Combo Rhythm II",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Combo Rhythm III": [
@@ -1747,7 +2125,9 @@
     "intro": {
      "1": "When participating in defeating an enemy, the Sigil Art in slot 3 [ Refund ]s 100% of its CD (1s cooldown)"
     },
-    "name": "Combo Rhythm III"
+    "name": "Combo Rhythm III",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Combo Rhythm IV": [
@@ -1756,7 +2136,9 @@
     "intro": {
      "1": "When participating in defeating an enemy, the Sigil Art in slot 4 [ Refund ]s 100% of its CD (1s cooldown)"
     },
-    "name": "Combo Rhythm IV"
+    "name": "Combo Rhythm IV",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Combo Rhythm V": [
@@ -1765,7 +2147,9 @@
     "intro": {
      "1": "When participating in defeating an enemy, the Sigil Art in slot 5 [ Refund ]s 100% of its CD (1s cooldown)"
     },
-    "name": "Combo Rhythm V"
+    "name": "Combo Rhythm V",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Seal Arcana": [
@@ -1774,7 +2158,9 @@
     "intro": {
      "1": "Sigil Art slots -1; all Sigil Arts have a 50% chance to Obtain 1 stack of temporary [Multiple Release] on trigger"
     },
-    "name": "Seal Arcana"
+    "name": "Seal Arcana",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Dash Arcana I": [
@@ -1783,7 +2169,9 @@
     "intro": {
      "1": "On every 3rd Dash, the Sigil Art in slot 1 [Refunds] 100% of its CD"
     },
-    "name": "Dash Arcana I"
+    "name": "Dash Arcana I",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Dash Arcana II": [
@@ -1792,7 +2180,9 @@
     "intro": {
      "1": "On every 3rd Dash, the Sigil Art in slot 3 [Refunds] 100% of its CD"
     },
-    "name": "Dash Arcana II"
+    "name": "Dash Arcana II",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Dash Arcana III": [
@@ -1801,7 +2191,9 @@
     "intro": {
      "1": "On every 3rd Dash, the Sigil Art in slot 4 [Refunds] 100% of its CD"
     },
-    "name": "Dash Arcana III"
+    "name": "Dash Arcana III",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Dash Arcana IV": [
@@ -1810,7 +2202,9 @@
     "intro": {
      "1": "On every 3rd Dash, the Sigil Art in slot 4 [Refunds] 100% of its CD"
     },
-    "name": "Dash Arcana IV"
+    "name": "Dash Arcana IV",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Dash Arcana V": [
@@ -1819,7 +2213,9 @@
     "intro": {
      "1": "On every 3rd Dash, the Sigil Art in slot 5 [Refunds] 100% of its CD"
     },
-    "name": "Dash Arcana V"
+    "name": "Dash Arcana V",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Speed Firepower": [
@@ -1828,7 +2224,9 @@
     "intro": {
      "1": "For each 1% Movement Speed bonus, Final DMG increases by $AddValue*0.01%\\n(Final DMG additionally +0.1% for each [Cloud Script])"
     },
-    "name": "Speed Firepower"
+    "name": "Speed Firepower",
+    "drop": 0,
+    "fam": "boon"
    }
   ],
   "Focus Refund I": [
@@ -1837,7 +2235,9 @@
     "intro": {
      "1": "When Sigil Arts other than the slot 1 Sigil Art are triggered, the slot 1 Sigil Art [Refund]s 10% of its CD"
     },
-    "name": "Focus Refund I"
+    "name": "Focus Refund I",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Focus Refund II": [
@@ -1846,7 +2246,9 @@
     "intro": {
      "1": "When a Sigil Art other than the one in slot 2 is triggered, the Sigil Art in slot 2 [Refund] 10% of its CD"
     },
-    "name": "Focus Refund II"
+    "name": "Focus Refund II",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Focus Refund III": [
@@ -1855,7 +2257,9 @@
     "intro": {
      "1": "When a Sigil Art other than the one in slot 3 is triggered, the Sigil Art in slot 3 [Refund] 10% of its CD"
     },
-    "name": "Focus Refund III"
+    "name": "Focus Refund III",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Focus Refund IV": [
@@ -1864,7 +2268,9 @@
     "intro": {
      "1": "When a Sigil Art other than the slot 4 Sigil Art triggers, the slot 4 Sigil Art [Refund]s 10% of its CD"
     },
-    "name": "Focus Refund IV"
+    "name": "Focus Refund IV",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Focus Refund V": [
@@ -1873,7 +2279,9 @@
     "intro": {
      "1": "When a Sigil Art other than the one in slot 5 triggers, the Sigil Art in slot 5 Refunds 10% of its CD"
     },
-    "name": "Focus Refund V"
+    "name": "Focus Refund V",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "All Haste": [
@@ -1882,7 +2290,9 @@
     "intro": {
      "1": "[Haste] effect of all Sigil Arts +100%, and Obtain 2s of [Haste] when triggered"
     },
-    "name": "All Haste"
+    "name": "All Haste",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Primary Arcana": [
@@ -1891,7 +2301,9 @@
     "intro": {
      "1": "When using the Primary Skill, all Sigil Arts gain $ACCTime*0.01s of [Haste] (Cooldown 5s)\\n([Haste] duration +10s for each [Cloud Script])"
     },
-    "name": "Primary Arcana"
+    "name": "Primary Arcana",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Secondary Arcana": [
@@ -1900,7 +2312,9 @@
     "intro": {
      "1": "When using the Secondary Skill, all Sigil Arts gain $ACCTime*0.01s of [Haste] (Cooldown 1s)\\n([Haste] duration +2s for each [Cloud Script])"
     },
-    "name": "Secondary Arcana"
+    "name": "Secondary Arcana",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Magazine Arcana": [
@@ -1909,7 +2323,9 @@
     "intro": {
      "1": "Per 200% Magazine Ammo cost, all Sigil Arts gain $Time*0.01s of [Haste] (CD 1s)\\n(Per 1 of this [Cloud Script], [Haste] duration +2s)"
     },
-    "name": "Magazine Arcana"
+    "name": "Magazine Arcana",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Dash Arcana": [
@@ -1918,7 +2334,9 @@
     "intro": {
      "1": "When Dashing, all Sigil Arts gain $Time*0.01s of [Haste] (CD 1s)\\n(Per 1 of this [Cloud Script], [Haste] duration +2s)"
     },
-    "name": "Dash Arcana"
+    "name": "Dash Arcana",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Growth Cooldown": [
@@ -1927,7 +2345,9 @@
     "intro": {
      "1": "All Sigil Arts' CD -15%, an extra -0.1% per Sigil Art triggered (up to an extra -10%), Reset when switching stages"
     },
-    "name": "Growth Cooldown"
+    "name": "Growth Cooldown",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Slot Cooldown I": [
@@ -1936,7 +2356,9 @@
     "intro": {
      "1": "Sigil Art in slot 1 CD -$ChangeColdTime*0.01%"
     },
-    "name": "Slot Cooldown I"
+    "name": "Slot Cooldown I",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Slot Cooldown II": [
@@ -1945,7 +2367,9 @@
     "intro": {
      "1": "Sigil Art in slot 2 CD -$ChangeColdTime*0.01%"
     },
-    "name": "Slot Cooldown II"
+    "name": "Slot Cooldown II",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Slot Cooldown III": [
@@ -1954,7 +2378,9 @@
     "intro": {
      "1": "Sigil Art in slot 3 CD -$ChangeColdTime*0.01%"
     },
-    "name": "Slot Cooldown III"
+    "name": "Slot Cooldown III",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Slot Cooldown IV": [
@@ -1963,7 +2389,9 @@
     "intro": {
      "1": "Sigil Art in slot 4 CD -$ChangeColdTime*0.01%"
     },
-    "name": "Slot Cooldown IV"
+    "name": "Slot Cooldown IV",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Slot Cooldown V": [
@@ -1972,7 +2400,9 @@
     "intro": {
      "1": "Sigil Art in slot 5 CD -$ChangeColdTime*0.01%"
     },
-    "name": "Slot Cooldown V"
+    "name": "Slot Cooldown V",
+    "drop": 1,
+    "fam": "haste"
    }
   ],
   "Chain Release · X": [
@@ -1981,7 +2411,9 @@
     "intro": {
      "1": "When the Sigil Art in slot X triggers, the Sigil Art in slot X-1 gains a [Refund] of 100% Cooldown (X=2/3/4/5)"
     },
-    "name": "Chain Release · X"
+    "name": "Chain Release · X",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Slot Activation · X": [
@@ -1990,7 +2422,9 @@
     "intro": {
      "1": "The Sigil Art in slot X gains 1 stack of [Multiple Release] (X=1/2/3/4/5)"
     },
-    "name": "Slot Activation · X"
+    "name": "Slot Activation · X",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Dash Arcana · X": [
@@ -1999,7 +2433,9 @@
     "intro": {
      "1": "Every 3rd dash, the Sigil Art in slot X gains a [Refund] of 100% Cooldown (X=1/2/3/4/5)"
     },
-    "name": "Dash Arcana · X"
+    "name": "Dash Arcana · X",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Double Echo Barrage · X": [
@@ -2008,7 +2444,9 @@
     "intro": {
      "1": "When the Sigil Art in slot X triggers, there is a $Prob% chance to temporarily gain 1 stack of [Multiple Release] (X=1/2/3/4/5)\\n(chance +50% for each duplicate [Cloud Script])"
     },
-    "name": "Double Echo Barrage · X"
+    "name": "Double Echo Barrage · X",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Linked Engine · X": [
@@ -2017,7 +2455,9 @@
     "intro": {
      "1": "When the Sigil Art in slot X triggers, other Sigil Arts gain a [Refund] of $ReduceCDRatio*0.01% Cooldown (X=1/2/3/4/5)\\n(additionally [Refund] 10% Cooldown for each duplicate [Cloud Script])"
     },
-    "name": "Linked Engine · X"
+    "name": "Linked Engine · X",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Chain Refund · X": [
@@ -2026,7 +2466,9 @@
     "intro": {
      "1": "When the Sigil Art in slot X triggers, the Sigil Art in slot X-1 gains a [Refund] of 50% Cooldown (X=2/3/4/5)"
     },
-    "name": "Chain Refund · X"
+    "name": "Chain Refund · X",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Breakthrough Rhythm · X": [
@@ -2035,7 +2477,9 @@
     "intro": {
      "1": "When participating in defeating an enemy, the Sigil Art in slot X gains a [Refund] of 100% Cooldown (Cooldown 1s, X=1/2/3/4/5)"
     },
-    "name": "Breakthrough Rhythm · X"
+    "name": "Breakthrough Rhythm · X",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Haste Engine · X": [
@@ -2044,7 +2488,9 @@
     "intro": {
      "1": "The [Haste] effect gained by the Sigil Art in slot X increases by $Time% (X=1/2/3/4/5)\\n([Haste] effect additionally +100% for each duplicate [Cloud Script])"
     },
-    "name": "Haste Engine · X"
+    "name": "Haste Engine · X",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Double Echo Freeze · X": [
@@ -2053,7 +2499,9 @@
     "intro": {
      "1": "The Sigil Art in slot X gains 1 stack of [Multiple Release]. After the Sigil Art triggers, it gains [Freeze] for 120% of its own Cooldown (X=1/2/3/4/5)"
     },
-    "name": "Double Echo Freeze · X"
+    "name": "Double Echo Freeze · X",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Double Echo Yin-Yang · X": [
@@ -2062,7 +2510,9 @@
     "intro": {
      "1": "The Sigil Art in slot X is granted [Yin-Yang]: (X=1/2/3/4/5)\\nYin: switches to [Yang] after taking effect\\nYang: 40% chance to gain 1 temporary stack of [Multiple Release] when triggered"
     },
-    "name": "Double Echo Yin-Yang · X"
+    "name": "Double Echo Yin-Yang · X",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Focus Refund X": [
@@ -2071,7 +2521,9 @@
     "intro": {
      "1": "When a Sigil Art other than the one in slot X triggers, the slot X Sigil Art [Refunds] 10% of its CD (X=1/2/3/4/5)"
     },
-    "name": "Focus Refund X"
+    "name": "Focus Refund X",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Slot Cooldown · X": [
@@ -2080,29 +2532,39 @@
     "intro": {
      "1": "Sigil Art in slot X CD -$ChangeColdTime*0.01% (X=1/2/3/4/5)"
     },
-    "name": "Slot Cooldown · X"
+    "name": "Slot Cooldown · X",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Elemental Haste": [
    {
     "id": "52429",
-    "name": "Elemental Haste"
+    "name": "Elemental Haste",
+    "drop": 0,
+    "fam": "haste"
    }
   ],
   "Freeze Weapon": [
    {
     "id": "52445",
-    "name": "Freeze Weapon"
+    "name": "Freeze Weapon",
+    "drop": 0,
+    "fam": "weapon"
    },
    {
     "id": "52452",
-    "name": "Freeze Weapon"
+    "name": "Freeze Weapon",
+    "drop": 0,
+    "fam": "weapon"
    }
   ],
   "Yin-Yang Refund": [
    {
     "id": "52497",
-    "name": "Yin-Yang Refund"
+    "name": "Yin-Yang Refund",
+    "drop": 0,
+    "fam": "haste"
    }
   ]
  }
