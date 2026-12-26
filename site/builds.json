@@ -8953,7 +8953,7 @@
     ]
    ],
    "s9": {
-    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/24): the game dealt 11% less damage than predicted. One sigil was swapped for Spell Combo after that check.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/26): the game dealt 7% less damage than predicted.",
     "pri": "Guns: Phoenix Roar main, Lightning Ksana off-hand. Exclusive inscription to look for on Phoenix Roar: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Meteor Sigil, Spell Refresh, Spirit-Burn Arcana, Spell Combo, Magic Enhance. Cloud Scripts: All Haste, Secondary Arcana, Primary Arcana, Double Echo I, Slot Activation V, Magazine Arcana, Growth Cooldown.",
     "so": 1,
     "core": 0,
@@ -11337,7 +11337,7 @@
    "t": "Soul Strike copies the held weapon's base damage, and Bloody Drill stacks bleed on top. It beat Red Prime in the same build.",
    "core": 2,
    "s9": {
-    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). In game on a boss dummy it dealt 28% less damage than predicted over six runs, so treat it as theoretical.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/26): the game dealt 20% less damage than predicted.",
     "pri": "Guns: Bloody Drill main, Strike Wing off-hand. Exclusive inscription to look for on Bloody Drill: +1 projectile. Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Bullet Rain Sigil, All Haste, Freeze Copy, Spell Combo, Lightning Sigil. Cloud Scripts: Slot Cooldown I, Haste Engine I, Double Echo I, Slot Activation I, All Haste, High Velocity Combo, Growth Cooldown.",
     "so": 1,
     "core": 0,
@@ -11384,11 +11384,11 @@
      "Growth Cooldown"
     ]
    ],
-   "r9": "theory",
+   "r9": "checked",
    "gem": [
     "CritX share"
    ],
-   "ev": "theory",
+   "ev": "checked",
    "n0": "Red Prime Soul Strike",
    "pub": 1,
    "rk": 1.0
@@ -13711,7 +13711,7 @@
    "core": 3,
    "ascnote": "From the 12/8 game text. Our pick order, untested.",
    "s9": {
-    "why": "Tuned in our fight simulator, then scored on random script runs (12/24). In game on a boss dummy it dealt about 38% more damage than predicted, so treat it as theoretical.",
+    "why": "Tuned in our fight simulator, then checked in game on a boss dummy (12/26): the game dealt 15% more damage than predicted.",
     "pri": "Guns: Meltpaint main, Storm Chaser off-hand. Exclusive inscription to look for on Meltpaint: +10% Lucky Shot chance per projectile that hits (up to 150%). Keep the sigils in the order listed: some act on their neighbours. Sigil Arts: Critical Sigil, Crit Damage Talisman, Weapon Sigil, Level Talisman, Freeze Copy. Cloud Scripts: Primary Arcana, Critical Refund, Slot Activation V, Rapid Cooldown.",
     "so": 1,
     "core": 0,
@@ -13754,14 +13754,14 @@
      "Rapid Cooldown"
     ]
    ],
-   "r9": "theory",
+   "r9": "checked",
    "id": "loong-meltpaint-crit-flight",
    "gem": [
     "Magazine share"
    ],
-   "ev": "theory",
+   "ev": "checked",
    "pub": 1,
-   "rk": 1.28
+   "rk": 1.1
   },
   {
    "h": "loong",

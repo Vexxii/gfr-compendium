@@ -22,6 +22,8 @@ CHECKED |= {('ll', 'Miasma Spam'), ('xz', 'Launcher Soul Strike'), ('xz', 'Essen
 CHECKED |= {('xz', 'Weapon Boosting (Qi)'), ('cj', 'Shadowbind Shotgun'), ('cj', 'Vigour Immolation Gunner (draft)'), ('lyn', 'Lethal Line'), ('lyn', 'Frost Burial Reset')}
 # 12/25: rerun with spare charges; Bloody Drill Soul Strike dropped out (28% under over six runs)
 CHECKED |= {('zx', 'Falling Star (Curse Stack)'), ('qs', 'Striking Punch'), ('ab', 'Explosive Weapon')}
+# 12/26: prediction fixed and rerun: Bloody Drill Soul Strike -20% over nine runs, Meltpaint Crit Flight +15%
+CHECKED |= {('xz', 'Bloody Drill Soul Strike'), ('loong', 'Meltpaint Crit Flight')}
 have = {(b['h'], b['n']) for b in B}
 assert PLAYED | CHECKED <= have, (PLAYED | CHECKED) - have
 for b in B:

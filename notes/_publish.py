@@ -52,23 +52,23 @@ LIVE = {('ll', 'Drift Shard Sniper'): -6, ('ll', 'Powerful Weapon (Sniper)'): 2,
         ('tao', 'Flower Sword Tao'): -13, ('tao', 'Fatal Bloom'): 11, ('tao', 'Feral Hunt Tao'): 20, ('tao', 'Swords Out'): -2, ('cp', 'Energy Blade'): -8, ('cp', 'Smoke Grenade'): 0, ('cp', 'Painkiller'): -4,
         ('nona', 'Pistol Crit'): 5, ('nona', 'Strike Mode'): 9, ('nona', 'Mecha Drop'): 7, ('nona', 'Hardwood Missile'): 24, ('cj', 'Rage Morph Punch'): -7, ('cj', 'Shadowbind Shotgun'): 16, ('cj', 'Vigour Immolation Gunner (draft)'): -17,
         ('ab', 'Dual-Wield'): 2, ('ab', 'Explosive Weapon'): -16, ('ab', 'Unkillable Infinite Dual-Wield'): 14, ('ly', 'Presto Charged Shots'): -17, ('ly', 'Note Bubble Chain'): 19, ('ly', 'Sustained Presto Chord Engine'): -15,
-        ('lyn', 'Weapon Weak Spot'): -5, ('lyn', 'Lethal Line'): -12, ('lyn', 'Frost Burial Reset'): -14, ('yoyo', 'Corrosion Staff (draft)'): -11, ('yoyo', 'Forest Spirit Swarm (draft)'): 1, ('yoyo', 'Leaf Essence Parasite'): -12,
-        ('momo', 'Ink Splash'): 4, ('momo', 'Ink Domain + Speed'): -1, ('momo', 'Drawing Come True'): -9, ('loong', 'Moonlit Launcher'): -3}
+        ('lyn', 'Weapon Weak Spot'): -5, ('lyn', 'Lethal Line'): -12, ('lyn', 'Frost Burial Reset'): -14, ('yoyo', 'Corrosion Staff (draft)'): -7, ('yoyo', 'Forest Spirit Swarm (draft)'): 1, ('yoyo', 'Leaf Essence Parasite'): -12,
+        ('momo', 'Ink Splash'): 4, ('momo', 'Ink Domain + Speed'): -1, ('momo', 'Drawing Come True'): -9, ('loong', 'Moonlit Launcher'): -3, ('loong', 'Meltpaint Crit Flight'): 15, ('xz', 'Red Prime Soul Strike'): -20}
+# 12/26: prediction fixed (damage cap, paint burst) and rerun (gfr-mod docs/parity/live-1226.md)
+D26 = {('yoyo', 'Corrosion Staff (draft)'), ('loong', 'Meltpaint Crit Flight'), ('xz', 'Red Prime Soul Strike')}
 # 12/25: rerun after the test script learned to use spare skill charges (gfr-mod docs/parity/live-1225.md)
 D25 = {('qy', 'All or Nothing Leap Chain'), ('tao', 'Flower Sword Tao'), ('tao', 'Fatal Bloom'), ('tao', 'Swords Out'), ('nona', 'Strike Mode'), ('nona', 'Hardwood Missile'), ('ly', 'Note Bubble Chain'), ('ly', 'Sustained Presto Chord Engine'),
        ('lyn', 'Lethal Line'), ('lyn', 'Frost Burial Reset'), ('yoyo', 'Forest Spirit Swarm (draft)'), ('yoyo', 'Leaf Essence Parasite'), ('xz', 'Essence Chain'), ('zx', 'Falling Star (Curse Stack)'), ('qs', 'Striking Punch')}
-NOTE = {('li', 'Energy Draining'): ' The off-hand gun and one ascension were re-picked after that check.',
-        ('yoyo', 'Corrosion Staff (draft)'): ' One sigil was swapped for Spell Combo after that check.'}
+NOTE = {('li', 'Energy Draining'): ' The off-hand gun and one ascension were re-picked after that check.'}
 # tested 12/24 but the damage was too far from the prediction, or the test could not play the build: still Theoretical
-OFF = {('xz', 'Red Prime Soul Strike'): '28% less damage than predicted over six runs',
-       ('loong', 'Meltpaint Crit Flight'): 'about 38% more damage than predicted'}
+OFF = {}
 NOFAIR = set()   # 12/24 afternoon: the four builds here got fair runs after the bench fix (rot gun_beat)
 def theorytxt(k):
     t = 'Tuned in our fight simulator, then scored on random script runs (12/24). '
     if k in OFF: return t + 'In game on a boss dummy it dealt %s, so treat it as theoretical.' % OFF[k]
     return t + ('Our in-game test could not play it properly (the gun barely fired), so its damage is not confirmed.' if k in NOFAIR else 'Not tested in game.')
 def livetxt(k):
-    p = LIVE[k]; date = '12/25' if k in D25 else '12/23' if k[0] == 'li' or (k[0] == 'll' and k[1] != 'Miasma Spam') else '12/24'
+    p = LIVE[k]; date = '12/26' if k in D26 else '12/25' if k in D25 else '12/23' if k[0] == 'li' or (k[0] == 'll' and k[1] != 'Miasma Spam') else '12/24'
     r = 'the game matched the prediction.' if abs(p) < 1 else 'the game dealt %d%% %s damage than predicted.' % (abs(p), 'more' if p > 0 else 'less')
     return 'Tuned in our fight simulator, then checked in game on a boss dummy (%s): ' % date + r + NOTE.get(k, '')
 CUT = {('ab', 'Meltpaint Reload Bombs'): 'Season 9'}
